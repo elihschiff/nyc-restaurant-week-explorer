@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+michelin_nyc_output/
+output/
+listing_output/
+preview/
+saved_html/

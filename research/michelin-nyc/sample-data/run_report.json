@@ -1,0 +1,48 @@
+{
+  "source": "https://guide.michelin.com/us/en/new-york-state/new-york/restaurants?view=list",
+  "source_snapshot_date": "2026-12-28",
+  "complete": false,
+  "sample_scope": "First two NYC listing pages plus one additional restaurant profile",
+  "listing": {
+    "expected_count": 344,
+    "actual_count": 96,
+    "pages": 2,
+    "ranges": [
+      "1-48",
+      "49-96"
+    ],
+    "complete": false
+  },
+  "guide_award_counts": {
+    "3 Stars": 5,
+    "2 Stars": 15,
+    "1 Star": 51,
+    "Bib Gourmand": 76,
+    "Selected Restaurants": 197
+  },
+  "profile_only_ids": [
+    "68335"
+  ],
+  "exported_count": 97,
+  "exported_award_counts": {
+    "Bib Gourmand": 17,
+    "Selected Restaurants": 55,
+    "2 Stars": 4,
+    "1 Star": 19,
+    "3 Stars": 2
+  },
+  "detail_status_counts": {
+    "not_requested": 94,
+    "ok": 3
+  },
+  "fully_enriched_profile_ids": [
+    "1197301",
+    "67524",
+    "68335"
+  ],
+  "dietary_filters_complete": null,
+  "notes": [
+    "Sample collected for parser verification. The remaining listing and detail pages were not collected.",
+    "Inspector review prose and image files are excluded. Photo URLs are source metadata."
+  ]
+}
