@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Geist } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -7,19 +7,22 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "NYC Restaurant Week Explorer · Summer 2026",
+  title: "NYC Restaurant Week Explorer",
   description:
-    "Search, filter, map, and compare all 620 restaurants participating in NYC Restaurant Week Summer 2026.",
+    "Search, map and compare NYC Restaurant Week menus, prices and health grades, and see what changed from past seasons.",
   icons: {
     icon: `${process.env.PAGES_BASE_PATH ?? ""}/favicon.svg`,
     shortcut: `${process.env.PAGES_BASE_PATH ?? ""}/favicon.svg`,
   },
+};
+
+export const viewport: Viewport = {
+  colorScheme: "light dark",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#1c1d20" },
+  ],
 };
 
 export default function RootLayout({
@@ -30,7 +33,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable}`}
+        className={geistSans.variable}
       >
         {children}
       </body>

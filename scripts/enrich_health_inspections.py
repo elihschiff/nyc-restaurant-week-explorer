@@ -19,12 +19,13 @@ import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import UTC, datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any, Iterable
 
 
+UTC = timezone.utc  # datetime.UTC needs Python 3.11; macOS ships 3.9
 BOROUGHS = ("Manhattan", "Bronx", "Brooklyn", "Queens", "Staten Island")
 BOROUGH_URL = (
     "https://a816-health.nyc.gov/ABCEatsRestaurants/App/GetEntitiesByBoro/{borough}"
@@ -83,6 +84,18 @@ STREET_REPLACEMENTS = {
     "west": "w",
     "north": "n",
     "south": "s",
+    "first": "1",
+    "second": "2",
+    "third": "3",
+    "fourth": "4",
+    "fifth": "5",
+    "sixth": "6",
+    "seventh": "7",
+    "eighth": "8",
+    "ninth": "9",
+    "tenth": "10",
+    "eleventh": "11",
+    "twelfth": "12",
 }
 
 
@@ -155,6 +168,32 @@ def normalized_phone(value: Any) -> str:
     if len(digits) == 11 and digits.startswith("1"):
         digits = digits[1:]
     return digits if len(digits) == 10 else ""
+
+
+def name_similarity(rw_name: str, health: dict[str, Any]) -> float:
+    """Best score against the full permit name or any part of a shared one.
+
+    Permits often cover several rooms ("CARVERSTEAK (1FL)/ROSEVALE(2FL)").
+    """
+    parts = [
+        normalize_name(re.sub(r"\([^)]*\)", " ", part))
+        for part in str(health.get("EntityName") or "").split("/")
+    ]
+    return max(
+        similarity(rw_name, name)
+        for name in [health["_normalizedName"], *(part for part in parts if part)]
+    )
+
+
+def same_building(rw_street: str, health_address: str) -> bool:
+    """True when house number and street agree once spelling is normalized."""
+    left, right = rw_street.split(), health_address.split()
+    return (
+        len(left) >= 2
+        and left[0].isdigit()
+        and left[: len(right)] == right[: len(left)]
+        and min(len(left), len(right)) >= 2
+    )
 
 
 def similarity(left: str, right: str) -> float:
@@ -260,7 +299,6 @@ def candidate_features(
     rw_name: str,
     rw_address: str,
 ) -> dict[str, Any]:
-    health_name = health["_normalizedName"]
     health_address = health["_normalizedAddress"]
     coordinates = restaurant.get("coordinates") or {}
     distance = miles_between(
@@ -274,7 +312,7 @@ def candidate_features(
         and str((restaurant.get("address") or {}).get("postal_code"))
         == str(health.get("MostRecentZipCode") or "")
     )
-    name_score = similarity(rw_name, health_name)
+    name_score = name_similarity(rw_name, health)
     address_score = similarity(rw_address, health_address)
     distance_score = 0.0 if distance is None else max(0.0, 1 - distance / 0.8)
     total = (
@@ -294,8 +332,19 @@ def candidate_features(
         "distanceMiles": round(distance, 4) if distance is not None else None,
         "sameZip": same_zip,
         "phone": phone_match,
+        "sameBuilding": same_building(
+            normalize_address((restaurant.get("address") or {}).get("street")),
+            health_address,
+        ),
         "total": round(total, 4),
     }
+
+
+def permit_preference(health: dict[str, Any]) -> tuple[bool, int]:
+    return (
+        health.get("Grade") in {"A", "B", "C"},
+        int(health.get("CurrentDecalNumber") or 0),
+    )
 
 
 def is_confident(features: dict[str, Any]) -> bool:
@@ -306,6 +355,8 @@ def is_confident(features: dict[str, Any]) -> bool:
     very_nearby = distance is not None and distance <= 0.10
     same_zip = features["sameZip"]
 
+    if features.get("sameBuilding") and very_nearby and name >= 0.6:
+        return True
     if features["phone"] and (name >= 0.48 or address >= 0.72 or very_nearby):
         return True
     if name >= 0.98 and (same_zip or nearby or address >= 0.68):
@@ -383,6 +434,22 @@ def match_restaurants(
             )
             ranked.append((features, health))
         ranked.sort(key=lambda item: item[0]["total"], reverse=True)
+
+        # A re-permitted restaurant appears twice under one name and address.
+        # Prefer the permit that has actually been graded, then the newest one
+        # (CAMIS numbers increase), instead of giving up.
+        if len(ranked) > 1:
+            top = ranked[0][1]
+            twins = [
+                item
+                for item in ranked
+                if item[1]["_normalizedName"] == top["_normalizedName"]
+                and item[1]["_normalizedAddress"] == top["_normalizedAddress"]
+            ]
+            if len(twins) > 1:
+                preferred = max(twins, key=lambda item: permit_preference(item[1]))
+                others = [item for item in ranked if item not in twins]
+                ranked = [preferred, *others]
 
         best = ranked[0] if ranked else None
         runner_up = ranked[1] if len(ranked) > 1 else None
@@ -562,6 +629,10 @@ def main() -> None:
 
     print("Matching Restaurant Week venues…")
     matches, report = match_restaurants(restaurants, health_rows, phone_camises)
+    by_camis = {str(row.get("CurrentDecalNumber")): row for row in health_rows}
+    for slug, fix in json.loads(Path("overrides.json").read_text("utf-8"))["health"].items():
+        if fix["camis"] in by_camis and any(item["slug"] == slug for item in restaurants):
+            matches[slug] = (by_camis[fix["camis"]], {"override": fix["why"]})
     print(f"  confidently matched {len(matches)}/{len(restaurants)} restaurants")
 
     args.report.parent.mkdir(parents=True, exist_ok=True)

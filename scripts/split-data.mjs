@@ -1,0 +1,123 @@
+// Split the full dataset so the list paints before the bulky parts arrive.
+// public/data/restaurants.json stays the single source; public/data/ui/ is
+// generated (and git-ignored) by the dev and build commands.
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+
+const read = (path) => JSON.parse(readFileSync(path, "utf8"));
+const write = (name, value) =>
+  writeFileSync(`public/data/ui/${name}.json`, JSON.stringify(value));
+
+mkdirSync("public/data/ui", { recursive: true });
+
+const optional = (path, fallback) => (existsSync(path) ? read(path) : fallback);
+
+const dataset = read("public/data/restaurants.json");
+const structured = optional("public/data/menus.json", { menus: {} }).menus;
+const healthHistory = optional("public/data/health-history.json", { restaurants: {}, codes: {} });
+const plainName = (name) =>
+  name.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const slugs = new Set(dataset.restaurants.map((restaurant) => restaurant.slug));
+const reviews = optional("public/data/deals.json", []);
+const reviewBySlug = new Map(reviews.map((review) => [review.slug, review]));
+// Reviews of places missing from the list they were written against wait for a name match.
+const reviewByName = new Map(
+  reviews.filter((review) => !slugs.has(review.slug)).map((review) => [plainName(review.name), review]),
+);
+const bookingLinks = optional("public/data/booking-links.json", { restaurants: {} }).restaurants;
+const overrides = read("overrides.json");
+const listSeason = dataset.event.name.replace(/^NYC Restaurant Week\s*/i, "");
+for (const restaurant of dataset.restaurants) {
+  const fixedHealth = overrides.health[restaurant.slug];
+  if (restaurant.healthInspection?.camis === fixedHealth?.camis && fixedHealth) {
+    restaurant.healthInspection.matchNote = fixedHealth.why;
+  }
+}
+const deals = {};
+const menus = {};
+const violations = {};
+for (const restaurant of dataset.restaurants) {
+  const review = reviewBySlug.get(restaurant.slug) ?? reviewByName.get(plainName(restaurant.name));
+  if (review) {
+    const { verdict, rank, meal, saving, savingBasis, evidence, season } = review;
+    // "$45 lunch" no longer applies if the current list has no $45 meal at all.
+    const reviewed = [...meal.matchAll(/\$(\d+)/g)].map((match) => Number(match[1]));
+    const offered = Object.values(restaurant.mealPrices).flat();
+    restaurant.deal = { verdict, rank, meal, saving, savingBasis, evidence, season };
+    if (season !== listSeason) restaurant.deal.older = true;
+    if (offered.length && !reviewed.some((price) => offered.includes(price))) {
+      restaurant.deal.priceGone = true;
+    }
+    deals[restaurant.slug] = {
+      regular: review.regular,
+      // These three sentences are written by the build script's saving thresholds.
+      byRule: /^(Even ordering the priciest|A big gap on paper|Little proven saving)/.test(review.why),
+      trackerSaving: review.bestCaseSaving,
+      why: review.why,
+      catch: review.catch,
+      recommends: review.recommends,
+      disagrees: review.disagrees,
+      winter2027: review.winter2027,
+      // The restaurant page already links its listing, website and menu.
+      links: review.links.filter(({ label }) => /prices|prix/i.test(label)),
+    };
+  }
+  const fixedBooking = overrides.booking[restaurant.slug];
+  const openTableId = restaurant.reservation?.partner === "OpenTable" && restaurant.reservation.partner_id;
+  if (fixedBooking) {
+    restaurant.booking = {
+      service: fixedBooking.service,
+      url: fixedBooking.url,
+      foundOn: restaurant.website,
+    };
+  } else if (/^\d+$/.test(openTableId || "")) {
+    restaurant.booking = {
+      service: "OpenTable",
+      url: `https://www.opentable.com/restaurant/profile/${openTableId}`,
+    };
+  } else if (bookingLinks[restaurant.slug]) {
+    const { service, url, foundOn } = bookingLinks[restaurant.slug];
+    restaurant.booking = { service, url, foundOn };
+  }
+  const badLink = overrides.menuLinkRemoved[restaurant.slug];
+  if (badLink) {
+    restaurant.menu.url = null;
+    delete structured[restaurant.slug];
+  }
+  if (restaurant.menu?.text) {
+    const parsed = structured[restaurant.slug];
+    menus[restaurant.slug] =
+      parsed?.quality === "good"
+        ? { menus: parsed.menus }
+        : { text: parsed?.text ?? restaurant.menu.text };
+    delete restaurant.menu.text;
+  }
+  if (restaurant.healthInspection?.violations?.length) {
+    violations[restaurant.slug] = restaurant.healthInspection.violations;
+    delete restaurant.healthInspection.violations;
+  }
+}
+write("list", dataset);
+write("deals", deals);
+write("menus", menus);
+write("violations", violations);
+
+write("health-history", healthHistory);
+
+const history = optional("public/data/history.json", {
+  generatedAt: "",
+  seasons: [],
+  restaurants: {},
+});
+const pastMenus = optional("public/data/history-menus.json", {});
+for (const [slug, entry] of Object.entries(history.restaurants)) {
+  for (const [season, record] of Object.entries(entry.seasons)) {
+    if (record.menuText) (pastMenus[slug] ??= {})[season] = record.menuText;
+    delete record.menuText;
+    record.hasMenuText = Boolean(pastMenus[slug]?.[season]);
+  }
+}
+write("history", history);
+write("history-menus", pastMenus);
+console.log(
+  `UI data: ${dataset.restaurants.length} restaurants, ${Object.keys(deals).length} deal reviews, ${Object.keys(menus).length} menus, ${history.seasons.length} seasons`,
+);

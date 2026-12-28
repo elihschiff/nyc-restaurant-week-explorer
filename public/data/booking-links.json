@@ -1,0 +1,760 @@
+{
+ "checkedAt": "2026-12-28",
+ "restaurants": {
+  "1803-nyc": {
+   "foundOn": "https://1803nyc.com",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/reservations/1803nyc"
+  },
+  "8282": {
+   "foundOn": "https://www.eightwoeightwo.com/reservations",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/8282"
+  },
+  "a-pasta-bar": {
+   "foundOn": "https://apastabar.com/new-york/reservations/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/a-pasta-bar"
+  },
+  "akoya": {
+   "foundOn": "https://www.theknickerbocker.com/dine-drink/akoya/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/akoya"
+  },
+  "alice": {
+   "foundOn": "https://alicenyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/alice-restaurant-nyc"
+  },
+  "amelie-upper-west-side": {
+   "foundOn": "https://www.ameliewinebar.com/uws",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/amelie-upper-west-side"
+  },
+  "american-cut-steakhouse-tribeca": {
+   "foundOn": "https://www.americancutsteakhouse.com/location/american-cut-tribeca/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/r/american-cut-steakhouse-reservations-new-york"
+  },
+  "anassa-taverna-astoria": {
+   "foundOn": "https://anassataverna.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/anassa-taverna-astoria"
+  },
+  "anassa-taverna-downtown": {
+   "foundOn": "https://anassataverna.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/anassa-taverna-downtown"
+  },
+  "antica-pesa": {
+   "foundOn": "https://www.anticapesa.com/antica-pesa-newyork/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/antica-pesa"
+  },
+  "aqua-new-york": {
+   "foundOn": "https://aqua-nyc.com",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/explore/aquanyc/reservations/create/search"
+  },
+  "archer-goat": {
+   "foundOn": "https://www.archerandgoat.com/reservations",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/archer-and-goat"
+  },
+  "aromi": {
+   "foundOn": "https://www.arominyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/aromi"
+  },
+  "arthur-and-sons-murray-hill": {
+   "foundOn": "https://arthurandsonsnyc.com/pages/murray-hill",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/arthur-and-sons-murray-hill"
+  },
+  "atlantis-prime": {
+   "foundOn": "https://atlantisprimerestaurant.com/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/restaurant/profile/1432876"
+  },
+  "atoboy": {
+   "foundOn": "https://www.atoboynyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/atoboy"
+  },
+  "ayza-wine-and-chocolate-bar": {
+   "foundOn": "https://ayzanyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/ayza-wine-and-chocolate-bar"
+  },
+  "baciccia-pizza-e-cucina": {
+   "foundOn": "https://bacicciabrooklyn.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/baciccia-pizza-e-cucina"
+  },
+  "bar-bianchi": {
+   "foundOn": "https://www.barbianchinyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/bar-bianchi"
+  },
+  "bar-chuzo": {
+   "foundOn": "https://www.barchuzo.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/bar-chuzo"
+  },
+  "bar-sprezzatura": {
+   "foundOn": "https://www.barsprezzaturanyc.com",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/reservations/barsprezzaturany"
+  },
+  "barbalu-bklyn": {
+   "foundOn": "https://www.barbalu.com/reservation",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/barbalu-brooklyn"
+  },
+  "barlume": {
+   "foundOn": "https://barlume.com/reserve",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/explore/downstairsatbarlume/reservations/create/search"
+  },
+  "bobo": {
+   "foundOn": "https://www.bobonyc.com/reservations/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/restaurant/profile/17293"
+  },
+  "boro-brine": {
+   "foundOn": "https://www.borobrine.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/boro-brine"
+  },
+  "bryant-park-grill": {
+   "foundOn": "https://bryantparkgrillnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/bryant-park-grill"
+  },
+  "casa-lever": {
+   "foundOn": "https://www.casalever.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/casa-lever"
+  },
+  "casa-oaxaca": {
+   "foundOn": "https://www.casaoaxacany.com/reservations/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/restaurant/profile/1564411"
+  },
+  "cebu-bar-and-bistro": {
+   "foundOn": "https://www.cebubrooklyn.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/cebu-bistro"
+  },
+  "champers-social-club": {
+   "foundOn": "https://www.champerssocialclub.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/champers-social-club"
+  },
+  "chela": {
+   "foundOn": "https://www.chelaparkslope.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/chela"
+  },
+  "chito-gvrito-nyc": {
+   "foundOn": "https://www.chito-gvritonyc.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/chito-gvrito"
+  },
+  "ci-siamo": {
+   "foundOn": "https://www.cisiamo.com/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/r/ci-siamo-boston-reservations-boston"
+  },
+  "city-vineyard": {
+   "foundOn": "https://citywinery.com/pages/locations/city-vineyard",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/city-vineyard"
+  },
+  "city-winery": {
+   "foundOn": "https://citywinery.com/pages/locations/new-york-city",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/city-winery-new-york-in-hudson-river-park"
+  },
+  "code-red-restaurant-and-lounge": {
+   "foundOn": "https://coderedrestaurant.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/code-red-ny"
+  },
+  "cosme-flatiron-district": {
+   "foundOn": "https://cosmenyc.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/cosme"
+  },
+  "crown-shy": {
+   "foundOn": "https://www.crownshy.nyc",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/crown-shy"
+  },
+  "cuna-nyc": {
+   "foundOn": "https://www.cuna.nyc",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/cuna-nyc"
+  },
+  "dagg-thai": {
+   "foundOn": "https://daggthainyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/dagg-thai"
+  },
+  "danji": {
+   "foundOn": "https://danjinyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/danji"
+  },
+  "dear-strangers": {
+   "foundOn": "https://dearstrangersnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/dear-strangers-nyc"
+  },
+  "diwine": {
+   "foundOn": "https://www.diwineonline.com/",
+   "service": "Tock",
+   "url": "https://www.exploretock.com/diwineonline"
+  },
+  "domodomo": {
+   "foundOn": "https://www.domodomorestaurant.com/domodomonyc",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/domodomo-new-york"
+  },
+  "don-don-korean-bbq": {
+   "foundOn": "https://dondonnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/don-don"
+  },
+  "double-knot-nyc": {
+   "foundOn": "https://www.doubleknotnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/double-knot-midtown"
+  },
+  "dowlings-at-the-carlyle": {
+   "foundOn": "https://www.rosewoodhotels.com/en/the-carlyle-new-york/dining/dowlings-at-the-carlyle",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/dowlings-at-the-carlyle"
+  },
+  "dubuhaus": {
+   "foundOn": "https://www.dubuhaus.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/dubuhaus"
+  },
+  "edoya": {
+   "foundOn": "https://www.edoyasushi.org/reservations",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/edoya-sushi"
+  },
+  "felice-15-gold-street": {
+   "foundOn": "https://www.felicerestaurants.com/felice-15-gold-street/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/felice-15-gold-street"
+  },
+  "felice-56": {
+   "foundOn": "https://www.felicerestaurants.com/felice-56/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/felice-56"
+  },
+  "felice-64": {
+   "foundOn": "https://www.felicerestaurants.com/felice-64/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/felice-64"
+  },
+  "felice-columbus": {
+   "foundOn": "https://www.felicerestaurants.com/felice-columbus/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/felice-columbus"
+  },
+  "felice-flatiron": {
+   "foundOn": "https://www.felicerestaurants.com/felice-flatiron/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/felice-flatiron"
+  },
+  "felice-montague": {
+   "foundOn": "https://www.felicerestaurants.com/felice-montague/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/felice-montague"
+  },
+  "felice-on-hudson": {
+   "foundOn": "https://www.felicerestaurants.com/felice-hudson/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/felice-hudson"
+  },
+  "folk": {
+   "foundOn": "https://www.folkbrooklyn.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/folk"
+  },
+  "four-twenty-five": {
+   "foundOn": "https://www.425parkrestaurant.com",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/explore/fourtwentyfive/reservations/create/search"
+  },
+  "greywind": {
+   "foundOn": "https://www.greywindnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/greywind"
+  },
+  "grotta-azzurra-restaurant": {
+   "foundOn": "https://www.bluegrotta.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/grotta-azzurra-restaurant"
+  },
+  "hanaya-omakase": {
+   "foundOn": "https://www.instagram.com/hanayanyc",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/hanaya-omakase"
+  },
+  "hasaki": {
+   "foundOn": "https://www.hasakinyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/hasaki"
+  },
+  "hearth": {
+   "foundOn": "https://www.restauranthearth.com/reservations/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/hearth"
+  },
+  "heritage-grand-bakery": {
+   "foundOn": "https://www.heritagegrandbakery.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/heritage-grand-bakery"
+  },
+  "indian-table": {
+   "foundOn": "https://indiantableny.com/new-reservation/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/indian-table"
+  },
+  "ino": {
+   "foundOn": "https://www.inonyc.com/reservations-new/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/restaurant/profile/1474384"
+  },
+  "ishq": {
+   "foundOn": "https://www.ishq.nyc",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/ishq"
+  },
+  "jacques-brasserie": {
+   "foundOn": "https://jacquesbrasserie.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/jacques-brasserie"
+  },
+  "jing-li": {
+   "foundOn": "https://jinglinyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/jing-li"
+  },
+  "kashkaval-garden": {
+   "foundOn": "https://www.kashkavalgarden.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/kashkaval-garden"
+  },
+  "kubeh": {
+   "foundOn": "https://www.eatkubeh.com/reserve",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/kubeh"
+  },
+  "la-tete-dor": {
+   "foundOn": "https://www.latetedorbydaniel.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/la-tete-dor"
+  },
+  "la-voglia": {
+   "foundOn": "https://lavoglianyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/la-voglia"
+  },
+  "lalyn": {
+   "foundOn": "https://www.lalynnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/lalyn"
+  },
+  "laut": {
+   "foundOn": "https://lautnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/laut"
+  },
+  "le-district-bar-and-bistro": {
+   "foundOn": "https://www.ledistrict.com/bar-bistro",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/le-district-bar-"
+  },
+  "le-gratin": {
+   "foundOn": "https://legratinnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/le-gratin"
+  },
+  "leons": {
+   "foundOn": "https://www.leonsnyc.com/reservations/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/r/leons-reservations-new-york-city"
+  },
+  "little-thai-kitchen": {
+   "foundOn": "https://littlethaikitchenmidtown.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/little-thai-kitchen"
+  },
+  "lore": {
+   "foundOn": "https://www.lorebrooklyn.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/lore-brooklyn"
+  },
+  "ma-de": {
+   "foundOn": "https://www.ma-de-nyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/ma-de-nyc"
+  },
+  "maggies-place": {
+   "foundOn": "https://www.maggiesnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/maggies-place"
+  },
+  "maison-madison": {
+   "foundOn": "https://www.maisonmadisonny.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/maison-madison"
+  },
+  "malii-gramercy": {
+   "foundOn": "https://www.maliigramercy.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/malii-gramercy"
+  },
+  "malvan": {
+   "foundOn": "https://malvannyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/malvan"
+  },
+  "manhatta": {
+   "foundOn": "https://www.manhattarestaurant.com",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/r/manhatta-new-york"
+  },
+  "margaux-by-la-sirene": {
+   "foundOn": "https://margaux.lasirene.nyc",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/margaux-by-la-sirene"
+  },
+  "mari-ne-handroll": {
+   "foundOn": "https://www.marinenyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/mari-ne-handroll"
+  },
+  "marks-off-madison": {
+   "foundOn": "https://marksoffmadison.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/marks-off-madison"
+  },
+  "marlow-bistro": {
+   "foundOn": "https://www.marlowbistro.com",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/r/marlow-bistro-new-york"
+  },
+  "michaels-restaurant": {
+   "foundOn": "https://michaelsnewyork.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/michaels-restaurant"
+  },
+  "miriam-upper-east-side": {
+   "foundOn": "https://ues.miriamrestaurant.com",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/explore/miriamuppereastside/reservations/create/search"
+  },
+  "miriam-upper-west-side": {
+   "foundOn": "https://uws.miriamrestaurant.com",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/explore/miriamupperwestside/reservations/create/search"
+  },
+  "miru": {
+   "foundOn": "https://otomirunyc.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/oto-miru"
+  },
+  "mishik": {
+   "foundOn": "https://mishiknyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/mishik"
+  },
+  "mito-bayside": {
+   "foundOn": "https://themito.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/mito-bayside"
+  },
+  "mito-forest-hills": {
+   "foundOn": "https://themito.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/mito-forest-hills"
+  },
+  "mito-fort-greene": {
+   "foundOn": "https://themito.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/mito-fort-greene"
+  },
+  "mokyo": {
+   "foundOn": "https://www.mokyony.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/mokyo"
+  },
+  "moono": {
+   "foundOn": "https://www.moononyc.com",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/explore/moono/reservations/create/search"
+  },
+  "morandi": {
+   "foundOn": "https://www.morandiny.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/morandi"
+  },
+  "musaek": {
+   "foundOn": "https://www.musaek.nyc",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/musaek"
+  },
+  "naks": {
+   "foundOn": "https://www.naks.nyc",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/explore/naks/reservations/create/search"
+  },
+  "nar-restaurant": {
+   "foundOn": "https://narrestaurant.nyc/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/nar-restaurant"
+  },
+  "narkara": {
+   "foundOn": "https://www.narkaranyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/narkara"
+  },
+  "niku-x": {
+   "foundOn": "https://nikux.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/niku-x"
+  },
+  "nubiani-midtown-east": {
+   "foundOn": "https://www.nubianinyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/nubiani-midtown-east"
+  },
+  "olio-e-piu-bryant-park": {
+   "foundOn": "https://www.olioepiu.com/bryant-park-reservation/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/restaurant/profile/1477168"
+  },
+  "oncheon": {
+   "foundOn": "https://oncheonnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/oncheon-nyc"
+  },
+  "palo-santo": {
+   "foundOn": "https://www.palosantorestaurant.com/reservations",
+   "service": "Yelp",
+   "url": "https://www.yelp.com/reservations/palo-santo-brooklyn"
+  },
+  "passerine": {
+   "foundOn": "https://www.passerinenyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/passerine-ny"
+  },
+  "pastai": {
+   "foundOn": "https://www.pastainyc.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/pastai"
+  },
+  "pepolino": {
+   "foundOn": "https://www.pepolino.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/pepolino"
+  },
+  "petes-tavern": {
+   "foundOn": "https://www.petestavern.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/petes-tavern"
+  },
+  "pinky-swear": {
+   "foundOn": "https://pinkyswearnyc.com/reservations/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/r/pinky-swear-new-york"
+  },
+  "prohibition": {
+   "foundOn": "https://prohibition.net",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/prohibition-new-york"
+  },
+  "pylos": {
+   "foundOn": "https://pylosrestaurant.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/pylos"
+  },
+  "qanoon": {
+   "foundOn": "https://qanoonnyc.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/qanoon"
+  },
+  "red-hook-lobster-pound": {
+   "foundOn": "https://www.redhooklobster.com/location/red-hook/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/red-hook-lobster-pound"
+  },
+  "riverpark": {
+   "foundOn": "https://www.riverparknyc.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/riverpark-nyc"
+  },
+  "roeys": {
+   "foundOn": "https://www.roeysnyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/roeys"
+  },
+  "rynn-thai-restaurant-and-bar": {
+   "foundOn": "https://www.rynnnyc.com",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/r/rynn-thai-restaurant-and-bar-new-york"
+  },
+  "sadies": {
+   "foundOn": "https://www.sadies.nyc",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/explore/sadiesnewyork"
+  },
+  "sagaponack": {
+   "foundOn": "https://www.saganewyork.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/sagaponack"
+  },
+  "salt-charcoal": {
+   "foundOn": "https://www.saltandcharcoal.com/reservations-resy",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/salt-and-charcoal"
+  },
+  "sant-ambroeus-brookfield": {
+   "foundOn": "https://www.santambroeus.com/pages/location-brookfield-place",
+   "service": "Resy",
+   "url": "https://resy.com/cities/li/san-ambroeus-brookfield-place"
+  },
+  "steak-frites-bistro": {
+   "foundOn": "https://www.steakfritesbistro.com/book-now/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/steak-frites"
+  },
+  "suprema-provisions": {
+   "foundOn": "https://www.supremanyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/suprema-provisions"
+  },
+  "sushi-ann": {
+   "foundOn": "https://www.sushiann.net",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/sushi-ann"
+  },
+  "sweet-catch": {
+   "foundOn": "https://www.sweetcatchbk.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/sweet-catch-brooklyn"
+  },
+  "t-bar": {
+   "foundOn": "https://www.tbar.nyc/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/t-bar-nyc"
+  },
+  "tachi": {
+   "foundOn": "https://www.tachinyc.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/tachi-ny"
+  },
+  "talavera": {
+   "foundOn": "https://talaverany.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/talavera"
+  },
+  "tanoreen": {
+   "foundOn": "https://www.tanoreen.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/tanoreen"
+  },
+  "tha-phraya": {
+   "foundOn": "https://www.thaphraya.com",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/restaurant/profile/1364308"
+  },
+  "the-dolar-shop-hot-pot": {
+   "foundOn": "https://www.dolarshop.com/location/manhattan-location",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/the-dolar-shop-hot-pot-manhattan"
+  },
+  "the-fulton": {
+   "foundOn": "https://www.thefulton.nyc",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/explore/thefulton"
+  },
+  "the-splendid": {
+   "foundOn": "https://www.thesplendid.nyc",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/the-splendid"
+  },
+  "tonchin-brooklyn": {
+   "foundOn": "https://www.tonchinus.com/reservations",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/tonchin-brooklyn"
+  },
+  "traveler": {
+   "foundOn": "https://www.travelernyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/traveler"
+  },
+  "travelers-poets-and-friends": {
+   "foundOn": "https://travelerspoetsandfriends.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/travelers-poets-and-friends"
+  },
+  "tucci": {
+   "foundOn": "https://www.tuccinyc.com",
+   "service": "SevenRooms",
+   "url": "https://www.sevenrooms.com/explore/tuccis/reservations/create/search"
+  },
+  "tuome": {
+   "foundOn": "https://www.tuomenyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/tuome"
+  },
+  "union-square-cafe": {
+   "foundOn": "https://www.unionsquarecafe.com",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/restaurant/profile/213"
+  },
+  "uva-next-door": {
+   "foundOn": "https://www.uvanextdoor.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/uva-next-door"
+  },
+  "veerays": {
+   "foundOn": "https://www.veerays.com/reservations",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/r/veerays-reservations-new-york"
+  },
+  "vin-sur-vingt-e-51st-st": {
+   "foundOn": "https://www.vsvwinebars.com/location/vin-sur-vingt-wine-bar-bistro-e-51st-st/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/r/vin-sur-vingt-bistro-nyc-reservations-new-york"
+  },
+  "when-in-bangkok": {
+   "foundOn": "https://www.wib-nyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/when-in-bangkok"
+  },
+  "yama-ramen": {
+   "foundOn": "https://yamaramen.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/yama-ramen"
+  },
+  "yongchuan": {
+   "foundOn": "https://yongchuannyc.com/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/yong-chuan-nyc"
+  },
+  "yoon-haeundae-galbi": {
+   "foundOn": "https://www.yoon-nyc.com",
+   "service": "Resy",
+   "url": "https://resy.com/cities/ny/yoon-haeundae-galbi"
+  }
+ }
+}

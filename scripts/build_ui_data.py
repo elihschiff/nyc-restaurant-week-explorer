@@ -127,7 +127,8 @@ def main() -> None:
     parser.add_argument(
         "--input",
         type=Path,
-        default=Path("data/summer-2026-2026-07-18/nyc_restaurant_week_summer_2026.json"),
+        required=True,
+        help="The normalized JSON written by scrape_restaurant_week.py",
     )
     parser.add_argument(
         "--output", type=Path, default=Path("public/data/restaurants.json")

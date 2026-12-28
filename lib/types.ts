@@ -1,3 +1,6 @@
+import type { BookingLink } from "./booking";
+import type { DealSummary } from "./deals";
+
 export type Coordinates = {
   lat: number;
   lon?: number;
@@ -20,18 +23,20 @@ export type HealthInspection = {
   inspectionResult: string | null;
   violationCount: number;
   criticalViolationCount: number;
-  violations: Array<{
-    description: string;
-    critical: boolean;
-  }>;
   inspectionHistory: HealthInspectionSummary[];
   officialUrl: string;
   matchedName: string;
+  /** Why this record was matched by hand, for the few that needed it. */
+  matchNote?: string;
   matchedAddress: string;
   matchedAt: string;
 };
 
+export type Violation = { description: string; critical: boolean };
+
 export type Restaurant = {
+  deal?: DealSummary;
+  booking?: BookingLink;
   name: string;
   slug: string;
   officialDetailUrl: string;
@@ -60,7 +65,6 @@ export type Restaurant = {
   collections: string[];
   menu: {
     url: string | null;
-    text: string | null;
     pages: number | null;
     extractionMethod: string | null;
   } | null;
@@ -115,9 +119,10 @@ export type SortMode =
   | "name"
   | "distance"
   | "price"
-  | "offers"
   | "weeks"
   | "neighborhood"
+  | "splurge"
+  | "saving"
   | "health-grade"
   | "health-score";
 
@@ -134,6 +139,10 @@ export type FilterState = {
   dietaryNeeds: string[];
   amenities: string[];
   healthGrades: string[];
+  usualPrices: string[];
+  changes: string[];
+  deals: string[];
+  evidence: string[];
   healthScoreMin: number | null;
   healthScoreMax: number | null;
   hasMenu: boolean;
@@ -155,6 +164,10 @@ export const EMPTY_FILTERS: FilterState = {
   dietaryNeeds: [],
   amenities: [],
   healthGrades: [],
+  usualPrices: [],
+  changes: [],
+  deals: [],
+  evidence: [],
   healthScoreMin: null,
   healthScoreMax: null,
   hasMenu: false,

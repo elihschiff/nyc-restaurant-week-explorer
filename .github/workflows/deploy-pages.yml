@@ -5,6 +5,9 @@ on:
     branches:
       - main
   workflow_dispatch:
+  # Weekly, so health grades stay current between seasons.
+  schedule:
+    - cron: "23 9 * * 2"
 
 permissions:
   contents: read
@@ -30,6 +33,16 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      # Uses the committed records if the city's site is down. Not committed back.
+      - name: Get the latest health records
+        if: github.event_name != 'push'
+        timeout-minutes: 15
+        continue-on-error: true
+        run: |
+          python3 scripts/enrich_health_inspections.py --refresh --output "$RUNNER_TEMP/restaurants.json"
+          mv "$RUNNER_TEMP/restaurants.json" public/data/restaurants.json
+          python3 scripts/build_health_archive.py || git checkout -- health-archive public/data/health-history.json
 
       - name: Build static site
         env:

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, type CSSProperties } from "react";
+import { useMemo, useState, type CSSProperties, type ReactNode } from "react";
 import {
   Check,
   ChevronDown,
@@ -17,7 +17,11 @@ import {
   HEALTH_GRADE_ORDER,
   displayHealthGrade,
   displayWeek,
+  priceLevel,
 } from "@/lib/explorer";
+import InfoTip from "./info-tip";
+import { EVIDENCE_LABELS, VERDICT_HELP, VERDICT_LABELS } from "@/lib/deals";
+import { CHANGE_LABELS } from "@/lib/history";
 
 export type FacetOption = { value: string; count: number };
 
@@ -31,6 +35,10 @@ export type ExplorerFacets = {
   dietaryNeeds: FacetOption[];
   amenities: FacetOption[];
   healthGrades: FacetOption[];
+  usualPrices: FacetOption[];
+  changes: FacetOption[];
+  deals: FacetOption[];
+  evidence: FacetOption[];
   healthScoreRange: { min: number; max: number } | null;
 };
 
@@ -46,12 +54,18 @@ type ArrayFilterKey =
   | "accessibility"
   | "dietaryNeeds"
   | "amenities"
-  | "healthGrades";
+  | "healthGrades"
+  | "usualPrices"
+  | "changes"
+  | "deals"
+  | "evidence";
 
 type FilterPanelProps = {
   filters: FilterState;
   facets: ExplorerFacets;
   activeCount: number;
+  resultCount: number;
+  comparedWith: string | null;
   hasLocation: boolean;
   onChange: (filters: FilterState) => void;
   onReset: () => void;
@@ -67,6 +81,8 @@ function FacetSection({
   searchable = false,
   defaultOpen = true,
   labelTransform,
+  keepOrder = false,
+  help,
 }: {
   title: string;
   options: FacetOption[];
@@ -75,6 +91,8 @@ function FacetSection({
   searchable?: boolean;
   defaultOpen?: boolean;
   labelTransform?: (value: string) => string;
+  keepOrder?: boolean;
+  help?: ReactNode;
 }) {
   const [query, setQuery] = useState("");
   const [expanded, setExpanded] = useState(false);
@@ -84,11 +102,13 @@ function FacetSection({
     const values = normalized
       ? options.filter((option) => option.value.toLocaleLowerCase().includes(normalized))
       : options;
+    if (keepOrder) return values;
     return [...values].sort((a, b) => {
       const selectedDelta = Number(selected.includes(b.value)) - Number(selected.includes(a.value));
       return selectedDelta || b.count - a.count || a.value.localeCompare(b.value);
     });
-  }, [options, query, selected]);
+  }, [keepOrder, options, query, selected]);
+  if (!options.length) return null;
   const visible = expanded || query ? filtered : filtered.slice(0, 8);
 
   return (
@@ -103,6 +123,11 @@ function FacetSection({
         <ChevronDown size={15} aria-hidden="true" />
       </summary>
       <div className="filter-section-body">
+        {help ? (
+          <InfoTip label={title} text="What do these mean?">
+            {help}
+          </InfoTip>
+        ) : null}
         {searchable && options.length > 8 ? (
           <label className="facet-search">
             <Search size={14} />
@@ -150,6 +175,8 @@ export default function FilterPanel({
   filters,
   facets,
   activeCount,
+  resultCount,
+  comparedWith,
   hasLocation,
   onChange,
   onReset,
@@ -204,7 +231,6 @@ export default function FilterPanel({
     <aside className="filter-panel" aria-label="Restaurant filters">
       <div className="filter-panel-header">
         <div>
-          <span className="filter-panel-eyebrow">Refine your table</span>
           <h2>
             <SlidersHorizontal size={18} /> Filters
             {activeCount ? <span>{activeCount}</span> : null}
@@ -216,6 +242,26 @@ export default function FilterPanel({
       </div>
 
       <div className="filter-panel-scroll">
+        <FacetSection
+          title="Is it a good deal?"
+          options={Object.keys(VERDICT_LABELS).flatMap(
+            (verdict) => facets.deals.find((option) => option.value === verdict) ?? [],
+          )}
+          selected={filters.deals}
+          onToggle={(value) => toggleArray("deals", value)}
+          labelTransform={(value) => VERDICT_LABELS[value] ?? value}
+          keepOrder
+          help={
+            <dl>
+              {VERDICT_HELP.map(([verdict, text]) => (
+                <div key={verdict}>
+                  <dt>{VERDICT_LABELS[verdict]}</dt>
+                  <dd>{text}</dd>
+                </div>
+              ))}
+            </dl>
+          }
+        />
         <section className="filter-quick-section">
           <div className="filter-mini-title">Lunch price</div>
           <div className="choice-chip-grid choice-chip-grid-three">
@@ -223,7 +269,7 @@ export default function FilterPanel({
               <button
                 type="button"
                 key={price}
-                className={filters.lunchPrices.includes(price) ? "is-active" : ""}
+                aria-pressed={filters.lunchPrices.includes(price)}
                 onClick={() => toggleArray("lunchPrices", price)}
               >
                 ${price}
@@ -237,7 +283,7 @@ export default function FilterPanel({
               <button
                 type="button"
                 key={price}
-                className={filters.dinnerPrices.includes(price) ? "is-active" : ""}
+                aria-pressed={filters.dinnerPrices.includes(price)}
                 onClick={() => toggleArray("dinnerPrices", price)}
               >
                 ${price}
@@ -256,7 +302,7 @@ export default function FilterPanel({
               <button
                 type="button"
                 key={value}
-                className={filters.mealPeriods.includes(value) ? "is-active" : ""}
+                aria-pressed={filters.mealPeriods.includes(value)}
                 onClick={() => toggleArray("mealPeriods", value)}
               >
                 {label}
@@ -270,6 +316,56 @@ export default function FilterPanel({
           options={boroughs}
           selected={filters.boroughs}
           onToggle={(value) => toggleArray("boroughs", value)}
+        />
+        {facets.changes.length ? (
+          <FacetSection
+            title={`Since ${comparedWith ?? "last season"}`}
+            options={facets.changes}
+            selected={filters.changes}
+            onToggle={(value) => toggleArray("changes", value)}
+            labelTransform={(value) => CHANGE_LABELS[value] ?? value}
+          />
+        ) : null}
+        <FacetSection
+          title="How the deal was checked"
+          options={["menu", "tracker", "claims"].flatMap(
+            (kind) => facets.evidence.find((option) => option.value === kind) ?? [],
+          )}
+          selected={filters.evidence}
+          onToggle={(value) => toggleArray("evidence", value)}
+          labelTransform={(value) => EVIDENCE_LABELS[value] ?? value}
+          help={
+            <>
+              <p>How much AI had to go on, from strongest to weakest.</p>
+              <dl>
+                <dt>{EVIDENCE_LABELS.menu}</dt>
+                <dd>AI read the restaurant’s own Restaurant Week menu from a recent season.</dd>
+                <dt>{EVIDENCE_LABELS.tracker}</dt>
+                <dd>
+                  The saving comes from{" "}
+                  <a href="https://www.prix.nyc/" target="_blank" rel="noreferrer">prix.nyc</a>, a
+                  site that compares regular prices. AI did not check the menu closely.
+                </dd>
+                <dt>{EVIDENCE_LABELS.claims}</dt>
+                <dd>Guides or diners wrote about it, but AI could not read a menu to confirm it.</dd>
+              </dl>
+            </>
+          }
+          keepOrder
+        />
+        <FacetSection
+          title="Usual price level"
+          options={[...facets.usualPrices].sort((a, b) => b.value.length - a.value.length)}
+          selected={filters.usualPrices}
+          onToggle={(value) => toggleArray("usualPrices", value)}
+          labelTransform={priceLevel}
+          help={
+            <p>
+              What the restaurant normally costs, as rated by NYC Tourism: 1 is the cheapest and 5
+              the most expensive. It is not the Restaurant Week price.
+            </p>
+          }
+          keepOrder
         />
         <FacetSection
           title="Neighborhood"
@@ -431,8 +527,9 @@ export default function FilterPanel({
         </details>
 
         <FacetSection
-          title="Participation week"
-          options={facets.weeks}
+          title="Week"
+          options={[...facets.weeks].sort((a, b) => a.value.localeCompare(b.value))}
+          keepOrder
           selected={filters.weeks}
           onToggle={(value) => toggleArray("weeks", value)}
           labelTransform={displayWeek}
@@ -473,7 +570,7 @@ export default function FilterPanel({
           <label className="switch-row">
             <span>
               <strong>Published menu</strong>
-              <small>Only show restaurants with a menu PDF</small>
+              <small>Only restaurants that posted a menu</small>
             </span>
             <input
               type="checkbox"
@@ -485,7 +582,7 @@ export default function FilterPanel({
           <label className="switch-row">
             <span>
               <strong>Online reservation</strong>
-              <small>OpenTable partner listings</small>
+              <small>OpenTable, Resy and other direct links</small>
             </span>
             <input
               type="checkbox"
@@ -516,7 +613,7 @@ export default function FilterPanel({
           <RotateCcw size={15} /> Reset
         </button>
         <button type="button" className="filter-done" onClick={onClose}>
-          Show results
+          Show {resultCount.toLocaleString()} result{resultCount === 1 ? "" : "s"}
         </button>
       </div>
     </aside>

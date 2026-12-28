@@ -39,7 +39,7 @@ from urllib.parse import urljoin
 from urllib.request import Request, urlopen
 
 
-LANDING_URL = "https://www.nyctourism.com/program/restaurant-week/"
+LANDING_URL = "https://www.nyctourism.com/restaurant-week/"
 DETAIL_URL_TEMPLATE = "https://www.nyctourism.com/restaurant-week/{slug}/"
 DEFAULT_API_URL = "https://program-api.nyctourism.com/restaurant-week"
 USER_AGENT = (
@@ -252,7 +252,8 @@ def discover_api_configuration(
     if not api_key:
         raise ScrapeError(
             "Could not discover the browser-facing API key from the current site bundles. "
-            "Re-run with --api-key if the site implementation changed."
+            "Before a season's list is published the site ships no key, so check that "
+            "the list is live first. If it is, re-run with --api-key."
         )
     return api_url or DEFAULT_API_URL, api_key, script_urls
 
@@ -1194,10 +1195,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--skip-details", action="store_true")
     parser.add_argument("--skip-menus", action="store_true")
     parser.add_argument(
-        "--event-name", default="NYC Restaurant Week Summer 2026"
+        "--season",
+        required=True,
+        help='Season being captured, for example "Winter 2027"; names the event and the files',
     )
-    parser.add_argument("--event-start", default="2026-07-20")
-    parser.add_argument("--event-end", default="2026-08-16")
+    parser.add_argument("--event-start", required=True, help="First day, YYYY-MM-DD")
+    parser.add_argument("--event-end", required=True, help="Last day, YYYY-MM-DD")
     return parser.parse_args()
 
 
@@ -1338,7 +1341,7 @@ def main() -> int:
         "collections": summary_counts(restaurants, "collections"),
     }
     event = {
-        "name": args.event_name,
+        "name": f"NYC Restaurant Week {args.season}",
         "official_program_start": args.event_start,
         "official_program_end": args.event_end,
         "extensions": (
@@ -1401,7 +1404,7 @@ def main() -> int:
         },
     }
 
-    base = "nyc_restaurant_week_summer_2026"
+    base = "nyc_restaurant_week_" + re.sub(r"[^a-z0-9]+", "_", args.season.casefold()).strip("_")
     log("Writing normalized JSON, raw JSON, NDJSON, CSV, and validation report")
     write_json(output_dir / f"{base}.json", normalized_output)
     write_json(output_dir / f"{base}.raw.json", raw_output)

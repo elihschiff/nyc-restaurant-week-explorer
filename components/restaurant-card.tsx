@@ -1,148 +1,110 @@
 "use client";
 
-import { ArrowUpRight, CalendarDays, Copy, FileText, Heart, MapPin } from "lucide-react";
+import { Heart } from "lucide-react";
 import type { Restaurant } from "@/lib/types";
-import {
-  displayHealthGrade,
-  displayWeek,
-  formatDistance,
-  healthGradeClass,
-  imageFor,
-  uniquePrices,
-} from "@/lib/explorer";
+import { displayHealthGrade, formatDistance, healthGradeClass, imageFor, mealPrices } from "@/lib/explorer";
+import { ReserveLink } from "./booking-view";
+import { DealNote } from "./deal-view";
+import { MEAL_LABELS, type SeasonChange } from "@/lib/history";
 
 type RestaurantCardProps = {
   restaurant: Restaurant;
+  change: SeasonChange;
+  dishMatch: string | null;
   saved: boolean;
-  selected?: boolean;
-  compact?: boolean;
+  selected: boolean;
   onOpen: () => void;
-  onCopyName: () => void;
-  onSelect: () => void;
+  onHover: (slug: string | null) => void;
   onToggleSaved: () => void;
 };
 
+export function ChangeNote({ change }: { change: SeasonChange }) {
+  if (change.status === "new") {
+    return <span className="change change-new">New since {change.comparedWith}</span>;
+  }
+  if (!change.moves.length) return null;
+  return (
+    <>
+      {change.moves.slice(0, 2).map(({ meal, from, to }) => (
+        <span key={meal} className={`change ${to < from ? "change-down" : "change-up"}`}>
+          {MEAL_LABELS[meal]} was ${from}
+        </span>
+      ))}
+    </>
+  );
+}
+
 export default function RestaurantCard({
   restaurant,
+  change,
+  dishMatch,
   saved,
-  selected = false,
-  compact = false,
+  selected,
   onOpen,
-  onCopyName,
-  onSelect,
+  onHover,
   onToggleSaved,
 }: RestaurantCardProps) {
   const image = imageFor(restaurant);
-  const prices = uniquePrices(restaurant);
-  const extended = restaurant.weeksParticipating.some((week) =>
-    /Week [5-7]/.test(week),
-  );
+  const health = restaurant.healthInspection;
+  const offers = (["lunch", "dinner"] as const)
+    .map((meal) => ({ meal, prices: mealPrices(restaurant, meal) }))
+    .filter((offer) => offer.prices.length);
 
   return (
     <article
-      className={`restaurant-card ${compact ? "restaurant-card-compact" : ""} ${
-        selected ? "is-selected" : ""
-      }`}
-      onMouseEnter={onSelect}
-      onFocus={onSelect}
+      className={`card ${selected ? "is-selected" : ""}`}
+      onMouseEnter={() => onHover(restaurant.slug)}
+      onMouseLeave={() => onHover(null)}
     >
-      <button
-        type="button"
-        className="restaurant-card-open-button"
-        onClick={onOpen}
-        aria-label={`View details for ${restaurant.name}`}
-      />
-      <div className="restaurant-card-main">
-        <div className="restaurant-card-image-wrap">
-          {image ? (
-            // Image URLs come from the public NYC Tourism CDN.
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={image}
-              alt={restaurant.gridImage?.alt || restaurant.images[0]?.alt || ""}
-              className="restaurant-card-image"
-              loading="lazy"
-            />
-          ) : (
-            <div className="restaurant-card-placeholder" aria-hidden="true">
-              <span>{restaurant.name.slice(0, 1)}</span>
-            </div>
-          )}
-          <div className="restaurant-card-price">
-            {prices.length
-              ? prices.map((price) => `$${price}`).join(" · ")
-              : "Prix fixe"}
-          </div>
-          {restaurant.menu ? (
-            <div className="restaurant-card-menu-badge">
-              <FileText size={12} /> Menu
-            </div>
-          ) : null}
-          {restaurant.healthInspection ? (
-            <div className={`restaurant-card-health ${healthGradeClass(restaurant.healthInspection.grade)}`}>
-              <strong>{displayHealthGrade(restaurant.healthInspection.grade)}</strong>
-              {restaurant.healthInspection.score !== null ? (
-                <span>{restaurant.healthInspection.score} pts</span>
-              ) : null}
-            </div>
-          ) : null}
-        </div>
-
-        <div className="restaurant-card-content">
-          <div className="restaurant-card-location">
-            <MapPin size={13} aria-hidden="true" />
-            <span>{restaurant.neighborhood}</span>
-            {restaurant.distanceMiles !== undefined ? (
-              <span className="restaurant-card-distance">
-                {formatDistance(restaurant.distanceMiles)}
-              </span>
-            ) : null}
-          </div>
-          <div className="restaurant-card-title-row">
-            <h3>{restaurant.name}</h3>
-            <button
-              type="button"
-              className="restaurant-name-copy"
-              onClick={onCopyName}
-              aria-label={`Copy ${restaurant.name}`}
-              title="Copy restaurant name"
-            >
-              <Copy size={13} />
-            </button>
-          </div>
-          <p className="restaurant-card-cuisine">
-            {restaurant.cuisines.slice(0, 3).join(" · ") || restaurant.borough}
-          </p>
-          {!compact && restaurant.summary ? (
-            <p className="restaurant-card-summary">{restaurant.summary}</p>
-          ) : null}
-          <div className="restaurant-card-footer">
-            <span>
-              <CalendarDays size={13} />
-              {restaurant.weeksParticipating.length} week
-              {restaurant.weeksParticipating.length === 1 ? "" : "s"}
-            </span>
-            {extended ? <span className="extended-label">Extended</span> : null}
-            <span className="card-view-link">
-              Explore <ArrowUpRight size={13} />
-            </span>
-          </div>
-          {compact ? (
-            <div className="restaurant-card-weekline">
-              {restaurant.weeksParticipating.slice(0, 3).map(displayWeek).join(" · ")}
-              {restaurant.weeksParticipating.length > 3 ? " · …" : ""}
-            </div>
-          ) : null}
-        </div>
+      <div className="card-image">
+        {image ? (
+          // Image URLs come from the public NYC Tourism CDN.
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={`${image}?w=640&fm=webp&q=70`} alt="" loading="lazy" decoding="async" />
+        ) : (
+          <span aria-hidden="true">{restaurant.name.slice(0, 1)}</span>
+        )}
       </div>
-
+      <div className="card-body">
+        <h2>
+          <button type="button" className="card-open" onClick={onOpen}>
+            {restaurant.name}
+          </button>
+        </h2>
+        <p className="card-meta">
+          {[restaurant.cuisines[0], restaurant.neighborhood].filter(Boolean).join(" · ")}
+          {restaurant.distanceMiles !== undefined
+            ? ` · ${formatDistance(restaurant.distanceMiles)}`
+            : ""}
+        </p>
+        <p className="card-offers">
+          {offers.map(({ meal, prices }) => (
+            <span key={meal}>
+              {MEAL_LABELS[meal]} <strong>{prices.map((price) => `$${price}`).join(" / ")}</strong>
+            </span>
+          ))}
+        </p>
+        {restaurant.deal ? <p className="card-deal"><DealNote deal={restaurant.deal} /></p> : null}
+        {dishMatch ? <p className="card-dish">On the menu: {dishMatch}</p> : null}
+        <p className="card-notes">
+          {health ? (
+            <span className={`grade ${healthGradeClass(health.grade)}`}>
+              {displayHealthGrade(health.grade)}
+            </span>
+          ) : null}
+          {restaurant.menu ? null : <span className="muted">No menu posted</span>}
+          <ChangeNote change={change} />
+          {restaurant.booking ? <ReserveLink booking={restaurant.booking} name={restaurant.name} /> : null}
+        </p>
+      </div>
       <button
         type="button"
-        className={`restaurant-save-button ${saved ? "is-saved" : ""}`}
+        className={`save-button ${saved ? "is-saved" : ""}`}
         onClick={onToggleSaved}
-        aria-label={saved ? `Remove ${restaurant.name} from saved` : `Save ${restaurant.name}`}
+        aria-pressed={saved}
+        aria-label={`Save ${restaurant.name}`}
       >
-        <Heart size={17} fill={saved ? "currentColor" : "none"} />
+        <Heart size={18} fill={saved ? "currentColor" : "none"} />
       </button>
     </article>
   );

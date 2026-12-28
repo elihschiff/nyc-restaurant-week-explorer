@@ -1,0 +1,143 @@
+{
+  "checkedAt": "2026-12-28T22:50:10Z",
+  "sourceDate": "2026-12-25",
+  "restaurants": 60604,
+  "restaurantsNoLongerInSource": 29082,
+  "restaurantsNeverInspected": 6543,
+  "inspections": 478189,
+  "inspectionsNoLongerInSource": 385057,
+  "inspectionsRevised": 8368,
+  "violations": 1299391,
+  "firstInspection": "2007-08-10",
+  "lastInspection": "2026-12-23",
+  "inspectionsByYear": {
+    "2007": 18,
+    "2008": 7,
+    "2009": 1,
+    "2010": 3,
+    "2011": 1361,
+    "2012": 27229,
+    "2013": 51039,
+    "2014": 58719,
+    "2015": 59364,
+    "2016": 48933,
+    "2017": 29997,
+    "2018": 45608,
+    "2019": 52262,
+    "2020": 11074,
+    "2021": 56,
+    "2022": 1521,
+    "2023": 10720,
+    "2024": 23940,
+    "2025": 26481,
+    "2026": 29856
+  },
+  "inspectionsByType": {
+    "Accelerated Inspection Program / Initial Inspection": 4,
+    "Accelerated Inspection Program / Reopening Inspection": 2,
+    "Accelerated Inspection Program / Second Compliance Inspection": 2,
+    "Administrative Miscellaneous / Compliance Inspection": 702,
+    "Administrative Miscellaneous / Initial Inspection": 27407,
+    "Administrative Miscellaneous / Re-inspection": 7619,
+    "Administrative Miscellaneous / Reopening Inspection": 284,
+    "Administrative Miscellaneous / Second Compliance Inspection": 88,
+    "Calorie Posting / Compliance Inspection": 63,
+    "Calorie Posting / Initial Inspection": 1393,
+    "Calorie Posting / Re-inspection": 312,
+    "Calorie Posting / Second Compliance Inspection": 27,
+    "Cycle Inspection / Compliance Inspection": 1837,
+    "Cycle Inspection / Initial Inspection": 234721,
+    "Cycle Inspection / Re-inspection": 117093,
+    "Cycle Inspection / Reopening Inspection": 6927,
+    "Cycle Inspection / Second Compliance Inspection": 68,
+    "Inter-Agency Task Force / Initial Inspection": 2766,
+    "Inter-Agency Task Force / Re-inspection": 3,
+    "Pre-permit (Non-operational) / Compliance Inspection": 55,
+    "Pre-permit (Non-operational) / Initial Inspection": 5654,
+    "Pre-permit (Non-operational) / Re-inspection": 632,
+    "Pre-permit (Non-operational) / Second Compliance Inspection": 8,
+    "Pre-permit (Operational) / Compliance Inspection": 1391,
+    "Pre-permit (Operational) / Initial Inspection": 30331,
+    "Pre-permit (Operational) / Re-inspection": 14075,
+    "Pre-permit (Operational) / Reopening Inspection": 1591,
+    "Pre-permit (Operational) / Second Compliance Inspection": 102,
+    "Smoke-Free Air Act / Compliance Inspection": 251,
+    "Smoke-Free Air Act / Initial Inspection": 7772,
+    "Smoke-Free Air Act / Limited Inspection": 35,
+    "Smoke-Free Air Act / Re-inspection": 2936,
+    "Smoke-Free Air Act / Second Compliance Inspection": 74,
+    "Sodium Warning / Initial Inspection": 65,
+    "Sodium Warning / Re-inspection": 6,
+    "Trans Fat / Compliance Inspection": 1361,
+    "Trans Fat / Initial Inspection": 6956,
+    "Trans Fat / Re-inspection": 3046,
+    "Trans Fat / Second Compliance Inspection": 530
+  },
+  "inspectionsByResult": {
+    "Closed by DOHMH": 7452,
+    "No violations": 17798,
+    "Re-closed by DOHMH": 1458,
+    "Re-opened by DOHMH": 7107,
+    "Violations cited": 444374
+  },
+  "files": {
+    "manhattan.jsonl.gz": {
+      "restaurants": 24012,
+      "bytes": 3580834
+    },
+    "bronx.jsonl.gz": {
+      "restaurants": 5132,
+      "bytes": 827361
+    },
+    "brooklyn.jsonl.gz": {
+      "restaurants": 15454,
+      "bytes": 2312643
+    },
+    "queens.jsonl.gz": {
+      "restaurants": 13728,
+      "bytes": 2151383
+    },
+    "staten-island.jsonl.gz": {
+      "restaurants": 2180,
+      "bytes": 308063
+    },
+    "unknown.jsonl.gz": {
+      "restaurants": 98,
+      "bytes": 4103
+    }
+  },
+  "sources": [
+    {
+      "kind": "open-data",
+      "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
+      "rows": 296214,
+      "restaurants": 31522,
+      "inspections": 93132,
+      "date": "2026-12-25"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20201106020601id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 400144,
+      "restaurants": 28652,
+      "inspections": 146148,
+      "date": "2020-11-05"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20161210134227id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 436667,
+      "restaurants": 26026,
+      "inspections": 169807,
+      "date": "2016-12-09"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20150908031922id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 494643,
+      "restaurants": 25451,
+      "inspections": 183009,
+      "date": "2015-09-07"
+    }
+  ]
+}

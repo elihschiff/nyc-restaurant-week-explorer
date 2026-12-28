@@ -1,38 +1,77 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import maplibregl, { type GeoJSONSource, type Map as MapLibreMap } from "maplibre-gl";
-import { Copy, Crosshair, Expand, Heart, LocateFixed, MapPin, Menu, X } from "lucide-react";
+import { Crosshair, Expand, Heart, LocateFixed, X } from "lucide-react";
+import { ReserveLink } from "./booking-view";
+import { DealNote } from "./deal-view";
+import { VERDICT_LABELS, verdictOf } from "@/lib/deals";
 import type { Feature, FeatureCollection, Point, Polygon } from "geojson";
 import type { LocationPoint, Restaurant } from "@/lib/types";
 import {
   displayHealthGrade,
   formatDistance,
+  isNearNewYork,
   healthGradeClass,
   imageFor,
   longitudeOf,
-  uniquePrices,
+  mealPrices,
 } from "@/lib/explorer";
 
 type MapViewProps = {
   restaurants: Restaurant[];
   selected: Restaurant | null;
+  hoveredSlug: string | null;
   userLocation: LocationPoint | null;
   maxDistance: number | null;
   saved: Set<string>;
   onSelect: (slug: string | null) => void;
   onOpenDetails: (restaurant: Restaurant) => void;
-  onCopyName: (name: string) => void;
   onRequestLocation: () => void;
   onToggleSaved: (slug: string) => void;
   layoutKey: string;
 };
 
+/** The list shown for places that share a building, which zooming cannot separate. */
+function stackList(places: PointProperties[], onPick: (slug: string) => void): HTMLElement {
+  const list = document.createElement("ul");
+  list.className = "map-stack";
+  for (const place of places) {
+    const item = document.createElement("li");
+    const button = document.createElement("button");
+    const dot = document.createElement("i");
+    dot.style.background = PIN_COLORS[place.verdict as keyof typeof PIN_COLORS] ?? PIN_COLORS.other;
+    button.type = "button";
+    button.append(dot, place.name);
+    button.addEventListener("click", () => onPick(place.slug));
+    item.append(button);
+    list.append(item);
+  }
+  return list;
+}
+
 type PointProperties = {
   slug: string;
   name: string;
   neighborhood: string;
+  verdict: string;
 };
+
+// Colors double as the legend; "worth booking" pins are also larger.
+const PIN_COLORS = { book: "#1d7a4a", catch: "#c27803", skip: "#c4281a", other: "#6b7079" };
+const LEGEND: Array<[string, string]> = [
+  [PIN_COLORS.book, VERDICT_LABELS.book],
+  [PIN_COLORS.catch, VERDICT_LABELS.catch],
+  [PIN_COLORS.other, "Mixed or not reviewed"],
+  [PIN_COLORS.skip, VERDICT_LABELS.skip],
+];
+
+// Zoomed out, pins are gathered into large groups. From here in, every place gets
+// its own pin and only pins that would cover each other are grouped.
+const SPLIT_ZOOM = 12.3;
+
+// Close enough to read the streets within a ten-minute walk or so.
+const NEARBY_ZOOM = 14.6;
 
 const NYC_BOUNDS: [[number, number], [number, number]] = [
   [-74.27, 40.49],
@@ -56,6 +95,7 @@ function toFeatureCollection(
         slug: restaurant.slug,
         name: restaurant.name,
         neighborhood: restaurant.neighborhood,
+        verdict: verdictOf(restaurant),
       },
     });
   }
@@ -101,6 +141,17 @@ function radiusPolygon(
   };
 }
 
+function pointAt(lon: number, lat: number): FeatureCollection<Point> {
+  return {
+    type: "FeatureCollection",
+    features: [
+      { type: "Feature", properties: {}, geometry: { type: "Point", coordinates: [lon, lat] } },
+    ],
+  };
+}
+
+const NO_POINTS: FeatureCollection<Point> = { type: "FeatureCollection", features: [] };
+
 function emptyPolygons(): FeatureCollection<Polygon> {
   return { type: "FeatureCollection", features: [] };
 }
@@ -108,12 +159,12 @@ function emptyPolygons(): FeatureCollection<Polygon> {
 export default function MapView({
   restaurants,
   selected,
+  hoveredSlug,
   userLocation,
   maxDistance,
   saved,
   onSelect,
   onOpenDetails,
-  onCopyName,
   onRequestLocation,
   onToggleSaved,
   layoutKey,
@@ -121,6 +172,8 @@ export default function MapView({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const onSelectRef = useRef(onSelect);
+  // Data that arrives before the style has loaded must wait for it.
+  const [ready, setReady] = useState(false);
   const geojson = useMemo(() => toFeatureCollection(restaurants), [restaurants]);
 
   useEffect(() => {
@@ -151,9 +204,10 @@ export default function MapView({
 
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
+    const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
     const map = new maplibregl.Map({
       container: containerRef.current,
-      style: "https://tiles.openfreemap.org/styles/positron",
+      style: `https://tiles.openfreemap.org/styles/${dark ? "dark" : "positron"}`,
       center: [-73.9776, 40.724],
       zoom: 10.4,
       minZoom: 9,
@@ -164,13 +218,27 @@ export default function MapView({
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
 
     map.on("load", () => {
-      map.addSource("restaurants", {
+      const countBook: maplibregl.GeoJSONSourceSpecification["clusterProperties"] = {
+        book: ["+", ["case", ["==", ["get", "verdict"], "book"], 1, 0]],
+      };
+      map.addSource("restaurants-far", {
         type: "geojson",
         data: geojson,
         cluster: true,
         clusterMaxZoom: 14,
         clusterRadius: 44,
+        clusterProperties: countBook,
       });
+      map.addSource("restaurants", {
+        type: "geojson",
+        data: geojson,
+        cluster: true,
+        maxzoom: 19,
+        clusterMaxZoom: 18,
+        clusterRadius: 11,
+        clusterProperties: countBook,
+      });
+      map.addSource("highlight", { type: "geojson", data: NO_POINTS });
       map.addSource("user-location", {
         type: "geojson",
         data: { type: "FeatureCollection", features: [] },
@@ -197,68 +265,107 @@ export default function MapView({
           "line-opacity": 0.65,
         },
       });
+      // Added before the pins so a name never hides one.
       map.addLayer({
-        id: "clusters",
-        type: "circle",
-        source: "restaurants",
-        filter: ["has", "point_count"],
-        paint: {
-          "circle-color": [
-            "step",
-            ["get", "point_count"],
-            "#e45b4f",
-            25,
-            "#d63a2f",
-            80,
-            "#a9231c",
-          ],
-          "circle-radius": [
-            "step",
-            ["get", "point_count"],
-            18,
-            25,
-            22,
-            80,
-            28,
-          ],
-          "circle-stroke-width": 2,
-          "circle-stroke-color": "#fffdf7",
-        },
-      });
-      map.addLayer({
-        id: "cluster-count",
+        id: "restaurant-names",
         type: "symbol",
         source: "restaurants",
-        filter: ["has", "point_count"],
+        minzoom: 13.2,
+        filter: ["!", ["has", "point_count"]],
         layout: {
-          "text-field": ["get", "point_count_abbreviated"],
+          "text-field": ["get", "name"],
           "text-font": ["Noto Sans Regular"],
-          "text-size": 12,
+          "text-size": ["interpolate", ["linear"], ["zoom"], 13, 11, 15, 12.5],
+          "symbol-sort-key": ["match", ["get", "verdict"], "book", 0, "catch", 1, 2],
+          "text-offset": [0, 0.9],
+          "text-anchor": "top",
+          "text-max-width": 9,
+          "text-optional": true,
         },
-        paint: { "text-color": "#ffffff" },
+        paint: {
+          "text-color": dark ? "#f3f3f1" : "#1b1c1f",
+          "text-halo-color": dark ? "#17181b" : "#ffffff",
+          "text-halo-width": 1.5,
+        },
       });
+      const groupPaint = (radius: maplibregl.CircleLayerSpecification["paint"]) => ({
+        "circle-color": ["step", ["get", "point_count"], "#5a5f69", 25, "#454952", 80, "#31343b"],
+        "circle-stroke-width": 2,
+        "circle-stroke-color": ["case", [">", ["get", "book"], 0], "#35b374", "#ffffff"],
+        ...radius,
+      }) as maplibregl.CircleLayerSpecification["paint"];
+      for (const [id, source, range, radius, textSize] of [
+        ["clusters-far", "restaurants-far", { maxzoom: SPLIT_ZOOM },
+          ["step", ["get", "point_count"], 18, 25, 22, 80, 28], 12],
+        ["clusters", "restaurants", { minzoom: SPLIT_ZOOM },
+          ["step", ["get", "point_count"], 9.5, 10, 12], 11],
+      ] as const) {
+        map.addLayer({
+          id,
+          type: "circle",
+          source,
+          ...range,
+          filter: ["has", "point_count"],
+          paint: groupPaint({
+            "circle-radius": radius as unknown as maplibregl.ExpressionSpecification,
+          }),
+        });
+        map.addLayer({
+          id: `${id}-count`,
+          type: "symbol",
+          source,
+          ...range,
+          filter: ["has", "point_count"],
+          layout: {
+            "text-field": ["get", "point_count_abbreviated"],
+            "text-font": ["Noto Sans Regular"],
+            "text-size": textSize,
+            "text-allow-overlap": true,
+          },
+          paint: { "text-color": "#ffffff" },
+        });
+      }
+      for (const [id, source, range] of [
+        ["points-far", "restaurants-far", { maxzoom: SPLIT_ZOOM }],
+        ["restaurant-points", "restaurants", { minzoom: SPLIT_ZOOM }],
+      ] as const) {
+        map.addLayer({
+          id,
+          type: "circle",
+          source,
+          ...range,
+          filter: ["!", ["has", "point_count"]],
+          layout: {
+            // Draw the places worth booking on top.
+            "circle-sort-key": ["match", ["get", "verdict"], "book", 2, "catch", 1, 0],
+          },
+          paint: {
+            "circle-radius": [
+              "interpolate", ["linear"], ["zoom"],
+              12, ["match", ["get", "verdict"], "book", 6.5, 4.5],
+              14.5, ["match", ["get", "verdict"], "book", 9, 6.5],
+            ],
+            "circle-color": [
+              "match", ["get", "verdict"],
+              "book", PIN_COLORS.book,
+              "catch", PIN_COLORS.catch,
+              "skip", PIN_COLORS.skip,
+              PIN_COLORS.other,
+            ],
+            "circle-stroke-color": "#ffffff",
+            "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 12, 1.25, 14.5, 2],
+          },
+        });
+      }
       map.addLayer({
-        id: "selected-halo",
+        id: "highlight-ring",
         type: "circle",
-        source: "restaurants",
-        filter: ["==", ["get", "slug"], ""],
+        source: "highlight",
         paint: {
           "circle-radius": 13,
-          "circle-color": "rgba(214,58,47,0.18)",
-          "circle-stroke-color": "#d63a2f",
-          "circle-stroke-width": 2,
-        },
-      });
-      map.addLayer({
-        id: "restaurant-points",
-        type: "circle",
-        source: "restaurants",
-        filter: ["!", ["has", "point_count"]],
-        paint: {
-          "circle-radius": 6.5,
-          "circle-color": "#d63a2f",
-          "circle-stroke-color": "#fffdf7",
-          "circle-stroke-width": 2,
+          "circle-color": "rgba(210,52,34,0.22)",
+          "circle-stroke-color": "#d23422",
+          "circle-stroke-width": 3,
         },
       });
       map.addLayer({
@@ -279,20 +386,39 @@ export default function MapView({
         },
       });
 
-      map.on("click", "clusters", async (event) => {
-        const feature = map.queryRenderedFeatures(event.point, { layers: ["clusters"] })[0];
-        const clusterId = feature?.properties?.cluster_id;
-        const source = map.getSource("restaurants") as GeoJSONSource;
-        if (clusterId === undefined) return;
-        const zoom = await source.getClusterExpansionZoom(clusterId);
-        const coordinates = (feature.geometry as Point).coordinates as [number, number];
-        map.easeTo({ center: coordinates, zoom });
-      });
-      map.on("click", "restaurant-points", (event) => {
-        const slug = event.features?.[0]?.properties?.slug;
-        if (slug) onSelectRef.current(slug);
-      });
-      for (const layer of ["clusters", "restaurant-points"]) {
+      const stackPopup = new maplibregl.Popup({ closeButton: false, maxWidth: "280px", offset: 12 });
+      for (const layer of ["clusters-far", "clusters"]) {
+        map.on("click", layer, async (event) => {
+          const feature = event.features?.[0];
+          const clusterId = feature?.properties?.cluster_id;
+          if (!feature || clusterId === undefined) return;
+          const source = map.getSource(feature.source) as GeoJSONSource;
+          const center = (feature.geometry as Point).coordinates as [number, number];
+          const zoom = await source.getClusterExpansionZoom(clusterId);
+          if (zoom <= 17) {
+            map.easeTo({ center, zoom: Math.max(zoom, map.getZoom() + 1) });
+            return;
+          }
+          const leaves = await source.getClusterLeaves(clusterId, 50, 0);
+          const places = leaves.map((leaf) => leaf.properties as PointProperties);
+          stackPopup
+            .setLngLat(center)
+            .setDOMContent(
+              stackList(places, (slug) => {
+                stackPopup.remove();
+                onSelectRef.current(slug);
+              }),
+            )
+            .addTo(map);
+        });
+      }
+      for (const layer of ["points-far", "restaurant-points"]) {
+        map.on("click", layer, (event) => {
+          const slug = event.features?.[0]?.properties?.slug;
+          if (slug) onSelectRef.current(slug);
+        });
+      }
+      for (const layer of ["clusters-far", "clusters", "points-far", "restaurant-points"]) {
         map.on("mouseenter", layer, () => {
           map.getCanvas().style.cursor = "pointer";
         });
@@ -300,7 +426,8 @@ export default function MapView({
           map.getCanvas().style.cursor = "";
         });
       }
-      window.setTimeout(() => map.resize(), 0);
+      map.resize();
+      setReady(true);
     });
 
     return () => {
@@ -313,55 +440,70 @@ export default function MapView({
 
   useEffect(() => {
     const map = mapRef.current;
-    if (!map?.isStyleLoaded()) return;
-    (map.getSource("restaurants") as GeoJSONSource | undefined)?.setData(geojson);
-  }, [geojson]);
-
-  useEffect(() => {
-    const map = mapRef.current;
-    if (!map?.isStyleLoaded()) return;
-    map.setFilter("selected-halo", [
-      "==",
-      ["get", "slug"],
-      selected?.slug ?? "",
-    ]);
-    const lon = selected ? longitudeOf(selected) : null;
-    if (selected?.coordinates && lon !== null) {
-      map.flyTo({
-        center: [lon, selected.coordinates.lat],
-        zoom: Math.max(map.getZoom(), 13.2),
-        padding: { bottom: 180 },
-        duration: 550,
-        essential: true,
-      });
+    if (!map || !ready) return;
+    for (const id of ["restaurants-far", "restaurants"]) {
+      (map.getSource(id) as GeoJSONSource | undefined)?.setData(geojson);
     }
-  }, [selected]);
+  }, [geojson, ready]);
+
+  // Hovering a card only marks its pin; the map moves when a place is chosen.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    const target =
+      restaurants.find((restaurant) => restaurant.slug === hoveredSlug) ?? selected;
+    const lon = target ? longitudeOf(target) : null;
+    (map.getSource("highlight") as GeoJSONSource | undefined)?.setData(
+      target?.coordinates && lon !== null ? pointAt(lon, target.coordinates.lat) : NO_POINTS,
+    );
+  }, [hoveredSlug, ready, restaurants, selected]);
+
+  // Depend on the place, not the object: distances rebuild it when a location arrives.
+  const selectedLat = selected?.coordinates?.lat ?? null;
+  const selectedLon = selected ? longitudeOf(selected) : null;
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || selectedLat === null || selectedLon === null) return;
+    map.easeTo({
+      center: [selectedLon, selectedLat],
+      zoom: Math.max(map.getZoom(), 14),
+      offset: [0, -70],
+      duration: 550,
+    });
+  }, [ready, selectedLat, selectedLon]);
+
+  // Every "Near me" press sets a new location, so this also brings the map back.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready || !userLocation) return;
+    if (!isNearNewYork(userLocation)) return;
+    const center: [number, number] = [userLocation.lon, userLocation.lat];
+    if (!map.getContainer().clientWidth) {
+      map.jumpTo({ center, zoom: NEARBY_ZOOM });
+    } else if (maxDistance) {
+      const bounds = new maplibregl.LngLatBounds();
+      for (const ring of radiusPolygon(userLocation, maxDistance).features[0].geometry.coordinates) {
+        ring.forEach(([lon, lat]) => bounds.extend([lon, lat]));
+      }
+      map.fitBounds(bounds, { padding: 30, duration: 900 });
+    } else {
+      map.flyTo({ center, zoom: NEARBY_ZOOM, duration: 1200 });
+    }
+  }, [maxDistance, ready, userLocation]);
 
   useEffect(() => {
     const map = mapRef.current;
-    if (!map?.isStyleLoaded()) return;
-    const locationData: FeatureCollection<Point> = userLocation
-      ? {
-          type: "FeatureCollection",
-          features: [
-            {
-              type: "Feature",
-              properties: {},
-              geometry: {
-                type: "Point",
-                coordinates: [userLocation.lon, userLocation.lat],
-              },
-            },
-          ],
-        }
-      : { type: "FeatureCollection", features: [] };
+    if (!map || !ready) return;
+    const locationData = userLocation
+      ? pointAt(userLocation.lon, userLocation.lat)
+      : NO_POINTS;
     (map.getSource("user-location") as GeoJSONSource | undefined)?.setData(locationData);
     (map.getSource("user-radius") as GeoJSONSource | undefined)?.setData(
       userLocation && maxDistance
         ? radiusPolygon(userLocation, maxDistance)
         : emptyPolygons(),
     );
-  }, [userLocation, maxDistance]);
+  }, [ready, userLocation, maxDistance]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -371,91 +513,75 @@ export default function MapView({
   }, [layoutKey]);
 
   const selectedImage = selected ? imageFor(selected) : null;
-  const selectedPrices = selected ? uniquePrices(selected) : [];
 
   return (
     <section className="map-shell" aria-label="Restaurant map">
       <div ref={containerRef} className="map-canvas" />
-      <div className="map-topbar">
-        <div className="map-result-count">
-          <MapPin size={15} aria-hidden="true" />
-          <strong>{restaurants.length}</strong> on map
-        </div>
-        <div className="map-actions">
-          <button type="button" onClick={onRequestLocation} className="map-action-button">
-            {userLocation ? <LocateFixed size={16} /> : <Crosshair size={16} />}
-            <span>{userLocation ? "Located" : "Near me"}</span>
-          </button>
-          <button type="button" onClick={fitResults} className="map-action-button">
-            <Expand size={16} />
-            <span>Fit results</span>
-          </button>
-        </div>
+      <div className="map-actions">
+        <button type="button" onClick={onRequestLocation} className="button">
+          {userLocation ? <LocateFixed size={16} /> : <Crosshair size={16} />}
+          Near me
+        </button>
+        <button type="button" onClick={fitResults} className="button">
+          <Expand size={16} /> Show all {restaurants.length}
+        </button>
       </div>
 
+      {selected ? null : (
+        <ul className="map-legend" aria-label="Pin colors">
+          {LEGEND.map(([color, text]) => (
+            <li key={text}><i style={{ background: color }} /> {text}</li>
+          ))}
+          <li><i className="has-book" /> Group with a place worth booking</li>
+        </ul>
+      )}
+
       {selected ? (
-        <article className="map-peek-card">
-          <button
-            type="button"
-            className="map-peek-close"
-            onClick={() => onSelect(null)}
-            aria-label="Close map preview"
-          >
-            <X size={17} />
-          </button>
+        <article className="map-card">
           {selectedImage ? (
-            // The source images are delivered by NYC Tourism's public CDN.
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={selectedImage} alt="" className="map-peek-image" />
-          ) : (
-            <div className="map-peek-image map-peek-placeholder" />
-          )}
-          <div className="map-peek-body">
-            <div className="map-peek-kicker">
-              {selected.neighborhood}
-              {selected.distanceMiles !== undefined ? (
-                <span> · {formatDistance(selected.distanceMiles)}</span>
-              ) : null}
-            </div>
-            <div className="map-peek-title-row">
-              <h3>{selected.name}</h3>
-              <button
-                type="button"
-                onClick={() => onCopyName(selected.name)}
-                aria-label={`Copy ${selected.name}`}
-                title="Copy restaurant name"
-              >
-                <Copy size={14} />
-              </button>
-            </div>
-            <div className="map-peek-meta">
-              {selected.cuisines.slice(0, 2).join(" · ")}
-              {selectedPrices.length ? (
-                <span>{selectedPrices.map((price) => `$${price}`).join(" / ")}</span>
-              ) : null}
-            </div>
+            <img src={`${selectedImage}?w=320&fm=webp&q=70`} alt="" />
+          ) : null}
+          <div>
+            <h3>{selected.name}</h3>
+            {selected.deal ? <DealNote deal={selected.deal} /> : null}
+            <p>
+              {[selected.cuisines[0], selected.neighborhood].filter(Boolean).join(" · ")}
+              {selected.distanceMiles !== undefined
+                ? ` · ${formatDistance(selected.distanceMiles)}`
+                : ""}
+            </p>
+            <p>
+              {(["lunch", "dinner"] as const)
+                .map((meal) => [meal, mealPrices(selected, meal)] as const)
+                .filter(([, prices]) => prices.length)
+                .map(([meal, prices]) => `${meal === "lunch" ? "Lunch" : "Dinner"} $${prices.join(" / $")}`)
+                .join(", ")}
+            </p>
             {selected.healthInspection ? (
-              <div className={`map-health-badge ${healthGradeClass(selected.healthInspection.grade)}`}>
+              <span className={`grade ${healthGradeClass(selected.healthInspection.grade)}`}>
                 {displayHealthGrade(selected.healthInspection.grade)}
-                {selected.healthInspection.score !== null
-                  ? ` · ${selected.healthInspection.score} pts`
-                  : ""}
-              </div>
+              </span>
             ) : null}
-            <div className="map-peek-buttons">
-              <button type="button" onClick={() => onOpenDetails(selected)}>
-                <Menu size={15} /> Details
+            <div className="map-card-actions">
+              <button type="button" className="button button-primary" onClick={() => onOpenDetails(selected)}>
+                Details
               </button>
+              {selected.booking ? <ReserveLink booking={selected.booking} name={selected.name} /> : null}
               <button
                 type="button"
-                className={saved.has(selected.slug) ? "is-saved" : ""}
+                className={`button ${saved.has(selected.slug) ? "is-saved" : ""}`}
                 onClick={() => onToggleSaved(selected.slug)}
-                aria-label={saved.has(selected.slug) ? "Remove saved restaurant" : "Save restaurant"}
+                aria-pressed={saved.has(selected.slug)}
+                aria-label={`Save ${selected.name}`}
               >
-                <Heart size={15} fill={saved.has(selected.slug) ? "currentColor" : "none"} />
+                <Heart size={16} fill={saved.has(selected.slug) ? "currentColor" : "none"} />
               </button>
             </div>
           </div>
+          <button type="button" className="icon-button" onClick={() => onSelect(null)} aria-label="Close preview">
+            <X size={17} />
+          </button>
         </article>
       ) : null}
     </section>

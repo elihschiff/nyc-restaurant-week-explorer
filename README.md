@@ -1,102 +1,91 @@
 # NYC Restaurant Week Explorer
 
-A complete snapshot and interactive explorer for **NYC Restaurant Week Summer 2026** (July 20–August 16, with participating restaurants extending through September 6).
+A personal site for choosing where to eat during NYC Restaurant Week.
 
-The current snapshot contains **620 restaurants**, **440 downloaded menus**, full menu text, official venue metadata, coordinates, images, prices, meal periods, participation weeks, amenities, accessibility details, dietary tags, and NYC Health inspection data for **582 matched venues**.
+**Live site:** https://elihschiff.github.io/nyc-restaurant-week-explorer/
 
-**Live explorer:** https://elihschiff.github.io/nyc-restaurant-week-explorer/
+It currently holds the **Summer 2026** list: 620 restaurants, 440 menus, 234 deal reviews, 539 reservation links and 604 matched health records. Winter 2027 runs January 19 to February 11, and its list comes out January 6 at 10 AM ET.
 
-## Explorer
+## What it does
 
-The responsive web UI includes:
+- Search by restaurant, dish, cuisine or area, and filter by deal verdict, price, meal, week, distance, health grade and more
+- A map colored by deal verdict, with a Near me button
+- Deal reviews with sources, the regular price, and how each saving was worked out
+- A calculator for the real cost with extras, tax and tip
+- Reservation links that carry your date and party size
+- Menus and health inspection history
+- Saved places, side-by-side comparison, and links you can share
 
-- full-text search across restaurants, cuisines, neighborhoods, descriptions, and menu dishes
-- filters for borough, neighborhood, cuisine, price, meal period, week, distance, NYC health grade, collections, dietary needs, accessibility, amenities, menus, reservations, and saved places
-- featured, alphabetical, distance, price, meal-offer, week, neighborhood, health-grade, and inspection-score sorting
-- list, split, and full-map layouts with clustered markers
-- browser geolocation, distance calculations, and radius filtering
-- restaurant detail drawers with menu text, menu PDFs, offers, contact details, directions, NYC health grades, recent inspection scores, and violations
-- local saved places and shareable URL state
-- desktop, tablet, and mobile layouts
+Anything tied to one season carries a tag, such as "From Summer 2026", so old information is easy to spot.
 
-### Run locally
+## Run it
 
-Requires Node.js `>=22.13.0`.
+Needs Node.js 22.13 or newer.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
-
-### Validate a build
+Before pushing:
 
 ```bash
 npm run lint
-npm run build
+npm test
+npm run build:pages
 ```
 
-The GitHub Pages workflow runs `npm run build:pages`, exports the static site to `out/`, and deploys every push to `main`.
+Every push to `main` deploys. The same workflow also runs weekly to pick up new health records; it does not commit them.
 
-## Scraper
+## Load a new season
 
-The scraper discovers the public API used by NYC Tourism's Restaurant Week page, downloads the public restaurant detail pages and menu PDFs, extracts PDF text (including OCR fallback), and writes normalized JSON, NDJSON, CSV, validation data, and a raw archive.
+1. In `lib/season.ts`, check the `NEXT_SEASON` dates.
+2. Download the list:
 
-No account, browser profile, or private credential is required. The public site's browser API key is discovered from the current JavaScript bundle at runtime and is not saved to disk.
+   ```bash
+   python3 scrape_restaurant_week.py --season "Winter 2027" --event-start 2027-01-19 --event-end 2027-02-11 --output-dir data/winter-2027
+   ```
 
-```bash
-python3 scrape_restaurant_week.py \
-  --output-dir data/summer-2026-$(date +%F)
-```
+3. Build the site data from the JSON file it writes:
 
-Useful options:
+   ```bash
+   npm run data:build -- --input data/winter-2027/<name>.json
+   ```
 
-```bash
-python3 scrape_restaurant_week.py --help
-python3 scrape_restaurant_week.py --skip-menus
-python3 scrape_restaurant_week.py --skip-details
-```
+4. Run these in order. Each one adds to the result of the one before.
 
-The checked local snapshot lives at:
+   ```bash
+   python3 scripts/fix_locations.py
+   python3 scripts/enrich_health_inspections.py --refresh
+   python3 scripts/build_health_archive.py
+   python3 scripts/find_booking_links.py
+   uv run scripts/build_menus.py
+   ```
 
-```text
-data/summer-2026-2026-07-18/
-├── nyc_restaurant_week_summer_2026.json
-├── nyc_restaurant_week_summer_2026.ndjson
-├── nyc_restaurant_week_summer_2026.csv
-├── nyc_restaurant_week_summer_2026.raw.json
-├── validation_report.json
-├── menus/
-└── raw/
-```
+5. Review the deals again. Old reviews stay attached by restaurant and are tagged with their season. A warning appears if the reviewed price is no longer offered.
 
-After taking a new snapshot, update the source path in `scripts/build_ui_data.py` if needed and rebuild the browser dataset:
+Menu scanning needs macOS, because it uses Apple's text recognition.
 
-```bash
-npm run data:build
-```
+## Hand-made fixes
 
-This writes the deployable UI dataset to `public/data/restaurants.json`.
+`overrides.json` holds one-off corrections for single restaurants, such as a booking link, a map position, or a health permit under another name. They win over what the scripts find. Give each one a reason, and use one freely when a general rule is not worth writing.
 
-### NYC Health inspection enrichment
+## Data files
 
-The health enrichment script matches venues conservatively against the public NYC Health ABC Eats restaurant list, fetches recent inspection details for confident matches, and writes grades, scores, recent history, and violation details into the browser dataset:
-
-```bash
-npm run data:health
-```
-
-Responses are cached in the ignored `data/abc-eats-cache/` directory so repeat runs do not refetch unchanged records. Use `python3 scripts/enrich_health_inspections.py --refresh` to force a fresh pull. The ignored `data/health-inspection-match-report.json` records the matching evidence and uncertain venues for review.
-
-`npm run data:refresh` rebuilds the Restaurant Week browser data and then applies the health enrichment in one command.
+| File | Contents | Made by |
+| --- | --- | --- |
+| `public/data/restaurants.json` | The list, with prices, places and latest health record | `build_ui_data.py`, then `fix_locations.py` and `enrich_health_inspections.py` |
+| `public/data/menus.json` | Menus as courses, dishes and extra charges | `build_menus.py` |
+| `public/data/booking-links.json` | Reservation links found on restaurants' own sites | `find_booking_links.py` |
+| `public/data/deals.json` | Deal reviews and their sources | Written by AI from the sources it links |
+| `public/data/health-history.json` | Every stored inspection for listed restaurants | `build_health_archive.py` |
+| `health-archive/` | Inspections for every restaurant in the city. The site does not use it yet; see its README | `build_health_archive.py` |
+| `public/data/ui/` | Smaller files the page loads. Generated, not committed | `split-data.mjs` |
 
 ## Data notes
 
-- Snapshot generated July 18, 2026.
-- 615 official restaurant detail pages were captured successfully.
-- Five official detail pages returned HTTP 500; their map locations were supplemented from the restaurants' published addresses.
-- Inspection records come from NYC Health's public [ABC Eats](https://a816-health.nyc.gov/ABCEatsRestaurants/) endpoints. Current grades and latest inspection scores are different measures; lower inspection scores mean fewer violation points.
-- Health matching deliberately leaves uncertain venues unmatched rather than risk showing another business's inspection record.
-- The source can change during the event. Rerun the scraper for a fresh snapshot.
-- Map rendering uses MapLibre GL with OpenFreeMap tiles and OpenStreetMap data.
+- The Summer 2026 list was copied from NYC Tourism on July 18, 2026.
+- Regular prices come from restaurants, published guides or [prix.nyc](https://www.prix.nyc/). Each review says which.
+- Health records come from [NYC Health](https://a816-health.nyc.gov/ABCEatsRestaurants/). Uncertain matches are left out.
+- NYC Tourism pinned 13 restaurants in the wrong place. `fix_locations.py` corrects them using the city's address lookup.
+- The map uses MapLibre with OpenFreeMap tiles and OpenStreetMap data.

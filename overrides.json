@@ -1,0 +1,145 @@
+{
+  "about": "Hand-checked fixes for single restaurants, keyed by the slug in the NYC Tourism URL. These win over whatever the scripts find. Give every entry a reason, and check it still holds each season.",
+  "booking": {
+    "junoon": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/junoon",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "fish-cheeks": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/fish-cheeks",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "ai-fiori": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/ai-fiori",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "carne-mare": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/carne-mare",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "french-louie": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/french-louie",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "hangawi": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/hangawi",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "indochine": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/indochine",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "le-pavillon": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/le-pavillon",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "maison-passerelle": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/maison-passerelle",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "so-and-sos": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/so-and-sos",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "wayan": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/wayan",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "mamo-restaurant": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/mamo-restaurant",
+      "why": "Opened the page and checked the name on Dec 28, 2026"
+    },
+    "the-dining-room-at-gramercy-tavern": {
+      "service": "OpenTable",
+      "url": "https://www.opentable.com/r/gramercy-tavern-new-york",
+      "why": "The Dining Room's page; the walk-in Tavern has a separate one"
+    },
+    "the-bar-room-at-the-modern": {
+      "service": "its website",
+      "url": "https://www.themodernnyc.com/reservations-11/",
+      "why": "Its own reservations page; no outside booking link found"
+    },
+    "scarpetta": {
+      "service": "SevenRooms",
+      "url": "https://www.sevenrooms.com/explore/scarpettanyc/reservations/create/search",
+      "why": "Its site also links the Philadelphia, London and Doha branches"
+    },
+    "manuela": {
+      "service": "SevenRooms",
+      "url": "https://www.sevenrooms.com/explore/manuelany/reservations/create/search",
+      "why": "Its site links several SevenRooms pages; this is the booking one"
+    }
+  },
+  "health": {
+    "wabi-nori": {
+      "camis": "50166327",
+      "why": "NYC Tourism listed the wrong borough"
+    },
+    "bonsaii-tapas-and-wine-bar": {
+      "camis": "50110739",
+      "why": "Permit says Bonsaii Cafe, same address"
+    },
+    "charlie-palmer-steak-iv": {
+      "camis": "50037522",
+      "why": "Permit covers Charlie Palmer's rooms at the Knickerbocker, 1466 Broadway"
+    },
+    "the-bar-downstairs-and-kitchen": {
+      "camis": "50055081",
+      "why": "Inside the Andaz 5th Avenue, whose permit covers it"
+    },
+    "cuna-nyc": {
+      "camis": "41647741",
+      "why": "Inside The Standard East Village, whose permit covers it"
+    },
+    "traveler": {
+      "camis": "50183573",
+      "why": "Inside HueHouse, whose permit covers it"
+    },
+    "central-park-boathouse": {
+      "camis": "50137988",
+      "why": "Park address does not match; the cafe and banquet hall have their own permits"
+    },
+    "noodle-bar-uptown": {
+      "camis": "50084079",
+      "why": "Permit says Momofuku Noodle Bar, 10 Columbus Circle"
+    },
+    "haven-rooftop": {
+      "camis": "41645543",
+      "why": "One shared permit: Haven Rooftop / Sushi Lab / Chemistry Room"
+    },
+    "sushi-lab-rooftop-nyc": {
+      "camis": "41645543",
+      "why": "One shared permit: Haven Rooftop / Sushi Lab / Chemistry Room"
+    },
+    "the-chemistry-room": {
+      "camis": "41645543",
+      "why": "One shared permit: Haven Rooftop / Sushi Lab / Chemistry Room"
+    },
+    "barano": {
+      "camis": "50045891",
+      "why": "Permit has a Manhattan ZIP code by mistake. A second restaurant, Semina, now also has a permit here, so Barano may have closed"
+    }
+  },
+  "location": {
+    "central-park-boathouse": {
+      "lat": 40.775346,
+      "lon": -73.968768,
+      "why": "NYC Tourism pinned it near E. 61st St.; this is the city's own position for the Loeb Boathouse"
+    }
+  },
+  "menuLinkRemoved": {
+    "five-napkin-burger-hells-kitchen": "Since Aug 7, 2026 this PDF is a stranger's driving directions. The saved July text is the real menu. Check the link again when the new list loads"
+  }
+}
