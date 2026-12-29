@@ -1,6 +1,5 @@
 import { michelinHistory, michelinRank, michelinStatus } from "../lib/michelin.ts";
 import assert from "node:assert/strict";
-import { billFor } from "../lib/bill.ts";
 import { compareDeals, savingText, type DealSummary } from "../lib/deals.ts";
 import { test } from "node:test";
 import { changeSince, compareMenus, type HistoryData } from "../lib/history.ts";
@@ -122,9 +121,6 @@ test("savings say how firm they are", () => {
   assert.equal(savingText({ ...base, saving: null, savingBasis: "none" }), "");
 });
 
-test("the bill adds extras, tax and a pre-tax tip", () => {
-  assert.deepEqual(billFor(60, 10, 2, 0.2), { food: 140, tax: 12.43, tip: 28, total: 180.43 });
-});
 
 test("a posted grade that the latest score would not earn is pointed out", () => {
   assert.equal(scoreDisagrees("A", 13), null);

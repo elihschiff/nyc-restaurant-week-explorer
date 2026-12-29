@@ -17,7 +17,6 @@ import { menuPlainText, supplements, type MenuDoc } from "@/lib/menu";
 import { ChangeNote } from "./restaurant-card";
 import BookingView from "./booking-view";
 import MichelinView from "./michelin-view";
-import BillView from "./bill-view";
 import DealView from "./deal-view";
 import Dialog from "./dialog";
 import SeasonTag, { MenuSeasonTag } from "./season-tag";
@@ -241,7 +240,6 @@ export default function DetailDrawer({
                 </div>
               ) : null}
             </section>
-            <BillView restaurant={restaurant} extras={extras} />
             {restaurant.description || restaurant.summary ? (
               <section>
                 <h3>About</h3>

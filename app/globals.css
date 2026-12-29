@@ -258,9 +258,6 @@ small {
 .booking { margin-top: 12px; & .button { width: 100%; } & .muted { margin-top: 8px; } }
 .reserve-link { position: relative; z-index: 1; margin-left: auto; padding: 4px 0; font-size: 14px; }
 .map-card .reserve-link { align-self: center; margin: 0; }
-.bill-inputs { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; & .field:first-child:nth-last-child(2) { grid-column: span 2; } }
-.bill-extra { display: flex; min-height: 36px; align-items: center; gap: 9px; & span { flex: 1; } }
-.bill-total { margin-top: 8px; font-size: 16px; & strong { font-size: 22px; } }
 .season-tag + .menu { margin-top: 12px; }
 .health .callout { margin: 12px 0; }
 

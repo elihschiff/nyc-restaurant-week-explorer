@@ -11,7 +11,6 @@ It currently holds the **Summer 2026** list: 620 restaurants, 440 menus, 257 dea
 - Search by restaurant, dish, cuisine or area, and filter by deal verdict, price, meal, week, distance, health grade and more
 - A map colored by deal verdict, with a Near me button
 - Deal reviews with sources, the regular price, and how each saving was worked out
-- A calculator for the real cost with extras, tax and tip
 - Reservation links that carry your date and party size
 - Menus, past seasons, and health inspection history
 - Saved places, side-by-side comparison, and links you can share
