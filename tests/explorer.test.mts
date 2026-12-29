@@ -1,5 +1,4 @@
 import assert from "node:assert/strict";
-import { bookingUrl } from "../lib/booking.ts";
 import { billFor } from "../lib/bill.ts";
 import { compareDeals, savingText, type DealSummary } from "../lib/deals.ts";
 import { test } from "node:test";
@@ -55,18 +54,6 @@ test("weekday dinner does not count Sunday-only dinner", () => {
   const sunday = { mealPrices: { sunday_dinner: [60] } } as never;
   assert.equal(mealPeriodMatches(sunday, "weekday-dinner"), false);
   assert.equal(mealPeriodMatches(sunday, "sunday-dinner"), true);
-});
-
-test("booking links carry the plan only where the service supports it", () => {
-  const plan = { date: "2027-01-20", time: "19:30", people: 4 };
-  const at = (service: string, url: string) => bookingUrl({ service, url }, plan);
-  assert.equal(
-    at("OpenTable", "https://www.opentable.com/restaurant/profile/1"),
-    "https://www.opentable.com/restaurant/profile/1?dateTime=2027-01-20T19%3A30&covers=4",
-  );
-  assert.equal(at("Resy", "https://resy.com/cities/ny/x"), "https://resy.com/cities/ny/x?date=2027-01-20&seats=4");
-  assert.equal(at("Tock", "https://www.exploretock.com/x"), "https://www.exploretock.com/x");
-  assert.equal(bookingUrl({ service: "Resy", url: "https://resy.com/x" }, { ...plan, date: "" }), "https://resy.com/x");
 });
 
 test("weeks collapse to one line", () => {

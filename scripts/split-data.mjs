@@ -62,21 +62,19 @@ for (const restaurant of dataset.restaurants) {
     };
   }
   const fixedBooking = overrides.booking[restaurant.slug];
-  const openTableId = restaurant.reservation?.partner === "OpenTable" && restaurant.reservation.partner_id;
+  const takesBookings = Boolean(restaurant.reservation?.partner_id);
   if (fixedBooking) {
     restaurant.booking = {
       service: fixedBooking.service,
       url: fixedBooking.url,
       foundOn: restaurant.website,
     };
-  } else if (/^\d+$/.test(openTableId || "")) {
-    restaurant.booking = {
-      service: "OpenTable",
-      url: `https://www.opentable.com/restaurant/profile/${openTableId}`,
-    };
   } else if (bookingLinks[restaurant.slug]) {
     const { service, url, foundOn } = bookingLinks[restaurant.slug];
     restaurant.booking = { service, url, foundOn };
+  } else if (takesBookings && restaurant.website) {
+    // NYC Tourism's OpenTable numbers can be out of date, so an unconfirmed one is not linked.
+    restaurant.booking = { service: "its website", url: restaurant.website };
   }
   const badLink = overrides.menuLinkRemoved[restaurant.slug];
   if (badLink) {

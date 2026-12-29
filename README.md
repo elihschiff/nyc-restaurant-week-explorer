@@ -76,7 +76,7 @@ Menu scanning needs macOS, because it uses Apple's text recognition.
 | --- | --- | --- |
 | `public/data/restaurants.json` | The list, with prices, places and latest health record | `build_ui_data.py`, then `fix_locations.py` and `enrich_health_inspections.py` |
 | `public/data/menus.json` | Menus as courses, dishes and extra charges | `build_menus.py` |
-| `public/data/booking-links.json` | Reservation links found on restaurants' own sites | `find_booking_links.py` |
+| `public/data/booking-links.json` | Reservation links found on restaurants' own sites. When none is found, the site links to the restaurant's website | `find_booking_links.py` |
 | `public/data/deals.json` | Deal reviews and their sources | Written by AI from the sources it links |
 | `public/data/health-history.json` | Every stored inspection for listed restaurants | `build_health_archive.py` |
 | `health-archive/` | Inspections for every restaurant in the city. The site does not use it yet; see its README | `build_health_archive.py` |

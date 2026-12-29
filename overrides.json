@@ -80,6 +80,121 @@
       "service": "SevenRooms",
       "url": "https://www.sevenrooms.com/explore/manuelany/reservations/create/search",
       "why": "Its site links several SevenRooms pages; this is the booking one"
+    },
+    "berimbau-brazilian-kitchen-midtown": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/berimbau-brazilian-table-36th-street",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "anassa-taverna": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/ny/anassa-taverna-midtown",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "fish-cheeks-brooklyn": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/fish-cheeks-williamsburg",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "mission-ceviche-union-square": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/mission-ceviche-usq",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "mission-ceviche-upper-east-side": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/mission-ceviche",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "momoya-upper-west": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/momoya-uws",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "veselka-restaurant": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/veselka-east-village",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "wabi-nori": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/wabi-nori",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "ilili-restaurant": {
+      "service": "SevenRooms",
+      "url": "https://www.sevenrooms.com/explore/ililinyc/reservations/create/search",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "kyma": {
+      "service": "SevenRooms",
+      "url": "https://www.sevenrooms.com/explore/kymaflatiron/reservations/create/search",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "nougatine-at-jean-georges": {
+      "service": "SevenRooms",
+      "url": "https://www.sevenrooms.com/explore/nougatinenewyork/reservations/create/search",
+      "why": "Its site also links the Jean-Georges dining room next door"
+    },
+    "ci-siamo": {
+      "service": "OpenTable",
+      "url": "https://www.opentable.com/restaurant/profile/1191640",
+      "why": "Its site also links the Boston branch"
+    },
+    "allora-fifth-ave": {
+      "service": "OpenTable",
+      "url": "https://www.opentable.com/r/allora-5th-new-york",
+      "why": "Its site also links another Allora on Yelp"
+    },
+    "manhatta": {
+      "service": "OpenTable",
+      "url": "https://www.opentable.com/r/manhatta-new-york",
+      "why": "Its site links the same restaurant several ways"
+    },
+    "noodle-bar-east-village": {
+      "service": "OpenTable",
+      "url": "https://www.opentable.com/r/momofuku-noodle-bar-east-village-new-york-2",
+      "why": "Its site links several branches; this is the one at this address (Dec 28, 2026)"
+    },
+    "olio-e-piu-bryant-park": {
+      "service": "OpenTable",
+      "url": "https://www.opentable.com/restaurant/profile/1477168",
+      "why": "Taken from the Bryant Park page of its site"
+    },
+    "restaurant-nippon": {
+      "service": "OpenTable",
+      "url": "https://www.opentable.com/restaurant/profile/45151",
+      "why": "Its site links OpenTable using an older address"
+    },
+    "sistina": {
+      "service": "OpenTable",
+      "url": "https://www.opentable.com/restaurant/profile/96577",
+      "why": "Its site links OpenTable using an older address"
+    },
+    "chatti-by-regi-mathew": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/the-chatti",
+      "why": "The booking button only appears once its site has fully loaded (Dec 28, 2026)"
+    },
+    "leonetta": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/leonetta-nyc",
+      "why": "The booking button only appears once its site has fully loaded (Dec 28, 2026)"
+    },
+    "ofcorsica": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/ofcorsica",
+      "why": "The booking button only appears once its site has fully loaded (Dec 28, 2026)"
+    },
+    "the-noortwyck": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/the-noortwyck",
+      "why": "The booking button only appears once its site has fully loaded (Dec 28, 2026)"
+    },
+    "the-wolfe": {
+      "service": "Resy",
+      "url": "https://resy.com/cities/new-york-ny/venues/the-wolfe",
+      "why": "The booking button only appears once its site has fully loaded (Dec 28, 2026)"
     }
   },
   "health": {
