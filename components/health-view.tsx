@@ -5,6 +5,7 @@ import type { Restaurant, Violation } from "@/lib/types";
 import { useData } from "@/lib/data";
 import { displayHealthGrade, healthGradeClass, scoreDisagrees } from "@/lib/explorer";
 import { formatDay } from "@/lib/season";
+import InfoTip from "./info-tip";
 
 type Inspection = {
   date: string;
@@ -18,8 +19,12 @@ type Inspection = {
 };
 type HealthHistory = {
   restaurants: Record<string, { camis: string; inspections: Inspection[] }>;
-  codes: Record<string, string>;
+  codes: Record<string, string | { description: string }>;
+  source?: { name: string; url: string };
 };
+
+// These visits check other rules, so they say nothing about how clean the kitchen is.
+const NOT_FOOD_SAFETY = /^(Smoke-Free Air Act|Trans Fat|Calorie Posting|Sodium Warning|Administrative Miscellaneous)/;
 
 export default function HealthView({
   restaurant,
@@ -104,7 +109,26 @@ export default function HealthView({
 
       {inspections.length ? (
         <section>
-          <h3>Inspection history</h3>
+          <h3>
+            Inspection history
+            <InfoTip label="Where this comes from">
+              <p>
+                From the city’s{" "}
+                <a
+                  href={archive?.source?.url ?? "https://data.cityofnewyork.us/d/43nn-pn8j"}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  inspection records
+                </a>
+                , plus older copies saved by the Internet Archive.
+              </p>
+              <p>
+                Records are solid from mid-2012. There were almost no inspections from March 2020 to
+                July 2021, because the city paused them.
+              </p>
+            </InfoTip>
+          </h3>
           <ol className="inspections">
             {inspections.map((item, index) => (
               <li key={`${item.date}-${index}`}>
@@ -118,6 +142,21 @@ export default function HealthView({
                       item.critical ? `${item.critical} critical` : null,
                     ].filter(Boolean).join(" · ")}
                   </small>
+                  {NOT_FOOD_SAFETY.test(item.type ?? "") ? (
+                    <small>Not a food-safety inspection</small>
+                  ) : null}
+                  {item.codes.length && archive ? (
+                    <details>
+                      <summary>What was found</summary>
+                      <ul className="violations">
+                        {item.codes.map((code) => {
+                          const entry = archive.codes[code];
+                          const text = typeof entry === "string" ? entry : entry?.description;
+                          return <li key={code}>{text ?? `City code ${code.split("#")[0]}`}</li>;
+                        })}
+                      </ul>
+                    </details>
+                  ) : null}
                 </div>
                 <span>
                   {item.score === null ? "No score" : `${item.score} pts`}

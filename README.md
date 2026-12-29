@@ -35,7 +35,7 @@ npm test
 npm run build:pages
 ```
 
-Every push to `main` deploys. The same workflow also runs weekly to pick up new health records; it does not commit them.
+Every push to `main` deploys. The same workflow also runs weekly to pick up new health records. It does not commit them, so run `build_health_archive.py` and commit the result each season: the city drops old inspections, and the archive only keeps what has been committed.
 
 ## Load a new season
 

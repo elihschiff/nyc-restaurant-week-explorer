@@ -77,13 +77,16 @@ RESULTS = {
     "Establishment re-closed by DOHMH": "Re-closed by DOHMH",
     "Establishment re-opened by DOHMH": "Re-opened by DOHMH",
 }
-# The 2020 export wrote the flag as Y/N.
-FLAG_FIELDS = {
-    "critical": "critical",
-    "y": "critical",
-    "not critical": "notCritical",
-    "n": "notCritical",
-}
+# The May 2021 export wrote letters instead of sentences. Their meaning was
+# worked out from about 245,000 violation rows that the 2020 and 2022 exports
+# also hold, where each letter lines up with one sentence.
+RESULTS.update(dict.fromkeys("CDEFPSTU", "Violations cited"))
+RESULTS.update({"B": "No violations", "G": "Closed by DOHMH", "O": "Re-opened by DOHMH"})
+RESULTS.update(dict.fromkeys("8W", "Re-closed by DOHMH"))
+# Severity: words normally, Y/N in the 2020 export, C/G/A/N/T in the 2021 one.
+FLAG_FIELDS = {"critical": "critical", "not critical": "notCritical", "not applicable": "unflagged"}
+FLAG_FIELDS.update({"": "unflagged", "y": "critical", "c": "critical"})
+FLAG_FIELDS.update(dict.fromkeys("gant", "notCritical"))
 VIOLATION_FIELDS = ("critical", "notCritical", "unflagged")
 GRADES = {"Not Yet Graded": "N"}  # spelled out until about 2020
 INFO_FIELDS = ("name", "borough", "address", "zip", "phone", "cuisine", "lat", "lon")
@@ -234,6 +237,7 @@ class Snapshot:
         self.info: Dict[str, Dict[str, Any]] = {}
         self.inspections: Dict[str, Inspections] = defaultdict(dict)
         self.conflicts = 0
+        self.unrecognised: Counter = Counter()
         self._wordings: Counter = Counter()
         for row in rows:
             self.rows += 1
@@ -280,6 +284,8 @@ class Snapshot:
         kind = sys.intern(clean(row.get("inspection_type")))
         action = clean(row.get("action"))
         grade = clean(row.get("grade"))
+        if action.rstrip(".") not in RESULTS:
+            self.unrecognised[f"action {action!r}"] += 1
         facts = {
             "result": sys.intern(RESULTS.get(action.rstrip("."), action)),
             "score": parse_score(row.get("score")),
@@ -307,10 +313,16 @@ class Snapshot:
         if any(violation):
             self._wordings[violation] += 1
             flag = clean(row.get("critical_flag")).lower()
+            if flag not in FLAG_FIELDS:
+                self.unrecognised[f"critical flag {flag!r}"] += 1
             field = FLAG_FIELDS.get(flag, "unflagged")
             previous = inspection["violations"].get(violation)
             if previous != "critical":
                 inspection["violations"][violation] = field
+
+    def warn(self) -> None:
+        for what, count in self.unrecognised.most_common(10):
+            print(f"  WARNING: {count:,} rows with unrecognised {what}, stored as is")
 
     @property
     def inspection_count(self) -> int:
@@ -768,6 +780,7 @@ def main() -> None:
             shutil.rmtree(args.cache / "current" / counts["date"])
             raise SystemExit(f"Download {found} does not match the city's totals {counts}; run again.")
         print(f"  download matches the city's totals; {current.conflicts} conflicting rows")
+        current.warn()
         print(f"  added {archive.merge(current)}")
         archive.sources = [s for s in archive.sources if s["kind"] != "open-data"]
         archive.sources.insert(0, {"kind": "open-data", "url": f"{API}.json", **found})
@@ -791,6 +804,7 @@ def main() -> None:
                 old = Snapshot(read_source(path), archive.codes)
                 added = archive.merge(old)
                 print(f"  {stamp} ({old.date}): {old.rows:,} rows, added {added}")
+                old.warn()
                 archive.sources.append(
                     {
                         "kind": "wayback",

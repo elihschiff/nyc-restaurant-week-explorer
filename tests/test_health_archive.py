@@ -131,6 +131,21 @@ class GroupingTests(unittest.TestCase):
         self.assertEqual(data["inspections"][0]["grade"], "N")
         self.assertEqual(data["inspections"][0]["critical"], ["04L"])
 
+    def test_letters_of_the_2021_export(self):
+        merge(
+            self.archive,
+            row(action="G", critical_flag="C"),
+            row(action="G", critical_flag="A", violation_code="20F", violation_description="Sign."),
+            row(action="O", inspection_date="2024-05-03"),
+        )
+        reopened, closed = stored(self.archive)["inspections"]
+        self.assertEqual((reopened["result"], closed["result"]), ("Re-opened by DOHMH", "Closed by DOHMH"))
+        self.assertEqual((closed["critical"], closed["notCritical"]), (["04L"], ["20F"]))
+
+    def test_unrecognised_values_are_reported(self):
+        snapshot = health.Snapshot([row(action="Q", critical_flag="?")], self.archive.codes)
+        self.assertEqual(sum(snapshot.unrecognised.values()), 2)
+
     def test_violation_without_code_keeps_its_text(self):
         merge(self.archive, row(violation_code="", violation_description="Odd one."))
         self.assertEqual(stored(self.archive)["inspections"][0]["critical"], ["Odd one."])

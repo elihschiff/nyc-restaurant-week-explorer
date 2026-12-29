@@ -1,119 +1,240 @@
 {
-  "checkedAt": "2026-12-28T22:50:10Z",
-  "sourceDate": "2026-12-25",
-  "restaurants": 60604,
-  "restaurantsNoLongerInSource": 29082,
-  "restaurantsNeverInspected": 6543,
-  "inspections": 478189,
-  "inspectionsNoLongerInSource": 385057,
-  "inspectionsRevised": 8368,
-  "violations": 1299391,
-  "firstInspection": "2007-08-10",
-  "lastInspection": "2026-12-23",
+  "checkedAt": "2026-12-29T01:43:11Z",
+  "sourceDate": "2026-12-28",
+  "restaurants": 69318,
+  "restaurantsNoLongerInSource": 37782,
+  "restaurantsNeverInspected": 9217,
+  "inspections": 549995,
+  "inspectionsNoLongerInSource": 456841,
+  "inspectionsRevised": 22332,
+  "violations": 1525368,
+  "firstInspection": "2007-08-06",
+  "lastInspection": "2026-12-26",
   "inspectionsByYear": {
-    "2007": 18,
-    "2008": 7,
-    "2009": 1,
-    "2010": 3,
-    "2011": 1361,
-    "2012": 27229,
-    "2013": 51039,
-    "2014": 58719,
-    "2015": 59364,
-    "2016": 48933,
-    "2017": 29997,
-    "2018": 45608,
-    "2019": 52262,
-    "2020": 11074,
-    "2021": 56,
-    "2022": 1521,
-    "2023": 10720,
-    "2024": 23940,
-    "2025": 26481,
-    "2026": 29856
+    "2007": 19,
+    "2008": 9,
+    "2009": 3,
+    "2010": 7,
+    "2011": 1368,
+    "2012": 27239,
+    "2013": 51058,
+    "2014": 58726,
+    "2015": 59378,
+    "2016": 50552,
+    "2017": 35908,
+    "2018": 45668,
+    "2019": 52317,
+    "2020": 11084,
+    "2021": 8055,
+    "2022": 30131,
+    "2023": 28084,
+    "2024": 30304,
+    "2025": 29935,
+    "2026": 30150
   },
   "inspectionsByType": {
     "Accelerated Inspection Program / Initial Inspection": 4,
     "Accelerated Inspection Program / Reopening Inspection": 2,
     "Accelerated Inspection Program / Second Compliance Inspection": 2,
-    "Administrative Miscellaneous / Compliance Inspection": 702,
-    "Administrative Miscellaneous / Initial Inspection": 27407,
-    "Administrative Miscellaneous / Re-inspection": 7619,
-    "Administrative Miscellaneous / Reopening Inspection": 284,
-    "Administrative Miscellaneous / Second Compliance Inspection": 88,
+    "Administrative Miscellaneous / Compliance Inspection": 822,
+    "Administrative Miscellaneous / Initial Inspection": 31986,
+    "Administrative Miscellaneous / Re-inspection": 8643,
+    "Administrative Miscellaneous / Reopening Inspection": 330,
+    "Administrative Miscellaneous / Second Compliance Inspection": 99,
     "Calorie Posting / Compliance Inspection": 63,
-    "Calorie Posting / Initial Inspection": 1393,
-    "Calorie Posting / Re-inspection": 312,
+    "Calorie Posting / Initial Inspection": 1606,
+    "Calorie Posting / Re-inspection": 356,
     "Calorie Posting / Second Compliance Inspection": 27,
-    "Cycle Inspection / Compliance Inspection": 1837,
-    "Cycle Inspection / Initial Inspection": 234721,
-    "Cycle Inspection / Re-inspection": 117093,
-    "Cycle Inspection / Reopening Inspection": 6927,
-    "Cycle Inspection / Second Compliance Inspection": 68,
-    "Inter-Agency Task Force / Initial Inspection": 2766,
-    "Inter-Agency Task Force / Re-inspection": 3,
-    "Pre-permit (Non-operational) / Compliance Inspection": 55,
-    "Pre-permit (Non-operational) / Initial Inspection": 5654,
-    "Pre-permit (Non-operational) / Re-inspection": 632,
-    "Pre-permit (Non-operational) / Second Compliance Inspection": 8,
-    "Pre-permit (Operational) / Compliance Inspection": 1391,
-    "Pre-permit (Operational) / Initial Inspection": 30331,
-    "Pre-permit (Operational) / Re-inspection": 14075,
-    "Pre-permit (Operational) / Reopening Inspection": 1591,
-    "Pre-permit (Operational) / Second Compliance Inspection": 102,
-    "Smoke-Free Air Act / Compliance Inspection": 251,
-    "Smoke-Free Air Act / Initial Inspection": 7772,
+    "Cycle Inspection / Compliance Inspection": 2074,
+    "Cycle Inspection / Initial Inspection": 270068,
+    "Cycle Inspection / Re-inspection": 130024,
+    "Cycle Inspection / Reopening Inspection": 8112,
+    "Cycle Inspection / Second Compliance Inspection": 76,
+    "Inter-Agency Task Force / Initial Inspection": 3026,
+    "Inter-Agency Task Force / Re-inspection": 4,
+    "Pre-permit (Non-operational) / Compliance Inspection": 71,
+    "Pre-permit (Non-operational) / Initial Inspection": 6614,
+    "Pre-permit (Non-operational) / Re-inspection": 759,
+    "Pre-permit (Non-operational) / Second Compliance Inspection": 13,
+    "Pre-permit (Operational) / Compliance Inspection": 1938,
+    "Pre-permit (Operational) / Initial Inspection": 39339,
+    "Pre-permit (Operational) / Re-inspection": 17559,
+    "Pre-permit (Operational) / Reopening Inspection": 2060,
+    "Pre-permit (Operational) / Second Compliance Inspection": 174,
+    "Smoke-Free Air Act / Compliance Inspection": 253,
+    "Smoke-Free Air Act / Initial Inspection": 8174,
     "Smoke-Free Air Act / Limited Inspection": 35,
-    "Smoke-Free Air Act / Re-inspection": 2936,
+    "Smoke-Free Air Act / Re-inspection": 3003,
     "Smoke-Free Air Act / Second Compliance Inspection": 74,
-    "Sodium Warning / Initial Inspection": 65,
-    "Sodium Warning / Re-inspection": 6,
-    "Trans Fat / Compliance Inspection": 1361,
-    "Trans Fat / Initial Inspection": 6956,
-    "Trans Fat / Re-inspection": 3046,
+    "Sodium Warning / Initial Inspection": 115,
+    "Sodium Warning / Re-inspection": 8,
+    "Trans Fat / Compliance Inspection": 1366,
+    "Trans Fat / Initial Inspection": 7439,
+    "Trans Fat / Limited Inspection": 1,
+    "Trans Fat / Re-inspection": 3146,
     "Trans Fat / Second Compliance Inspection": 530
   },
   "inspectionsByResult": {
-    "Closed by DOHMH": 7452,
-    "No violations": 17798,
-    "Re-closed by DOHMH": 1458,
-    "Re-opened by DOHMH": 7107,
-    "Violations cited": 444374
+    "Closed by DOHMH": 9151,
+    "No violations": 19058,
+    "Re-closed by DOHMH": 1466,
+    "Re-opened by DOHMH": 8437,
+    "Violations cited": 511883
   },
   "files": {
     "manhattan.jsonl.gz": {
-      "restaurants": 24012,
-      "bytes": 3580834
+      "restaurants": 27035,
+      "bytes": 4330922
     },
     "bronx.jsonl.gz": {
-      "restaurants": 5132,
-      "bytes": 827361
+      "restaurants": 5881,
+      "bytes": 1010803
     },
     "brooklyn.jsonl.gz": {
-      "restaurants": 15454,
-      "bytes": 2312643
+      "restaurants": 17874,
+      "bytes": 2895014
     },
     "queens.jsonl.gz": {
-      "restaurants": 13728,
-      "bytes": 2151383
+      "restaurants": 15917,
+      "bytes": 2656903
     },
     "staten-island.jsonl.gz": {
-      "restaurants": 2180,
-      "bytes": 308063
+      "restaurants": 2501,
+      "bytes": 376091
     },
     "unknown.jsonl.gz": {
-      "restaurants": 98,
-      "bytes": 4103
+      "restaurants": 110,
+      "bytes": 3701
     }
   },
   "sources": [
     {
       "kind": "open-data",
       "url": "https://data.cityofnewyork.us/resource/43nn-pn8j.json",
-      "rows": 296214,
-      "restaurants": 31522,
-      "inspections": 93132,
-      "date": "2026-12-25"
+      "rows": 296271,
+      "restaurants": 31536,
+      "inspections": 93154,
+      "date": "2026-12-28"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20260403010027id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 295828,
+      "restaurants": 30917,
+      "inspections": 93781,
+      "date": "2026-04-02"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20260121205029id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 295812,
+      "restaurants": 30627,
+      "inspections": 93502,
+      "date": "2026-01-20"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20251115135820id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 292053,
+      "restaurants": 30625,
+      "inspections": 92134,
+      "date": "2025-11-14"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20250722120827id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 288113,
+      "restaurants": 30475,
+      "inspections": 91380,
+      "date": "2025-07-21"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20250502071901id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 279895,
+      "restaurants": 29973,
+      "inspections": 89091,
+      "date": "2025-05-01"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20250201061947id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 269265,
+      "restaurants": 29809,
+      "inspections": 85461,
+      "date": "2025-01-31"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20240928031215id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 249848,
+      "restaurants": 29221,
+      "inspections": 79727,
+      "date": "2024-09-27"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20240708125510id_/http://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 236870,
+      "restaurants": 28880,
+      "inspections": 76012,
+      "date": "2024-07-07"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20240303100815id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.xml?accessType=DOWNLOAD",
+      "rows": 217265,
+      "restaurants": 28716,
+      "inspections": 69853,
+      "date": "2024-03-02"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20231117063638id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 208942,
+      "restaurants": 28376,
+      "inspections": 67387,
+      "date": "2023-11-16"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20230810232010id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 201337,
+      "restaurants": 27800,
+      "inspections": 65152,
+      "date": "2023-08-10"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20230510195616id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 200255,
+      "restaurants": 28351,
+      "inspections": 64716,
+      "date": "2023-05-10"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20221130103536id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 231760,
+      "restaurants": 28049,
+      "inspections": 72240,
+      "date": "2022-11-29"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20220626053405id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv",
+      "rows": 273938,
+      "restaurants": 28282,
+      "inspections": 88551,
+      "date": "2022-06-25"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20210529185923id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 419015,
+      "restaurants": 29893,
+      "inspections": 143307,
+      "date": "2021-05-29"
     },
     {
       "kind": "wayback",
@@ -122,6 +243,22 @@
       "restaurants": 28652,
       "inspections": 146148,
       "date": "2020-11-05"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20170422172238id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 420175,
+      "restaurants": 26222,
+      "inspections": 164377,
+      "date": "2017-04-21"
+    },
+    {
+      "kind": "wayback",
+      "url": "https://web.archive.org/web/20170115232758id_/https://data.cityofnewyork.us/api/views/43nn-pn8j/rows.csv?accessType=DOWNLOAD",
+      "rows": 434614,
+      "restaurants": 26158,
+      "inspections": 169391,
+      "date": "2017-01-15"
     },
     {
       "kind": "wayback",

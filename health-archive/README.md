@@ -79,11 +79,17 @@ stored as its text.
   manifest lists each one.
 - ABC Eats, the city's lookup site, was checked and holds the same visits as the open
   data, no more. It is used only for verification.
-- No copy exists between April 2017 and November 2020. A restaurant that closed in
-  between lacks its inspections after April 2017. Before 2015, only restaurants
-  still open in September 2015 are covered.
-- No restaurant was inspected between mid-March 2020 and 2021 because of the pandemic,
-  apart from a few visits.
+- No full copy was found between April 2017 and November 2020. A restaurant that
+  closed in between lacks its inspections after April 2017, so counts for mid-2017
+  to 2020 are too low.
+- The first copy is from September 2015 and reaches back about three years.
+  Restaurants that closed before then are missing, and 2011 to mid-2012 is partial.
+  The handful of inspections before 2011 are strays.
+- Routine inspections stopped in mid-March 2020 and resumed in July 2021 (pandemic).
+  That is a real pause, not missing data.
+- Between two copies, a restaurant that opened and closed again can be missed.
+- The May 2021 copy used letters for results and severity. The script decodes them by
+  comparison with the 2020 and 2022 copies.
 - Name, address, phone and cuisine are the most recent published values.
 
 ## Reading it
