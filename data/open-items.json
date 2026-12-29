@@ -1,0 +1,644 @@
+{
+ "booking": {
+  "a-la-turka": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "ammos-estiatorio-grand-central": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "animo": {
+   "detail": "takes bookings, but no link was found (error: RemoteDisconnected)",
+   "since": "2026-12-28"
+  },
+  "aqua-boil": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "arvine": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "atrio-bar-restaurant": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "balade": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "bar-primi-penn-district": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "barano": {
+   "detail": "takes bookings, but no link was found (error: URLError)",
+   "since": "2026-12-28"
+  },
+  "barawine-harlem": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "blue-mezze-bar-ues": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "bocca-di-bacco-chelsea": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "bocca-di-bacco-hells-kitchen": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "bocca-di-bacco-theatre-district": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "carmines-upper-west-side": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "casa-brazilian": {
+   "detail": "takes bookings, but no link was found (error: URLError)",
+   "since": "2026-12-28"
+  },
+  "cathedrale-restaurant": {
+   "detail": "takes bookings, but no link was found (error: URLError)",
+   "since": "2026-12-28"
+  },
+  "catria-nyc": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "chazz-palminteri-italian-restaurant": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "churrascaria-plataforma-brazilian-steakhouse": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "crave-fishbar-turtle-bay": {
+   "detail": "takes bookings, but no link was found (error: URLError)",
+   "since": "2026-12-28"
+  },
+  "crave-fishbar-upper-east-side": {
+   "detail": "takes bookings, but no link was found (error: URLError)",
+   "since": "2026-12-28"
+  },
+  "crave-fishbar-upper-west-side": {
+   "detail": "takes bookings, but no link was found (error: URLError)",
+   "since": "2026-12-28"
+  },
+  "cut-by-wolfgang-puck": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "el-coco-chelsea": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "el-coco-hells-kitchen": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "empire-steak-house-east-50th-street": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "empire-steak-house-west-54th-street": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "gyu-kaku-japanese-bbq-amsterdam": {
+   "detail": "takes bookings, but no link was found (error: RemoteDisconnected)",
+   "since": "2026-12-28"
+  },
+  "gyu-kaku-japanese-bbq-east-village": {
+   "detail": "takes bookings, but no link was found (error: RemoteDisconnected)",
+   "since": "2026-12-28"
+  },
+  "gyu-kaku-japanese-bbq-flushing": {
+   "detail": "takes bookings, but no link was found (error: RemoteDisconnected)",
+   "since": "2026-12-28"
+  },
+  "gyu-kaku-japanese-bbq-long-island-city": {
+   "detail": "takes bookings, but no link was found (error: RemoteDisconnected)",
+   "since": "2026-12-28"
+  },
+  "gyu-kaku-midtown": {
+   "detail": "takes bookings, but no link was found (error: RemoteDisconnected)",
+   "since": "2026-12-28"
+  },
+  "gyu-kaku-times-square": {
+   "detail": "takes bookings, but no link was found (error: RemoteDisconnected)",
+   "since": "2026-12-28"
+  },
+  "hupo": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "il-carino": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "jazba": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "jojo": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "jue-lan-club": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "kokomo-restaurant": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "la-baraka": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "la-piazza": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "lafayette": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "lattanzi-cucina-italiana": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "le-rock": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "levant-on-smith": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "lorenzos-restaurant-bar-cabaret": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "majorelle": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "maya": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "ninos-restaurant": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "nonna-doras-tribeca": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "noodle-bar-uptown": {
+   "detail": "takes bookings, but no link was found (ambiguous)",
+   "since": "2026-12-28"
+  },
+  "pasta-lovers": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "perry-street": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "petite-boucherie": {
+   "detail": "takes bookings, but no link was found (ambiguous)",
+   "since": "2026-12-28"
+  },
+  "pico-de-gallo-bar-and-kitchen": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "radio-restaurant": {
+   "detail": "takes bookings, but no link was found (error: URLError)",
+   "since": "2026-12-28"
+  },
+  "romeos-italian-restaurant": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "sea-fire-grill": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "sicily-osteria": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "socarrat-paella-bar-chelsea": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "socarrat-paella-bar-midtown-east": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "socarrat-paella-bar-nolita": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  },
+  "society-cafe": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "tara-kitchen-tribeca": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "tarallucci-e-vino-nomad": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "tasca-nyc": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "taste-of-india-ii": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "the-dutch": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "the-greenhouse-cafe": {
+   "detail": "takes bookings, but no link was found (none)",
+   "since": "2026-12-28"
+  },
+  "the-quimby": {
+   "detail": "takes bookings, but no link was found (error: URLError)",
+   "since": "2026-12-28"
+  },
+  "wagamama": {
+   "detail": "takes bookings, but no link was found (ambiguous)",
+   "since": "2026-12-28"
+  },
+  "yakiniku-toraji-an": {
+   "detail": "takes bookings, but no link was found (ambiguous)",
+   "since": "2026-12-28"
+  },
+  "zoi-mediterranean-cuisine": {
+   "detail": "takes bookings, but no link was found (error: HTTPError)",
+   "since": "2026-12-28"
+  }
+ },
+ "health": {
+  "abc-kitchens-dumbo": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "akoya": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "carne-mare": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "casa-felix": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "casa-oaxaca": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "docks-off-5th": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "french-louie": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "maison-madison": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "murano-ristorante": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "no-work-allowed": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "one-dine": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "palermo-argentinian-bistro-gramercy": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "paris-bar": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "radio-restaurant": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "sereneco": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  },
+  "wagamama": {
+   "detail": "add its permit number under health in overrides.json, if it has one",
+   "since": "2026-12-28"
+  }
+ },
+ "menu": {
+  "five-napkin-burger-hells-kitchen": {
+   "detail": "no text could be read from its file",
+   "since": "2026-12-28"
+  }
+ },
+ "review-changed": {
+  "animo": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "bkk-new-york": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "calle-dao-bryant-park": {
+   "detail": "new menu since the Summer 2026 review (book)",
+   "since": "2026-12-28"
+  },
+  "delmonicos-restaurant": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "dinner-party": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "empire-steak-house-east-50th-street": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "french-louie": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "gui-steakhouse": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "hangawi": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "indochine": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "la-grande-boucherie": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "le-jardinier": {
+   "detail": "new menu since the Summer 2026 review (book)",
+   "since": "2026-12-28"
+  },
+  "momoya-soho": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "moono": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "musaek": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "nudibranch": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "olio-e-piu": {
+   "detail": "new menu since the Winter 2027 review (book)",
+   "since": "2026-12-28"
+  },
+  "oncheon": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "philippe-by-philippe-chow-downtown": {
+   "detail": "new menu since the Winter 2027 review (book)",
+   "since": "2026-12-28"
+  },
+  "philippe-chow-fifth-avenue": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  },
+  "tuome": {
+   "detail": "new menu since the Summer 2026 review (book)",
+   "since": "2026-12-28"
+  },
+  "vin-sur-vingt-e-51st-st": {
+   "detail": "new menu since the Summer 2026 review (catch)",
+   "since": "2026-12-28"
+  }
+ },
+ "review-new": {
+  "baci-and-abbracci": {
+   "detail": "Three generous courses for $30.",
+   "since": "2026-12-28"
+  },
+  "bananas": {
+   "detail": "Five dishes for the price of three courses.",
+   "since": "2026-12-28"
+  },
+  "ben-jacks-steakhouse-44th-street": {
+   "detail": "$60 all-in for an aged steak, starter, dessert and coffee.",
+   "since": "2026-12-28"
+  },
+  "benjamin-steakhouse": {
+   "detail": "Steakhouse-size portions, though the rib eye now carries a supplement.",
+   "since": "2026-12-28"
+  },
+  "blue-fin": {
+   "detail": "About $9 below its regular set menu.",
+   "since": "2026-12-28"
+  },
+  "charlie-palmer-steak-iv": {
+   "detail": "Steak frites was a choice at the $30 lunch price.",
+   "since": "2026-12-28"
+  },
+  "chito-gvrito-nyc": {
+   "detail": "The signature khachapuri can be part of the $45 meal.",
+   "since": "2026-12-28"
+  },
+  "da-andrea-greenwich-village": {
+   "detail": "Saves about $17 with those choices; pasta choices save less.",
+   "since": "2026-12-28"
+  },
+  "del-friscos-grille-brookfield-place": {
+   "detail": "Filet is on the menu at a clear discount, diners say.",
+   "since": "2026-12-28"
+  },
+  "greywind": {
+   "detail": "The $30 price felt far below a normal meal there.",
+   "since": "2026-12-28"
+  },
+  "gyu-kaku-japanese-bbq-east-village": {
+   "detail": "More food than the fixed price suggests.",
+   "since": "2026-12-28"
+  },
+  "henrys-end": {
+   "detail": "A starter and main alone normally cost $55 to $65.",
+   "since": "2026-12-28"
+  },
+  "ilili-midtown": {
+   "detail": "Includes more plates than the usual three courses.",
+   "since": "2026-12-28"
+  },
+  "kokomo-restaurant": {
+   "detail": "Restaurant Week portions were generous.",
+   "since": "2026-12-28"
+  },
+  "la-baraka": {
+   "detail": "About $11 less than its own early special, possibly with fewer courses.",
+   "since": "2026-12-28"
+  },
+  "le-rivage-restaurant": {
+   "detail": "Any Restaurant Week dinner at $60 or less beats the everyday set price.",
+   "since": "2026-12-28"
+  },
+  "legasea": {
+   "detail": "The Restaurant Week meal beat paying regular prices.",
+   "since": "2026-12-28"
+  },
+  "lincoln-ristorante": {
+   "detail": "The dinner comes with an optional low-priced bottle of wine.",
+   "since": "2026-12-28"
+  },
+  "luigis": {
+   "detail": "Two filling courses for $30, with leftovers.",
+   "since": "2026-12-28"
+  },
+  "maison-pickle": {
+   "detail": "Three courses for little more than one sandwich usually costs.",
+   "since": "2026-12-28"
+  },
+  "mari-ne-handroll": {
+   "detail": "Generous multi-course set rather than a few rolls.",
+   "since": "2026-12-28"
+  },
+  "mission-ceviche-upper-east-side": {
+   "detail": "Restaurant Week lunch was about $15 less than the everyday set; check the number of courses.",
+   "since": "2026-12-28"
+  },
+  "mokyo": {
+   "detail": "Four dishes for $45, with regular small plates listed around $11 to $19.",
+   "since": "2026-12-28"
+  },
+  "morgans-brooklyn-barbecue-prospect-heights": {
+   "detail": "Three courses of barbecue for $30.",
+   "since": "2026-12-28"
+  },
+  "ophelia-lounge-nyc": {
+   "detail": "Large portions at a rooftop where small plates list at $18 to $38.",
+   "since": "2026-12-28"
+  },
+  "plado-tasting-bar": {
+   "detail": "Seven courses for $45 is far more than the usual three.",
+   "since": "2026-12-28"
+  },
+  "pylos": {
+   "detail": "Three courses for $45 with full-size portions.",
+   "since": "2026-12-28"
+  },
+  "red-rooster-harlem": {
+   "detail": "Big portions at $30.",
+   "since": "2026-12-28"
+  },
+  "riverpark": {
+   "detail": "The full regular menu was once offered at the lower price.",
+   "since": "2026-12-28"
+  },
+  "rokunana": {
+   "detail": "Four dishes, including lobster and raw fish, for $60.",
+   "since": "2026-12-28"
+  },
+  "sempre-oggi": {
+   "detail": "Three courses for little more than one regular pasta.",
+   "since": "2026-12-28"
+  },
+  "sereneco": {
+   "detail": "Portions were not cut down.",
+   "since": "2026-12-28"
+  },
+  "society-cafe": {
+   "detail": "Portions were better than typical Restaurant Week plates.",
+   "since": "2026-12-28"
+  },
+  "steak-frites-bistro": {
+   "detail": "Signature steak frites were included, in a slightly lesser cut.",
+   "since": "2026-12-28"
+  },
+  "stout-nyc-bryant-park": {
+   "detail": "A drink was included, which most places do not do.",
+   "since": "2026-12-28"
+  },
+  "tarallucci-e-vino-manhattan-west": {
+   "detail": "Restaurant Week lunch was about $12 less than the everyday set; check the number of courses.",
+   "since": "2026-12-28"
+  },
+  "the-fulton": {
+   "detail": "A cheaper way to get the bridge view.",
+   "since": "2026-12-28"
+  },
+  "the-gallery": {
+   "detail": "Luxury dishes such as wagyu tartare were on the menu.",
+   "since": "2026-12-28"
+  },
+  "the-ivory-peacock": {
+   "detail": "Regular mains average about $28, nearly the whole set price.",
+   "since": "2026-12-28"
+  },
+  "the-parlour-room": {
+   "detail": "A cocktail was included with the set menu that season.",
+   "since": "2026-12-28"
+  },
+  "warren-street-bar-and-restaurant": {
+   "detail": "Three regular courses usually cost about $70-100.",
+   "since": "2026-12-28"
+  },
+  "yakiniku-futago": {
+   "detail": "Restaurant Week lunch was about $15 less than the everyday set; check the number of courses.",
+   "since": "2026-12-28"
+  },
+  "yongchuan": {
+   "detail": "Single main dishes here cost more than the set dinner.",
+   "since": "2026-12-28"
+  },
+  "zero-otto-nove": {
+   "detail": "Restaurant Week lunch was about $30 less than the everyday set; check the number of courses.",
+   "since": "2026-12-28"
+  },
+  "zuma": {
+   "detail": "Dinner gave five dishes for the fixed price, more than the usual three courses.",
+   "since": "2026-12-28"
+  }
+ }
+}

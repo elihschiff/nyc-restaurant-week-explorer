@@ -24,11 +24,15 @@ def key_for(url):
     return hashlib.sha256(url.encode()).hexdigest()[:20]
 
 
-def uploaded(url, cache):
-    """The day the restaurant's current file was put online, as YYYY-MM-DD, or None."""
+def file_facts(url, cache):
+    """When the current file was put online (YYYY-MM-DD), and a tag that changes with its contents."""
     path = cache / "pdf" / (key_for(url) + ".meta.json")
-    modified = json.loads(path.read_text()).get("modified") if path.exists() else None
-    return parsedate_to_datetime(modified).date().isoformat() if modified else None
+    meta = json.loads(path.read_text()) if path.exists() else {}
+    modified = meta.get("modified")
+    return {
+        "uploaded": parsedate_to_datetime(modified).date().isoformat() if modified else None,
+        "file": (meta.get("etag") or "").strip('W/"')[:12] or None,
+    }
 
 
 def write_atomic(path, data):

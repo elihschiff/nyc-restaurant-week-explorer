@@ -1,17 +1,8 @@
+import nextSeason from "../season.json" with { type: "json" };
 import type { RestaurantDataset } from "./types";
 
-/**
- * The next edition of Restaurant Week. Update this block when NYC Tourism
- * announces new dates; everything season-specific in the UI reads from here or
- * from the dataset's own `event`.
- */
-export const NEXT_SEASON = {
-  label: "Winter 2027",
-  start: "2027-01-19",
-  end: "2027-02-11",
-  listLive: "2027-01-06T10:00:00-05:00",
-  url: "https://www.nyctourism.com/restaurant-week/",
-};
+/** The next edition of Restaurant Week, from season.json. The rest comes from the dataset's own `event`. */
+export const NEXT_SEASON = nextSeason;
 
 export function seasonLabel(dataset: RestaurantDataset): string {
   return dataset.event.name.replace(/^NYC Restaurant Week\s*/i, "");
@@ -27,6 +18,12 @@ export function formatDay(value: string, withYear = false): string {
     day: "numeric",
     ...(withYear ? { year: "numeric" } : {}),
   });
+}
+
+function listOpens(): string {
+  const [day, time] = NEXT_SEASON.listLive.split("T");
+  const hour = Number(time.slice(0, 2));
+  return `${formatDay(day)} at ${hour % 12 || 12} ${hour < 12 ? "AM" : "PM"} ET`;
 }
 
 /** Text above the results, or null when the loaded season is current. `more` is dropped on phones. */
@@ -48,7 +45,7 @@ export function seasonNotice(
   const dates = `${formatDay(NEXT_SEASON.start)} – ${formatDay(NEXT_SEASON.end)}`;
   if (now < new Date(NEXT_SEASON.listLive)) {
     return {
-      main: `${NEXT_SEASON.label} runs ${dates}. The list and reservations open Jan 6 at 10 AM ET.`,
+      main: `${NEXT_SEASON.label} runs ${dates}. The list and reservations open ${listOpens()}.`,
       more: `Until then, this is the ${loaded} list, so prices and menus here will change.`,
     };
   }

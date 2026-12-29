@@ -31,7 +31,6 @@ export type DealReview = {
   recommends: DealOpinion[];
   disagrees: DealOpinion[];
   links: Array<{ label: string; url: string }>;
-  winter2027: { status: string; note: string; url: string };
 };
 
 export const UNREVIEWED = "unreviewed";
@@ -51,7 +50,7 @@ export const EVIDENCE_LABELS: Record<string, string> = {
 };
 
 export const VERDICT_HELP: Array<[string, string]> = [
-  ["book", "A real price gap, a lot of food, or strong first-hand praise."],
+  ["book", "There is a sourced reason to go that week: a clear saving, or a much cheaper way into a costly restaurant."],
   ["catch", "Worth it if you know the limit, which is written on the restaurant’s page."],
   ["mixed", "Thin or conflicting evidence, or a small saving."],
   ["skip", "Little or no saving, or a bad report."],

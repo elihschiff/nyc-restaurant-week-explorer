@@ -118,21 +118,15 @@ export default function DealView({ slug, deal }: { slug: string; deal: DealSumma
             <strong>Regular price: </strong>{review.regular}
             {saving ? `, so it ${saving}` : ""}. <PriceSource deal={deal} review={review} />
           </div>
-          <Opinions title="Recommended by" items={review.recommends} />
-          <Opinions title="Less keen" items={review.disagrees} />
+          <Opinions title="Reasons to go" items={review.recommends} />
+          <Opinions title="Reasons not to" items={review.disagrees} />
           <p className="deal-links">
             {review.links.map((link) => (
               <a key={link.url} href={link.url} target="_blank" rel="noreferrer">{link.label}</a>
             ))}
           </p>
           <p className="muted">
-            {EVIDENCE_LABELS[deal.evidence]}.{" "}
-            {review.winter2027.status === "not yet" ? null : (
-              <>
-                Winter 2027: {review.winter2027.note}{" "}
-                <a href={review.winter2027.url} target="_blank" rel="noreferrer">Source</a>
-              </>
-            )}
+            {EVIDENCE_LABELS[deal.evidence]}.
           </p>
         </>
       ) : (

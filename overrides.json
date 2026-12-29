@@ -1,5 +1,5 @@
 {
-  "about": "Hand-checked fixes for single restaurants, keyed by the slug in the NYC Tourism URL. These win over whatever the scripts find. Give every entry a reason, and check it still holds each season.",
+  "about": "Hand-checked fixes for single restaurants, keyed by the slug in the NYC Tourism URL. These win over whatever the scripts find. Give every entry a reason. \"ignore\" silences an item in NEEDS-ATTENTION.md: {\"slug\": {\"kind\": \"why\"}}.",
   "booking": {
     "junoon": {
       "service": "Resy",
@@ -255,7 +255,10 @@
     }
   },
   "menuLinkRemoved": {
-    "five-napkin-burger-hells-kitchen": "Since Aug 7, 2026 this PDF is a stranger's driving directions. The saved July text is the real menu. Check the link again when the new list loads"
+    "five-napkin-burger-hells-kitchen": {
+      "why": "Since Aug 7, 2026 this PDF is a stranger's driving directions. The saved July text is the real menu. Check the link again when the new list loads",
+      "checked": "2026-12-28"
+    }
   },
   "michelin": {
     "the-dining-room-at-gramercy-tavern": {
@@ -290,5 +293,6 @@
       "source": "https://www.whatnow.com/new-york/restaurants/10-restaurants-that-closed-in-new-york-in-november-2026/",
       "why": "Closed for good after the Summer 2026 list. Remove once NYC Tourism drops it"
     }
-  }
+  },
+  "ignore": {}
 }

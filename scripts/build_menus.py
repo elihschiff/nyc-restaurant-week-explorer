@@ -51,7 +51,7 @@ def build_one(job):
     # An OCR copy can hold a heading that the text layer lacks, so both are searched.
     seen = " ".join(word for page in ocr_pages if page for line in page["lines"] for word, *_ in line["words"])
     entry["season"] = season.find(f"{text} {seen}")
-    entry["uploaded"] = fetch.uploaded(url, CACHE)
+    entry.update(fetch.file_facts(url, CACHE))
     if problems:
         entry["menus"] = []
         entry["text"] = "" if checks.not_a_menu(text) else text

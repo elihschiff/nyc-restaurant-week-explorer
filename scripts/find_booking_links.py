@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""Find each restaurant's own online booking link.
+"""Check stored booking links, and find the missing ones.
+
+Each link carries `confirmed`, the last day the restaurant's own website still
+pointed to it. A link the site has dropped gets `missingSince`, and is replaced
+or removed by the rules in `settle`. Resy and OpenTable do not tell scripts
+whether a page is live, so the restaurant's site is the test for those. A dead
+SevenRooms page answers "not found", so that is checked directly as well.
+
+How a link is found:
 
 NYC Tourism lists an OpenTable number for many restaurants, but some have since
 moved to another service. So the restaurant's own website decides: this reads its
@@ -16,7 +24,7 @@ import html
 import json
 import re
 from collections import Counter
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urljoin, urlsplit
@@ -169,41 +177,111 @@ def decide(name: str, open_table_id: str | None, pages: list[tuple[str, str]]) -
     return None, "ambiguous" if links else "none"
 
 
-def find(restaurant: dict) -> tuple[str, dict | None, str]:
-    slug = restaurant["slug"]
+GRACE = timedelta(days=14)
+
+
+def venue(url: str) -> str:
+    """The part of a booking link that names the restaurant."""
+    skip = {"reservations", "create", "search", "venues", "explore", "cities", "r", "restaurant", "profile"}
+    parts = [part for part in urlsplit(url).path.split("/") if part and part not in skip]
+    return parts[-1].casefold() if parts else ""
+
+
+def still_linked(link: dict, pages: list[tuple[str, str]]) -> str | None:
+    """The page on the restaurant's site that still points to this booking link."""
+    host = urlsplit(link["url"]).netloc.replace("www.", "", 1)
+    name = venue(link["url"])
+    for source, page in pages:
+        page = clean(page).casefold()
+        if name and host.split(".")[0] in page and re.search(rf"(?<![a-z0-9-]){re.escape(name)}(?![a-z0-9-])", page):
+            return source
+    return None
+
+
+def dead(link: dict) -> bool:
+    if link["service"] != "SevenRooms":
+        return False
+    try:
+        with urlopen(Request(link["url"], headers={"User-Agent": USER_AGENT}), timeout=12):
+            return False
+    except HTTPError as error:
+        return error.code in (404, 410)
+    except Exception:  # A network problem says nothing about the link.
+        return False
+
+
+def settle(stored: dict | None, linked: str | None, is_dead: bool, found: dict | None, outcome: str, today: date) -> tuple[dict | None, str]:
+    """Decide what to keep from last time's link and today's evidence."""
+    day = today.isoformat()
+    if stored and is_dead:
+        return ({**found, "confirmed": day, "was": stored["url"]}, "replaced") if found and found["url"] != stored["url"] else (None, "dead")
+    if stored and linked:
+        kept = {key: value for key, value in stored.items() if key not in ("missingSince", "was")}
+        return {**kept, "foundOn": linked, "confirmed": day}, "confirmed"
+    if stored and outcome.startswith("error"):
+        return stored, "site unreadable"
+    if found:
+        extra = {"was": stored["url"]} if stored and stored["url"] != found["url"] else {}
+        return {**found, "confirmed": day, **extra}, "replaced" if extra else "confirmed" if stored else "new"
+    if stored:
+        since = stored.get("missingSince", day)
+        if today - date.fromisoformat(since) > GRACE:
+            return None, "removed"
+        return {**stored, "missingSince": since}, "missing"
+    return None, outcome
+
+
+def check(restaurant: dict, stored: dict | None, today: date) -> tuple[str, dict | None, str]:
     reservation = restaurant.get("reservation") or {}
     open_table_id = reservation.get("partner_id") if reservation.get("partner") == "OpenTable" else None
+    linked = found = None
     try:
-        link, outcome = decide(restaurant["name"], open_table_id, read_site(restaurant["website"]))
+        pages = read_site(restaurant["website"])
+        linked = still_linked(stored, pages) if stored else None
+        found, outcome = decide(restaurant["name"], open_table_id, pages) if not linked else (None, "")
     except Exception as error:  # A dead website must not stop the run.
-        link, outcome = None, f"error: {type(error).__name__}"
-    return slug, link, outcome
+        outcome = f"error: {type(error).__name__}"
+    link, status = settle(stored, linked, bool(stored) and dead(stored), found, outcome, today)
+    return restaurant["slug"], link, status
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=Path("public/data/restaurants.json"))
     parser.add_argument("--output", type=Path, default=Path("public/data/booking-links.json"))
+    parser.add_argument("--overrides", type=Path, default=Path("overrides.json"))
     parser.add_argument("--workers", type=int, default=24)
     args = parser.parse_args()
     restaurants = json.loads(args.input.read_text("utf-8"))["restaurants"]
     todo = [r for r in restaurants if r.get("website")]
-    previous = json.loads(args.output.read_text("utf-8"))["restaurants"] if args.output.exists() else {}
-    links, unclear, outcomes = {}, {}, Counter()
+    before = json.loads(args.output.read_text("utf-8")) if args.output.exists() else {}
+    previous = before.get("restaurants", {})
+    fixed = json.loads(args.overrides.read_text("utf-8"))["booking"] if args.overrides.exists() else {}
+    today = date.today()
+
+    def job(restaurant: dict) -> tuple[str, dict | None, str]:
+        slug = restaurant["slug"]
+        # A hand-made link is tested the same way, but never replaced.
+        stored = {key: fixed[slug][key] for key in ("service", "url")} if slug in fixed else previous.get(slug) or before.get("notListed", {}).get(slug)
+        return check(restaurant, stored, today)
+
+    links, status, hand = {}, {}, {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
-        for slug, link, outcome in pool.map(find, todo):
-            outcomes[outcome] += 1
-            # Keep the last good link when a site is only temporarily down.
-            link = link or (previous.get(slug) if outcome.startswith("error") else None)
-            if link:
+        for slug, link, outcome in pool.map(job, todo):
+            status[slug] = outcome
+            if slug in fixed:
+                earlier = before.get("handMade", {}).get(slug, {}).get("confirmed")
+                hand[slug] = {"status": outcome, "confirmed": today.isoformat() if outcome == "confirmed" else earlier}
+            elif link:
                 links[slug] = link
-            else:
-                unclear[slug] = outcome
+    # Keep answers for restaurants that sat this season out; they often come back.
+    listed = {restaurant["slug"] for restaurant in restaurants}
+    resting = {slug: link for slug, link in {**before.get("notListed", {}), **previous}.items() if slug not in listed}
     args.output.write_text(
-        json.dumps({"checkedAt": date.today().isoformat(), "restaurants": links, "unclear": unclear}, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
+        json.dumps({"checkedAt": today.isoformat(), "restaurants": links, "handMade": hand, "status": status, "notListed": resting}, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
         encoding="utf-8",
     )
-    print(f"{len(todo)} websites checked, {len(links)} booking links; {dict(outcomes)}")
+    print(f"{len(todo)} websites checked, {len(links)} booking links; {dict(Counter(status.values()))}")
     print(Counter(link["service"] for link in links.values()))
 
 

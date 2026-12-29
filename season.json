@@ -1,0 +1,8 @@
+{
+  "about": "The coming Restaurant Week. Change this when NYC Tourism announces new dates; the site and scripts/update.py both read it.",
+  "label": "Winter 2027",
+  "start": "2027-01-19",
+  "end": "2027-02-11",
+  "listLive": "2027-01-06T10:00:00-05:00",
+  "url": "https://www.nyctourism.com/restaurant-week/"
+}

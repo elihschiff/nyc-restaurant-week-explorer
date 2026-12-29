@@ -1,6 +1,7 @@
 import { CalendarCheck } from "lucide-react";
 import InfoTip from "./info-tip";
 import type { BookingLink } from "@/lib/booking";
+import { formatDay } from "@/lib/season";
 
 /** A short "Reserve" link for cards and the map. */
 export function ReserveLink({ booking, name }: { booking: BookingLink; name: string }) {
@@ -30,7 +31,8 @@ export default function BookingView({ booking }: { booking: BookingLink }) {
             {booking.foundOn ? (
               <>
                 Found on{" "}
-                <a href={booking.foundOn} target="_blank" rel="noreferrer">the restaurant’s website</a>.
+                <a href={booking.foundOn} target="_blank" rel="noreferrer">the restaurant’s website</a>
+                {booking.confirmed ? `, last checked ${formatDay(booking.confirmed, true)}` : ""}.
                 It opens the normal booking page, not a special Restaurant Week one.
               </>
             ) : (

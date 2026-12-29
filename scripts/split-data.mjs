@@ -17,7 +17,11 @@ const healthHistory = optional("public/data/health-history.json", { restaurants:
 const plainName = (name) =>
   name.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const slugs = new Set(dataset.restaurants.map((restaurant) => restaurant.slug));
-const reviews = optional("public/data/deals.json", []);
+const reviews = Object.entries(read("reviews.json").reviews).map(([slug, review], index) => ({
+  ...review,
+  slug,
+  rank: index + 1,
+}));
 const reviewBySlug = new Map(reviews.map((review) => [review.slug, review]));
 // Reviews of places missing from the list they were written against wait for a name match.
 const reviewByName = new Map(
@@ -49,6 +53,28 @@ for (const restaurant of dataset.restaurants) {
     restaurant.healthInspection.matchNote = fixedHealth.why;
   }
 }
+// Research notes join the review of the same restaurant: newest first, a few of each.
+const notes = {};
+for (const row of optional("data/evidence.json", { rows: [] }).rows) {
+  if (row.kind !== "quality") (notes[row.slug] ??= []).push(row);
+}
+const NOTES_SHOWN = 5;
+function opinions(slug, given, liked) {
+  const links = new Set(given.map(({ url }) => url));
+  const rows = (notes[slug] ?? [])
+    // A good deal in any week is a reason not to wait for this one.
+    .filter((row) => row.kind !== "year_round_deal" || row.sentiment === "bad")
+    .filter((row) => (row.sentiment === "good") === liked && !links.has(row.url))
+    .sort((a, b) => (b.seen === "page") - (a.seen === "page") || (b.date ?? "").localeCompare(a.date ?? ""));
+  const added = [];
+  const perSource = {};
+  for (const { who, note, url } of rows) {
+    if (added.length === NOTES_SHOWN) break;
+    perSource[url] = (perSource[url] ?? 0) + 1;
+    if (perSource[url] <= 3) added.push({ who, note, url });
+  }
+  return [...given, ...added];
+}
 const deals = {};
 const menus = {};
 const violations = {};
@@ -61,21 +87,19 @@ for (const restaurant of dataset.restaurants) {
     const offered = Object.values(restaurant.mealPrices).flat();
     restaurant.deal = { verdict, rank, meal, saving, savingBasis, evidence, season };
     if (season !== listSeason) restaurant.deal.older = true;
-    if (offered.length && !reviewed.some((price) => offered.includes(price))) {
+    // A review of the coming season's menu is ahead of the list, not behind it.
+    if (season !== early.season && offered.length && !reviewed.some((price) => offered.includes(price))) {
       restaurant.deal.priceGone = true;
     }
     deals[restaurant.slug] = {
       regular: review.regular,
-      // These three sentences are written by the build script's saving thresholds.
-      byRule: /^(Even ordering the priciest|A big gap on paper|Little proven saving)/.test(review.why),
-      trackerSaving: review.bestCaseSaving,
+      byRule: review.byRule,
+      trackerSaving: review.trackerSaving,
       why: review.why,
       catch: review.catch,
-      recommends: review.recommends,
-      disagrees: review.disagrees,
-      winter2027: review.winter2027,
-      // The restaurant page already links its listing, website and menu.
-      links: review.links.filter(({ label }) => /prices|prix/i.test(label)),
+      recommends: opinions(restaurant.slug, review.for, true),
+      disagrees: opinions(restaurant.slug, review.against, false),
+      links: review.links,
     };
   }
   const fixedBooking = overrides.booking[restaurant.slug];
@@ -87,8 +111,8 @@ for (const restaurant of dataset.restaurants) {
       foundOn: restaurant.website,
     };
   } else if (bookingLinks[restaurant.slug]) {
-    const { service, url, foundOn } = bookingLinks[restaurant.slug];
-    restaurant.booking = { service, url, foundOn };
+    const { service, url, foundOn, confirmed } = bookingLinks[restaurant.slug];
+    restaurant.booking = { service, url, foundOn, confirmed };
   } else if (takesBookings && restaurant.website) {
     // NYC Tourism's OpenTable numbers can be out of date, so an unconfirmed one is not linked.
     restaurant.booking = { service: "its website", url: restaurant.website };

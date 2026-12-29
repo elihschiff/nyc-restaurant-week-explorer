@@ -1,702 +1,1001 @@
 {
  "checkedAt": "2026-12-28",
+ "handMade": {
+  "ai-fiori": {
+   "confirmed": null,
+   "status": "replaced"
+  },
+  "allora-fifth-ave": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "anassa-taverna": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "berimbau-brazilian-kitchen-midtown": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "carne-mare": {
+   "confirmed": null,
+   "status": "missing"
+  },
+  "chatti-by-regi-mathew": {
+   "confirmed": null,
+   "status": "missing"
+  },
+  "ci-siamo": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "fish-cheeks": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "fish-cheeks-brooklyn": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "french-louie": {
+   "confirmed": null,
+   "status": "site unreadable"
+  },
+  "hangawi": {
+   "confirmed": null,
+   "status": "site unreadable"
+  },
+  "ilili-restaurant": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "indochine": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "junoon": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "kyma": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "le-pavillon": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "leonetta": {
+   "confirmed": null,
+   "status": "missing"
+  },
+  "maison-passerelle": {
+   "confirmed": null,
+   "status": "missing"
+  },
+  "mamo-restaurant": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "manhatta": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "manuela": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "mission-ceviche-union-square": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "mission-ceviche-upper-east-side": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "momoya-upper-west": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "noodle-bar-east-village": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "nougatine-at-jean-georges": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "ofcorsica": {
+   "confirmed": null,
+   "status": "missing"
+  },
+  "olio-e-piu-bryant-park": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "restaurant-nippon": {
+   "confirmed": null,
+   "status": "missing"
+  },
+  "scarpetta": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "sistina": {
+   "confirmed": null,
+   "status": "missing"
+  },
+  "so-and-sos": {
+   "confirmed": null,
+   "status": "missing"
+  },
+  "the-bar-room-at-the-modern": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "the-dining-room-at-gramercy-tavern": {
+   "confirmed": null,
+   "status": "missing"
+  },
+  "the-noortwyck": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "the-wolfe": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "veselka-restaurant": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "wabi-nori": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  },
+  "wayan": {
+   "confirmed": "2026-12-28",
+   "status": "confirmed"
+  }
+ },
+ "notListed": {},
  "restaurants": {
   "1803-nyc": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://1803nyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/reservations/1803nyc"
   },
   "53": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://53-nyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/53/reservations/create/search"
   },
   "8282": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.eightwoeightwo.com/reservations",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/8282"
   },
   "a-pasta-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://apastabar.com/new-york/reservations/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/a-pasta-bar"
   },
   "abc-cocina": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.abccocina.nyc",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/abccocina/reservations/create/search"
   },
   "abc-kitchen": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.abckitchen.nyc",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/abckitchen/reservations/create/search"
   },
   "abc-kitchens-dumbo": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.abckitchensdumbo.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/abckitchensdumbo/reservations/create/search"
   },
   "abcv": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.abcv.nyc",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/abcv/reservations/create/search"
   },
   "acadia": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.acadianyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1322983"
   },
-  "ai-fiori": {
-   "foundOn": "https://www.aifiorinyc.com/",
-   "service": "SevenRooms",
-   "url": "https://www.sevenrooms.com/explore/aifiori/reservations/create/search"
-  },
   "akoya": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.theknickerbocker.com/dine-drink/akoya/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/akoya"
   },
   "alice": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://alicenyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/alice-restaurant-nyc"
   },
   "alta-calidad": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://altacalidadbk.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/954982"
   },
   "altesi-downtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.altesinyc.com/downtown",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/4205"
   },
   "altesi-ristorante": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.altesinyc.com/madison",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/145837"
   },
   "amaranth": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.amaranthrestaurant.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/amaranth-restaurant"
   },
   "amasa": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.amasany.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1492837"
   },
   "amelie-upper-west-side": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.ameliewinebar.com/uws",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/amelie-upper-west-side"
   },
   "amelie-west-village": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.ameliewinebar.com/wv",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/82891"
   },
   "american-cut-steakhouse-tribeca": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.americancutsteakhouse.com/location/american-cut-tribeca/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/american-cut-steakhouse-reservations-new-york"
   },
   "anassa-taverna-astoria": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://anassataverna.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/anassa-taverna-astoria"
   },
   "anassa-taverna-downtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://anassataverna.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/anassa-taverna-downtown"
   },
   "antica-pesa": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.anticapesa.com/antica-pesa-newyork/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/antica-pesa"
   },
   "aperibar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.aperibar.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1267177"
   },
   "aqua-new-york": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://aqua-nyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/aquanyc/reservations/create/search"
   },
   "aqua-roma": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://aqua-nyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/aquanyc/reservations/create/search"
   },
   "archer-goat": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.archerandgoat.com/reservations",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/archer-and-goat"
   },
   "aromi": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.arominyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/aromi"
   },
   "arte-cafe": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.artecafenyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/3601"
   },
   "arthur-and-sons-murray-hill": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://arthurandsonsnyc.com/pages/murray-hill",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/arthur-and-sons-murray-hill"
   },
   "askili-orchard": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://askiliorchard.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1470478"
   },
   "atlantis-prime": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://atlantisprimerestaurant.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1432876"
   },
   "atoboy": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.atoboynyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/atoboy"
   },
   "ayza-wine-and-chocolate-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://ayzanyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/ayza-wine-and-chocolate-bar"
   },
   "baci-and-abbracci": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.baciny.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/20914"
   },
   "baciccia-pizza-e-cucina": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://bacicciabrooklyn.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/baciccia-pizza-e-cucina"
   },
   "bad-roman": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.badromanrestaurants.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1268701"
   },
   "baires-grill-new-york": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bairesgrill.com/new-york",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1282117"
   },
   "bananas": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bananasrestaurant.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1377592"
   },
   "bar-bianchi": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.barbianchinyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/bar-bianchi"
   },
   "bar-chuzo": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.barchuzo.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/bar-chuzo"
   },
   "bar-lola": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.barlolanyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1496218"
   },
   "bar-mercer": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.barmercer.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/47851"
   },
   "bar-rocco": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.barroccony.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1492840"
   },
   "bar-sprezzatura": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.barsprezzaturanyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/reservations/barsprezzaturany"
   },
   "barbalu-bklyn": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.barbalu.com/reservation",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/barbalu-brooklyn"
   },
   "barbounia": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.barbounia.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/5072"
   },
   "barlume": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://barlume.com/reserve",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/downstairsatbarlume/reservations/create/search"
   },
   "beauty-essex": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://taogroup.com/venues/beauty-essex-new-york/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/52456"
   },
   "becco": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.becco-nyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/15586"
   },
   "ben-jacks-steakhouse-44th-street": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://benandjackssteakhouse.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/13717"
   },
   "benihana": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.benihana.com/locations/ny-west-ny/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/87049"
   },
   "benjamin-prime": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://benjaminsteakhouse.com/prime/make-a-reservation/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/333250"
   },
   "benjamin-steakhouse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://benjaminsteakhouse.com/nyc/make-a-reservation/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/10918"
   },
   "benny-johns-bar-and-grill": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bennyjohnsnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1317547"
   },
   "benoit-restaurant-wine-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.benoitny.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/21025"
   },
   "bistro-eloise": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bistroeloise.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/bistro-eloise-east-elmhurst"
   },
   "bixi": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://bixiharlem.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1154983"
   },
   "bkk-new-york": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bkknewyork.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1415416"
   },
   "blackbarn": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.blackbarnrestaurant.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/5337"
   },
   "blt-prime": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bltrestaurants.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1039201"
   },
   "blue-fin": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bluefinnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/30505"
   },
   "bobo": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bobonyc.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/17293"
   },
   "bocado-cafe": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://bocadocafenyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/bocadocafe/reservations/create/search"
   },
   "bond-45": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bond45ny.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/34009"
   },
   "bonsaii-tapas-and-wine-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://bonsaiirestaurant.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1294486"
   },
   "boro-brine": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.borobrine.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/boro-brine"
   },
   "bota-supper-club": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://botasupperclub.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1388074"
   },
   "bottino": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bottinonyc.com/reservations.php?slug=reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/345"
   },
   "boucherie-union-square": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.boucherieus.com/union-square-ny-reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1004143"
   },
   "boucherie-west-village": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.boucherieus.com/west-village-ny-reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/346609"
   },
   "bourbon-steak-new-york": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bourbonsteaknyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/reservations/bourbonsteaknewyork"
   },
   "broadway-lounge": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.broadwaylounge.nyc",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1221586"
   },
   "brooklyn-chop-house": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.brooklynchophouse.com/brooklyn-chop-house/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1017331"
   },
   "brooklyn-chop-house-times-square": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.brooklynchophouse.com/times-square/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1230112"
   },
   "bryant-park-grill": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://bryantparkgrillnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/bryant-park-grill"
   },
   "burger-lobster-bryant-park": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.burgerandlobster.com/locations/new-york/bryant-park/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1195105"
   },
   "bustan": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://bustannyc.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/118003"
   },
   "cafe-boulud": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.cafeboulud.com/nyc/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/cafe-boulud-at-maison-barnes"
   },
   "cafe-dalsace": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.cafedalsace.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/6363"
   },
   "cafe-fleuri": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.cafefleuri.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/263413"
   },
   "calle-dao-bryant-park": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.calledao.com/location/calle-dao-bryant-park/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/149428"
   },
   "caravaggio": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://caravaggioristorante.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/38926"
   },
   "carlotto": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://carlottonewyork.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/carlotto"
   },
   "carversteak": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://carversteaknyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/carversteaknyc/reservations/create/search"
   },
   "casa-felix": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.casafelixny.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1032046"
   },
   "casa-lever": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.casalever.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/casa-lever"
   },
   "casa-louie": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.casalouienyc.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1424902"
   },
   "casa-oaxaca": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.casaoaxacany.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1564411"
   },
   "catch-n-chop": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://catchnchop.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1357879"
   },
   "catch-nyc": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.catchrestaurants.com/location/catch-nyc/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/70204"
   },
   "cebu-bar-and-bistro": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.cebubrooklyn.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/cebu-bistro"
   },
   "central-park-boathouse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://centralparkboathouse.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1294132"
   },
   "cha-cha-tang": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.chachatang.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/cha-cha-tang"
   },
   "champers-social-club": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.champerssocialclub.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/champers-social-club"
   },
   "charlie-palmer-steak-iv": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.charliepalmersteak.com/charlie-palmer-steak-iv/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/33133"
   },
   "chela": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.chelaparkslope.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/chela"
   },
   "chelsea-ristorante": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://chrnyc.com/new-york-chelsea-ristorante-italiano-reservation",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/31204"
   },
   "chito-gvrito-nyc": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.chito-gvritonyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/chito-gvrito"
   },
   "city-vineyard": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://citywinery.com/pages/locations/city-vineyard",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/city-vineyard"
   },
   "city-winery": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://citywinery.com/pages/locations/new-york-city",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/city-winery-new-york-in-hudson-river-park"
   },
   "club-a-steakhouse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://clubasteakhouse.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/21631"
   },
   "code-red-restaurant-and-lounge": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://coderedrestaurant.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/code-red-ny"
   },
   "copinette": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://copinettenyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1011319"
   },
   "coqodaq": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.coqodaq.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/coqodaq"
   },
   "cosme-flatiron-district": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://cosmenyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/cosme"
   },
   "crown-shy": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.crownshy.nyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/crown-shy"
   },
   "cull-pistol-oyster-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.cullandpistol.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/109174"
   },
   "cuna-nyc": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.cuna.nyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/cuna-nyc"
   },
   "da-andrea-chelsea": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://daandreanyc.com/reservation/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1328881"
   },
   "da-andrea-greenwich-village": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://daandreanyc.com/reservation/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/192976"
   },
   "dagg-thai": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://daggthainyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/dagg-thai"
   },
   "dagon": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.dagonnyc.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1071811"
   },
   "danji": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://danjinyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/danji"
   },
   "david-burke-tavern": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://davidburketavern.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1028503"
   },
   "dear-strangers": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://dearstrangersnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/dear-strangers-nyc"
   },
   "del-friscos-double-eagle-steakhouse-new-york": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-new-york-ny/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/42265"
   },
   "del-friscos-grille": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.delfriscosgrille.com/location/del-friscos-grille-new-york-ny/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/67849"
   },
   "del-friscos-grille-brookfield-place": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.delfriscosgrille.com/location/del-friscos-grille-brookfield-place-ny/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/730255"
   },
   "delmonicos-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.theoriginaldelmonicos.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/delmonicos/reservations/create/search"
   },
   "dhamaka": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.dhamaka.nyc",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/dhamakanyc/reservations/create/search"
   },
   "dinner-party": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.dinnerpartybk.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/dinner-party"
   },
   "dinosaur-bar-b-que": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://dinosaurbarbque.com/harlem-bbq",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/dinosaur-bar-b-que-harlem-fly"
   },
   "diwine": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.diwineonline.com/",
    "service": "Tock",
    "url": "https://www.exploretock.com/diwineonline"
   },
   "docks-off-5th": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://docksoff5th.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1372909"
   },
   "docks-oyster-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.docksoysterbar.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/docksoysterbarseafoodgrill/reservations/create/search"
   },
   "domodomo": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.domodomorestaurant.com/domodomonyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/domodomo-new-york"
   },
   "don-don-korean-bbq": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://dondonnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/don-don"
   },
   "dos-caminos-lexington": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.doscaminos.com/location/dos-caminos-lexington/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1256302"
   },
   "dos-caminos-times-square": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.doscaminos.com/location/dos-caminos-times-square/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/186067"
   },
   "double-knot-nyc": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.doubleknotnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/double-knot-midtown"
   },
   "dowlings-at-the-carlyle": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.rosewoodhotels.com/en/the-carlyle-new-york/dining/dowlings-at-the-carlyle",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/dowlings-at-the-carlyle"
   },
   "dubuhaus": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.dubuhaus.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/dubuhaus"
   },
   "edoya": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.edoyasushi.org/reservations",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/edoya-sushi"
   },
   "elea": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.eleanyc.com/reservations/",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/eleakyma/reservations/create/search"
   },
   "empellon": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.empellon.com/restaurants/empellon/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/empellon"
   },
   "essex": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.essexnyc.com/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/13675"
   },
   "estiatorio-milos": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.estiatoriomilos.com/location/nymidtown/reserve/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1973"
   },
+  "estiatorio-milos-hudson-yards": {
+   "confirmed": "2026-12-28",
+   "foundOn": "https://www.estiatoriomilos.com/location/nyhudsonyards/reserve/",
+   "service": "OpenTable",
+   "url": "https://www.opentable.com/restaurant/profile/1044916"
+  },
   "fandi-mata": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://fandimata.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/fandi-mata"
   },
   "felice-15-gold-street": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.felicerestaurants.com/felice-15-gold-street/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/felice-15-gold-street"
@@ -707,9 +1006,16 @@
    "url": "https://resy.com/cities/ny/felice-56"
   },
   "felice-64": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.felicerestaurants.com/felice-64/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/felice-64"
+  },
+  "felice-83": {
+   "confirmed": "2026-12-28",
+   "foundOn": "https://www.felicerestaurants.com/felice-83/",
+   "service": "Resy",
+   "url": "https://resy.com/cities/new-york-ny/venues/felice-83"
   },
   "felice-columbus": {
    "foundOn": "https://www.felicerestaurants.com/felice-columbus/",
@@ -722,1598 +1028,2069 @@
    "url": "https://resy.com/cities/new-york-ny/venues/felice-flatiron"
   },
   "felice-montague": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.felicerestaurants.com/felice-montague/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/felice-montague"
   },
   "felice-on-hudson": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.felicerestaurants.com/felice-hudson/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/felice-hudson"
   },
   "file-gumbo-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.filenyc.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1178713"
   },
   "five-napkin-burger-hells-kitchen": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.5napkinburger.com/location/hell-s-kitchen-5napkinburger/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/22765"
   },
   "florentin-bistro": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.florentinbistro.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1476607"
   },
   "fogo-de-chao-brazilian-steakhouse-brooklyn": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://fogodechao.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1344280"
   },
   "fogo-de-chao-brazilian-steakhouse-elmhurst": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://fogodechao.com/location/queens/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1231222"
   },
   "fogo-de-chao-brazilian-steakhouse-world-trade-center": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://fogodechao.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1381732"
   },
   "fogo-de-chao-churrascaria-brazilian-steakhouse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://fogodechao.com/location/new-york/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/115417"
   },
   "folk": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.folkbrooklyn.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/folk"
   },
   "four-twenty-five": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.425parkrestaurant.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/fourtwentyfive/reservations/create/search"
   },
   "francie": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.franciebrooklyn.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/francie-brooklyn"
   },
   "frankie-johnnies-steakhouse-46th-street": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://frankieandjohnnies.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/2792"
   },
   "french-roast": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.frenchroastnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/3783"
   },
   "frenchette": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.frenchettenyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/frenchette/reservations/create/search"
   },
   "fushimi-times-square": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://fushimi.nyc",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/fushimi-time-square"
   },
   "fushimi-williamsburg": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://fushimiwilliamsburg.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/82420"
   },
   "gage-tollner": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.gageandtollner.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1123618"
   },
   "gaia-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://gaiarestaurant.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/gaia-new-york"
   },
   "gallaghers-steakhouse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.gallaghersnysteakhouse.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/104182"
   },
   "gaonnuri": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.gaonnurinyc.com/reservation",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/92776"
   },
   "gargiulos-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://gargiulos.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/gargiulos-coney-island-brooklyn"
   },
   "ginger-ristoranti-new-york": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://gingerristoranti.com/book-a-table-at-ginger-new-york/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/ginger-ristoranti-new-york"
   },
   "giorgios-of-gramercy": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://giorgiosofgramercy.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/giorgios-of-gramercy"
   },
   "gran-morsi": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.granmorsi.com/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/151951"
   },
   "grand-brasserie": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.grandbrasserie.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1363489"
   },
   "grandmas-home": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.grandmashome.us",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/grandmas-home"
   },
   "greywind": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.greywindnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/greywind"
   },
   "grotta-azzurra-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.bluegrotta.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/grotta-azzurra-restaurant"
   },
   "gui-steakhouse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://guinyc.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1275472"
   },
   "hanaya-omakase": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.instagram.com/hanayanyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/hanaya-omakase"
   },
   "hard-rock-cafe": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://cafe.hardrock.com/new-york/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/174004"
   },
   "harta": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.hartanyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1256209"
   },
   "hasaki": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.hasakinyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/hasaki"
   },
   "hav-mar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.havandmar.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1259890"
   },
   "havana-central-times-square": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.havanacentral.com/location/times-square/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/4664"
   },
   "haven-rooftop": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.havenrooftop.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/90400"
   },
   "hawksmoor": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://thehawksmoor.com/us/reservations-nyc/?pl=new+york",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1052086"
   },
   "hearth": {
-   "foundOn": "https://www.restauranthearth.com/reservations/",
+   "confirmed": "2026-12-28",
+   "foundOn": "https://www.restauranthearth.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/hearth"
   },
   "henrys-end": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.henrysend.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/162367"
   },
   "heritage-grand-bakery": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.heritagegrandbakery.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/heritage-grand-bakery"
   },
   "hunt-fish-club-nyc": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.hfcnyc.com/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/151972"
   },
   "hutong": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.hutong-nyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/reservations/hutongnewyork"
   },
   "il-falco": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.ilfalcolic.com/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/191239"
   },
   "il-fiorista": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.ilfioristanyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1052233"
   },
   "il-mulino-new-york-madison": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.imny.com/location/madison/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1459585"
   },
   "il-mulino-prime-soho": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.imny.com/location/prime-soho/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/147904"
   },
   "ilili-midtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.ililirestaurants.com/location/ilili-midtown/",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/ililimidtown/reservations/create/search"
   },
   "indian-table": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://indiantableny.com/new-reservation/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/indian-table"
   },
   "industry-kitchen": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.industry-kitchen.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/161413"
   },
   "ino": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.inonyc.com/reservations-new/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1474384"
   },
   "isabelles-osteria": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://isabellesnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/335782"
   },
   "ishq": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.ishq.nyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/ishq"
   },
   "izakaya-futago": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.izakaya-futago.com/make-a-reservation",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1321891"
   },
   "jacks-all-day": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.jacksalldaynyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1519129"
   },
   "jacobs-pickles-upper-west-side": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.jacobspickles.com/location/jacobs-pickles-upper-west-side/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/jacobs-pickles"
   },
   "jacques-brasserie": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://jacquesbrasserie.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/jacques-brasserie"
   },
   "jade-eatery-and-lounge": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.jadeeatery.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/jade-eatery-and-lounge"
   },
   "jade-rabbit": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.jaderabbitny.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1492843"
   },
   "jasmines-caribbean-cuisine": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.jasminecaribbeancuisine.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/jasmines-caribbean-cuisine-new-york"
   },
   "jing-li": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://jinglinyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/jing-li"
   },
   "kashkaval-garden": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.kashkavalgarden.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/kashkaval-garden"
   },
   "kellari-taverna": {
-   "foundOn": "https://kellariny.com",
+   "confirmed": "2026-12-28",
+   "foundOn": "https://kellariny.com/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/5923"
   },
   "kings-of-kobe": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.kingsofkobe.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/988825"
   },
   "koi-new-york": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://koirestaurant.com/new-york/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/4035"
   },
   "kraam-thai": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://kraamnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1403569"
   },
   "kru": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.krubrooklyn.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/kru"
   },
   "kubeh": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.eatkubeh.com/reserve",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/kubeh"
   },
   "kyma-hudson-yards": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.kymarestaurants.com/reservations/",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/kymahudsonyards/reservations/create/search"
   },
   "la-boca": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.faena.com/new-york/dining/la-boca-at-faena-by-francis-mallmann",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/laboca/reservations/create/search"
   },
   "la-contenta-oeste": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://lacontentanyc.com/reservations",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/la-contenta-oeste"
   },
   "la-grande-boucherie": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.boucherieus.com/la-grande-ny-reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1142380"
   },
   "la-marchande": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.lamarchandenyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1242889"
   },
   "la-masseria": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://lamasserianyc.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/21001"
   },
   "la-pecora-bianca-midtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.lapecorabianca.com/location/midtown/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/986275"
   },
   "la-tete-dor": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.latetedorbydaniel.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/la-tete-dor"
   },
   "la-voglia": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://lavoglianyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/la-voglia"
   },
   "lalyn": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.lalynnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/lalyn"
   },
   "langans": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.langansnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1394434"
   },
   "laut": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://lautnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/laut"
   },
   "le-b": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://lebnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1319164"
   },
   "le-district-bar-and-bistro": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.ledistrict.com/bar-bistro",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/le-district-bar-"
   },
   "le-gratin": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://legratinnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/le-gratin"
   },
   "le-jardinier": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.lejardinier-nyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/le-jardinier-nyc"
   },
   "le-monde": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.lemondenyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/349132"
   },
-  "le-pavillon": {
-   "foundOn": "https://www.lepavillonnyc.com/",
-   "service": "Resy",
-   "url": "https://resy.com/cities/new-york-ny/venues/le-pavillon"
-  },
   "le-rivage-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.lerivagenyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/18745"
   },
   "le-tout-va-bien": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://letoutvabien.nyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/le-tout-va-bien"
   },
   "legasea": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://taogroup.com/venues/legasea-bar-grill-new-york/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/745729"
   },
   "leons": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.leonsnyc.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/leons-reservations-new-york-city"
   },
   "leuca": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.leuca.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/reservations/leuca"
   },
   "lexpress": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.lexpressnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/115630"
   },
   "lido": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://lidoharlem.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/63250"
   },
   "limani": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://limani.com/new-york",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/158017"
   },
   "limusina": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.limusinanyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1448041"
   },
   "lincoln-ristorante": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.lincolnristorante.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/50815"
   },
   "little-alley": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.littlealley.nyc",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/488713"
   },
   "little-thai-kitchen": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://littlethaikitchenmidtown.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/little-thai-kitchen"
   },
   "lore": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.lorebrooklyn.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/lore-brooklyn"
   },
   "luigis": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.luigisnewhydepark.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/106588"
   },
   "lure-fishbar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.lurefishbar.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/lure-fishbar-mercer-st"
   },
   "ma-de": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.ma-de-nyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/ma-de-nyc"
   },
   "maggies-place": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.maggiesnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/maggies-place"
   },
   "maiella": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.maiellalic.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/162811"
   },
   "maison-madison": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.maisonmadisonny.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/maison-madison"
   },
   "maison-pickle": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.maisonpickle.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/maison-pickle"
   },
   "malii-gramercy": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.maliigramercy.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/malii-gramercy"
   },
   "malvan": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://malvannyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/malvan"
   },
-  "manuela": {
-   "foundOn": "https://manuela-nyc.com",
-   "service": "SevenRooms",
-   "url": "https://www.sevenrooms.com/explore/manuelany/reservations/create/search"
-  },
   "margaux-by-la-sirene": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://margaux.lasirene.nyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/margaux-by-la-sirene"
   },
   "mari-ne-handroll": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.marinenyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/mari-ne-handroll"
   },
   "markette": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.marketterestaurant.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1380997"
   },
   "marks-off-madison": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://marksoffmadison.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/marks-off-madison"
   },
   "marlow-bistro": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.marlowbistro.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/marlow-bistro-new-york"
   },
   "marlow-east": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.marloweast.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1424188"
   },
   "marsanne": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.marsannenyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/marsanne"
   },
   "marseille": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.marseillenyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1946"
   },
   "masaaki": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.masaakiusa.com/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1263607"
   },
   "masseria-dei-vini": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://masseriadeivini.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/151432"
   },
   "masseria-east": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://masseriaeast.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/220543"
   },
   "mastros-steakhouse-nyc": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.mastrosrestaurants.com/location/mastros-steakhouse-new-york/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/151816"
   },
   "meadowsweet-williamsburg": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.meadowsweetnyc.com/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/141328"
   },
   "meet-the-meat": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://meetthemeatny.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/meet-the-meat-astoria"
   },
   "metropolis": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.metropolisbymarcus.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1317532"
   },
   "mezze-on-the-river": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.mezzeontheriver.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1245115"
   },
   "michaels-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://michaelsnewyork.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/michaels-restaurant"
   },
   "miriam-brooklyn": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://parkslope.miriamrestaurant.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/miriambrooklyn/reservations/create/search"
   },
   "miriam-upper-east-side": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://ues.miriamrestaurant.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/miriamuppereastside/reservations/create/search"
   },
   "miriam-upper-west-side": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://uws.miriamrestaurant.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/miriamupperwestside/reservations/create/search"
   },
   "miriam-west-village": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://westvillage.miriamrestaurant.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/miriamwestvillage/reservations/create/search"
   },
   "miru": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://otomirunyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/oto-miru"
   },
   "mishik": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://mishiknyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/mishik"
   },
   "mito-bayside": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://themito.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/mito-bayside"
   },
   "mito-forest-hills": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://themito.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/mito-forest-hills"
   },
   "mito-fort-greene": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://themito.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/mito-fort-greene"
   },
   "mokyo": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.mokyony.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/mokyo"
   },
   "molyvos-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.molyvos.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/174"
   },
   "momoya-soho": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.momoyanyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/momoya-soho"
   },
   "monterey": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.montereyny.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1242103"
   },
   "moono": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.moononyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/moono/reservations/create/search"
   },
   "morandi": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.morandiny.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/morandi"
   },
   "mortons-the-steakhouse-manhattan": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.mortons.com/location/mortons-the-steakhouse-new-york-ny-manhattan/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/3018"
   },
   "mortons-the-steakhouse-world-trade-center": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.mortons.com/location/mortons-the-steakhouse-new-york-ny-world-trade-center/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/107920"
   },
   "mr-chow-new-york-57th-street": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.mrchow.com/location/new-york-57th-street/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/28762"
   },
   "mr-chow-new-york-tribeca": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.mrchow.com/location/new-york-tribeca/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/28759"
   },
   "murano-ristorante": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://muranonewyork.com/",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/murano/reservations/create/search"
   },
   "musaek": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.musaek.nyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/musaek"
   },
   "naks": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.naks.nyc",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/naks/reservations/create/search"
   },
   "nar-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://narrestaurant.nyc/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/nar-restaurant"
   },
   "narkara": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.narkaranyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/narkara"
   },
   "naro": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.naronyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1268866"
   },
   "nice-matin": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.nicematinnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/2374"
   },
   "nick-stefs-steakhouse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.nickandstefsnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/2216"
   },
   "niku-x": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://nikux.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/niku-x"
   },
   "nizza": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.nizzanyc.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/29137"
   },
   "noreetuh": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.noreetuh.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/venues/noreetuh"
   },
   "nubiani-midtown-east": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.nubianinyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/nubiani-midtown-east"
   },
   "nudibranch": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.nudibranchnyc.com/reserve",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1238359"
   },
   "nusr-et-midtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.nusr-et.com.tr/en/restaurants/new-york",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/988885"
   },
   "nuyores": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.nuyores.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/nuyores-new-york"
   },
   "ocean-prime": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://ocean-prime.com/locations-menus/new-york-city/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/173662"
   },
   "oceana": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.oceanarestaurant.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/178"
   },
   "oceans": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://oceansnewyork.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1050274"
   },
   "oda-house-manhattan": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://odahouse.com/hours-locations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1043122"
   },
   "olio-e-piu": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.olioepiu.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/55837"
   },
   "olio-e-piu-east-village": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.olioepiu.com/east-village-reservation/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1502503"
   },
   "oncheon": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://oncheonnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/oncheon-nyc"
   },
   "one-dine": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.oneworldobservatory.com/bar-restaurant/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/172837"
   },
   "ophelia-lounge-nyc": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.opheliany.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/995113"
   },
   "osteria-57": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://osteria57.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/osteria-57"
   },
   "palermo-argentinian-bistro": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://palermonyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/palermo-argentinian-bistro"
   },
   "palermo-argentinian-bistro-gramercy": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://palermoargentinianbistro.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1428664"
   },
   "palm-midtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.thepalm.com/location/the-palm-midtown/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/13384"
   },
   "palo-santo": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.palosantorestaurant.com/reservations",
    "service": "Yelp",
    "url": "https://www.yelp.com/reservations/palo-santo-brooklyn"
   },
   "pappardella": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.pappardella.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/43045"
   },
   "paris-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.parisbarnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/paris-bar-new-york"
   },
   "park-ave-kitchen-by-david-burke": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://parkavekitchenbydb.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1266931"
   },
   "passerine": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.passerinenyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/passerine-ny"
   },
   "pastai": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.pastainyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/pastai"
   },
   "patricks-on-the-hill": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.patricksonthehill.com/Reservation",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1431049"
   },
   "pepolino": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.pepolino.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/pepolino"
   },
   "pera-mediterranean-brasserie": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.peranyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/10447"
   },
   "pera-soho": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.pera-soho.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/76933"
   },
   "petes-tavern": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.petestavern.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/petes-tavern"
   },
   "philippe-by-philippe-chow-downtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.philippechow.com/downtown-nyc/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1022116"
   },
   "philippe-chow-fifth-avenue": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.philippechow.com/Fifth-Avenue/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/5698"
   },
   "pinky-swear": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://pinkyswearnyc.com/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/pinky-swear-new-york"
   },
   "plado-tasting-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://pladohospitality.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1055296"
   },
   "playa-bettys": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.playabettys.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/191617"
   },
   "point-seven": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://pointsevennyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/point-seven"
   },
   "poppy": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://poppyeastvillage.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1400527"
   },
   "prohibition": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://prohibition.net",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/prohibition-new-york"
   },
   "psaraki": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.psaraki.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1377028"
   },
   "pulperia-latin-mediterranean-kitchen": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://pulperianewyork.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/pulperia-latin-mediterranean-kitchen"
   },
   "pylos": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://pylosrestaurant.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/pylos"
   },
   "qanoon": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://qanoonnyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/qanoon"
   },
   "quality-bistro": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.qualitybistro.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1048807"
   },
   "quality-italian": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.qualityitalian.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/110224"
   },
   "quality-meats": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.qualitymeatsnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/6438"
   },
   "ra-sushi-bar-restaurant-times-square": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://rasushi.com/locations/times-square-ny/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/144244"
   },
   "rafs": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.rafsnewyork.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/rafs"
   },
   "ramerino-italian-prime": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://ramerinoprime.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1239697"
   },
   "recette": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.recettebrooklyn.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/recette"
   },
   "recreation": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.recreationbar.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/recreation-bar-new-york"
   },
   "red-hook-lobster-pound": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.redhooklobster.com/location/red-hook/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/red-hook-lobster-pound"
   },
   "red-rooster-harlem": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.redroosterharlem.com/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/48841"
   },
   "ribalta": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://ribaltanyc.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1493359"
   },
   "riverpark": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.riverparknyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/riverpark-nyc"
   },
   "robert": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://robertnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/37249"
   },
   "roeys": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.roeysnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/roeys"
   },
   "rosemarys-east": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.rosemarysnyc.com/east-side/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1186936"
   },
   "rosemarys-midtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.rosemarysnyc.com/midtown/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1401259"
   },
   "rosemarys-west-village": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.rosemarysnyc.com/west-village/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/150718"
   },
   "rosevale-cocktail-room": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://rosevalenyc.com/cocktail-room/",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/rosevalecocktailroom/reservations/create/search"
   },
   "rossinis-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.rossinisrestaurant.com/make-a-reservation",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/63403"
   },
   "royal-35-steakhouse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://royal35steakhouse.com/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/348502"
   },
   "rynn-thai-restaurant-and-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.rynnnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/rynn-thai-restaurant-and-bar-new-york"
   },
   "saar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.saarnyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/saar-indian-bistro"
   },
   "sabai-thai-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.sabaithai.nyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/sabai-thai"
   },
   "sagaponack": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.saganewyork.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/sagaponack"
   },
   "sake-no-hana": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://taogroup.com/venues/sake-no-hana-new-york/reservations/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1255435"
   },
   "salt-charcoal": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.saltandcharcoal.com/reservations-resy",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/salt-and-charcoal"
   },
   "san-carlo-osteria-piemonte": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.sancarlonyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/212347"
   },
   "sant-ambroeus-brookfield": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.santambroeus.com/pages/location-brookfield-place",
    "service": "Resy",
    "url": "https://resy.com/cities/li/san-ambroeus-brookfield-place"
   },
   "seahorse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.seahorsenyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/seahorse"
   },
   "sei-less": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.seiless.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/sei-less"
   },
   "sempre-oggi": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.semprenyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1328710"
   },
   "sereneco": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.sereneconyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1208164"
   },
   "siren-oyster-bar-and-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.sirenbk.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1329493"
   },
   "skinos": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://skinos123.com/reserve?source=pop_up&spot_id=656700&destination=reservations&promotion=reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1248067"
   },
   "smith-wollensky": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.smithandwollenskynyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/6648"
   },
   "smyth-tavern": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.smythtavern.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/smyth-tavern"
   },
   "sofrito-on-the-hudson": {
-   "foundOn": "https://sofritony.com",
+   "confirmed": "2026-12-28",
+   "foundOn": "https://sofritony.com/reserve/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/82576"
   },
   "steak-frites-bistro": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.steakfritesbistro.com/book-now/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/steak-frites"
   },
   "stella-34-trattoria": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.stella34.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/102115"
   },
   "stk-midtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://stksteakhouse.com/en-us/location/nyc-midtown/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/65347"
   },
   "strip-house-downtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.striphouse.com/location/striphouse-downtown/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/3181"
   },
   "strip-house-midtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.striphouse.com/location/striphouse-midtown/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/97504"
   },
   "sungold": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.sungoldbk.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/987481"
   },
   "suprema-provisions": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.supremanyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/suprema-provisions"
   },
   "sushi-ann": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.sushiann.net",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/sushi-ann"
   },
   "sushi-lab-rooftop-nyc": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.sushilab.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/sushi-lab-rooftop-new-york"
   },
   "sushi-of-gari-46": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.sushiofgari.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/17965"
   },
   "sweet-catch": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.sweetcatchbk.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/sweet-catch-brooklyn"
   },
   "t-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.tbar.nyc/",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/t-bar-nyc"
   },
   "tachi": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.tachinyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/tachi-ny"
   },
   "talavera": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://talaverany.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/talavera"
   },
   "tamarind-tribeca": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.tamarindtribeca.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/41389"
   },
   "tan-by-chef-richard-sandoval": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.tannewyork.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1259293"
   },
   "tanoreen": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.tanoreen.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/tanoreen"
   },
   "tao-uptown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://taogroup.com/venues/tao-uptown-new-york/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1266"
   },
   "tarallucci-e-vino-manhattan-west": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.taralluccievino.net/manhattan-west",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1494187"
   },
   "tarallucci-e-vino-union-square": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.taralluccievino.net/union-square-location",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/24979"
   },
   "tarallucci-e-vino-upper-west-side": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.taralluccievino.net/upper-west-side-location",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/261745"
   },
   "tavern-on-the-green": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.tavernonthegreen.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/118102"
   },
   "temple-court-by-tom-colicchio": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.templecourtnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/264043"
   },
   "tha-phraya": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.thaphraya.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1364308"
   },
   "the-dolar-shop-hot-pot": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.dolarshop.com/location/manhattan-location",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/the-dolar-shop-hot-pot-manhattan"
   },
   "the-flatiron-room": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.theflatironroom.com/reserve",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/the-flatiron-room-nomad-new-york"
   },
   "the-flatiron-room-murray-hill": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.theflatironroom.com/reserve",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/the-flatiron-room-murray-hill-new-york"
   },
   "the-gallery": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.odogallery.nyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/the-gallery-flatiron"
   },
   "the-ivory-peacock": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://theivorypeacock.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1246276"
   },
   "the-mermaid-inn-upper-west-side": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.themermaidnyc.com/the-mermaid-inn-upper-west-side/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1123207"
   },
   "the-parliament": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://theparliamentnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1434793"
   },
   "the-parlour-room": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.parlourroomnyc.com/?y_source=1_MTAwNDExNTY3Ny03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/the-parlour-room-new-york"
   },
   "the-russian-tea-room": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://russiantearoomnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/7626"
   },
   "the-splendid": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.thesplendid.nyc",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/the-splendid"
   },
   "the-terrace-and-outdoor-gardens": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.marriott.com/en-us/hotels/nycte-the-times-square-edition/dining/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1017811"
   },
   "the-tusk-bar": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.brassny.com/tuskreservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1331476"
   },
   "thep": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://thepnewyork.com/reservation/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1400965"
   },
   "tinos": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://tinosnyc.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1269628"
   },
   "togyushi": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.togyushi.com/reservations",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/togyushi"
   },
   "tonchin-brooklyn": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.tonchinus.com/reservations",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/tonchin-brooklyn"
   },
   "trapizzino": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.trapizzinousa.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1330483"
   },
   "trattoria-dellarte": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.trattoriadellarte.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/31231"
   },
   "traveler": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.travelernyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/traveler"
   },
   "travelers-poets-and-friends": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://travelerspoetsandfriends.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/travelers-poets-and-friends"
   },
   "tucci": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.tuccinyc.com",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/tuccis/reservations/create/search"
   },
   "tudor-city-steakhouse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.tudorcitysteakhouse.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1175887"
   },
   "tuome": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.tuomenyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/tuome"
   },
   "twin-tails": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.twintailsnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1383292"
   },
   "union-square-cafe": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.unionsquarecafe.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/213"
   },
   "urban-cove-society-and-kitchen": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.urbancoveseaport.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1275334"
   },
   "uva-next-door": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.uvanextdoor.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/uva-next-door"
   },
   "veerays": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.veerays.com/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/veerays-reservations-new-york"
   },
   "verde-on-smith": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.verdeonsmith.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/59281"
   },
   "via-13": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.via13nyc.com/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/76384"
   },
   "victors-cafe": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.victorscafe.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/victors-cafe"
   },
   "vin-sur-vingt-e-51st-st": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.vsvwinebars.com/location/vin-sur-vingt-wine-bar-bistro-e-51st-st/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/vin-sur-vingt-bistro-nyc-reservations-new-york"
   },
   "viv": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.vivthainyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/r/viv-thai-new-york"
   },
   "wabi-nori-queens": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.wabinori.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/wabi-nori-queens"
   },
   "wagamama-midtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://wagamama.us/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1068469"
   },
   "wagamama-murray-hill": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://wagamama.us/reservations",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1027582"
   },
   "wallse": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.wallse.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/wallse"
   },
   "warren-street-bar-and-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.firmdalehotels.com/hotels/warren-street-hotel/restaurant-bar",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1235140"
   },
   "wayward-fare": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://waywardfarebk.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/wayward-fare"
   },
   "when-in-bangkok": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.wib-nyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/when-in-bangkok"
   },
   "yakiniku-futago": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.futago25usa.com/futago-chelesa-reservation",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/168805"
   },
   "yakiniku-gen-east-village": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://yakinikugen.com/reservation",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1392820"
   },
   "yakiniku-gen-midtown": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://yakinikugen.com/reservation",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1177648"
   },
   "yama-ramen": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://yamaramen.com",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/yama-ramen"
   },
   "yasouvlaki-west": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://yasouvlakinyc.com/reserve",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1430257"
   },
   "yingtao": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.yingtaonyc.com/",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/yingtao/reservations/create/search"
   },
   "yongchuan": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://yongchuannyc.com/",
    "service": "Resy",
    "url": "https://resy.com/cities/new-york-ny/venues/yong-chuan-nyc"
   },
   "yoon-haeundae-galbi": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.yoon-nyc.com",
    "service": "Resy",
    "url": "https://resy.com/cities/ny/yoon-haeundae-galbi"
   },
   "zaytinya": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.zaytinya.com/location/new-york/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1183219"
   },
   "zero-otto-nove": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://zeroottonove.com/nyc/",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/89980"
   },
   "zou-zous-restaurant": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.zouzousnyc.com",
    "service": "OpenTable",
    "url": "https://www.opentable.com/restaurant/profile/1197907"
   },
   "zuma": {
+   "confirmed": "2026-12-28",
    "foundOn": "https://www.zumarestaurant.com/en/new-york",
    "service": "SevenRooms",
    "url": "https://www.sevenrooms.com/explore/zumanyc/reservations/create/search"
   }
  },
- "unclear": {
+ "status": {
+  "1803-nyc": "confirmed",
+  "53": "confirmed",
+  "8282": "confirmed",
   "a-la-turka": "error: HTTPError",
-  "allora-fifth-ave": "ambiguous",
+  "a-pasta-bar": "confirmed",
+  "abc-cocina": "confirmed",
+  "abc-kitchen": "confirmed",
+  "abc-kitchens-dumbo": "confirmed",
+  "abcv": "confirmed",
+  "acadia": "confirmed",
+  "ai-fiori": "replaced",
+  "akoya": "confirmed",
+  "alice": "confirmed",
+  "allora-fifth-ave": "confirmed",
+  "alta-calidad": "confirmed",
+  "altesi-downtown": "confirmed",
+  "altesi-ristorante": "confirmed",
+  "amaranth": "confirmed",
+  "amasa": "confirmed",
+  "amelie-upper-west-side": "confirmed",
+  "amelie-west-village": "confirmed",
+  "american-cut-steakhouse-tribeca": "confirmed",
   "ammos-estiatorio-grand-central": "none",
-  "anassa-taverna": "ambiguous",
+  "anassa-taverna": "confirmed",
+  "anassa-taverna-astoria": "confirmed",
+  "anassa-taverna-downtown": "confirmed",
   "animo": "error: RemoteDisconnected",
+  "antica-pesa": "confirmed",
+  "aperibar": "confirmed",
   "aqua-boil": "none",
+  "aqua-new-york": "confirmed",
+  "aqua-roma": "confirmed",
+  "archer-goat": "confirmed",
+  "aromi": "confirmed",
+  "arte-cafe": "confirmed",
+  "arthur-and-sons-murray-hill": "confirmed",
   "arvine": "none",
+  "askili-orchard": "confirmed",
+  "atlantis-prime": "confirmed",
+  "atoboy": "confirmed",
   "atrio-bar-restaurant": "error: HTTPError",
+  "ayza-wine-and-chocolate-bar": "confirmed",
+  "baci-and-abbracci": "confirmed",
+  "baciccia-pizza-e-cucina": "confirmed",
+  "bad-roman": "confirmed",
+  "baires-grill-new-york": "confirmed",
   "balade": "error: HTTPError",
+  "bananas": "confirmed",
+  "bar-bianchi": "confirmed",
+  "bar-chuzo": "confirmed",
+  "bar-lola": "confirmed",
+  "bar-mercer": "confirmed",
   "bar-primi-penn-district": "none",
+  "bar-rocco": "confirmed",
+  "bar-sprezzatura": "confirmed",
   "barano": "error: URLError",
   "barawine-harlem": "none",
-  "berimbau-brazilian-kitchen-midtown": "ambiguous",
+  "barbalu-bklyn": "confirmed",
+  "barbounia": "confirmed",
+  "barlume": "confirmed",
+  "beauty-essex": "confirmed",
+  "becco": "confirmed",
+  "ben-jacks-steakhouse-44th-street": "confirmed",
+  "benihana": "confirmed",
+  "benjamin-prime": "confirmed",
+  "benjamin-steakhouse": "confirmed",
+  "benny-johns-bar-and-grill": "confirmed",
+  "benoit-restaurant-wine-bar": "confirmed",
+  "berimbau-brazilian-kitchen-midtown": "confirmed",
+  "bistro-eloise": "confirmed",
+  "bixi": "confirmed",
+  "bkk-new-york": "confirmed",
+  "blackbarn": "confirmed",
+  "blt-prime": "confirmed",
+  "blue-fin": "confirmed",
   "blue-mezze-bar-ues": "error: HTTPError",
+  "bobo": "confirmed",
+  "bocado-cafe": "confirmed",
   "bocca-di-bacco-chelsea": "none",
   "bocca-di-bacco-hells-kitchen": "none",
   "bocca-di-bacco-theatre-district": "none",
+  "bond-45": "confirmed",
+  "bonsaii-tapas-and-wine-bar": "confirmed",
+  "boro-brine": "confirmed",
+  "bota-supper-club": "confirmed",
+  "bottino": "confirmed",
+  "boucherie-union-square": "confirmed",
+  "boucherie-west-village": "confirmed",
+  "bourbon-steak-new-york": "confirmed",
+  "broadway-lounge": "confirmed",
+  "brooklyn-chop-house": "confirmed",
+  "brooklyn-chop-house-times-square": "confirmed",
+  "bryant-park-grill": "confirmed",
+  "burger-lobster-bryant-park": "confirmed",
+  "bustan": "confirmed",
+  "cafe-boulud": "confirmed",
+  "cafe-dalsace": "confirmed",
+  "cafe-fleuri": "confirmed",
+  "calle-dao-bryant-park": "confirmed",
   "cantina-138": "error: URLError",
+  "caravaggio": "confirmed",
+  "carlotto": "confirmed",
   "carmines-upper-west-side": "error: HTTPError",
-  "carne-mare": "none",
+  "carne-mare": "missing",
+  "carversteak": "confirmed",
   "casa-brazilian": "error: URLError",
+  "casa-felix": "confirmed",
+  "casa-lever": "confirmed",
+  "casa-louie": "confirmed",
+  "casa-oaxaca": "confirmed",
+  "catch-n-chop": "confirmed",
+  "catch-nyc": "confirmed",
   "cathedrale-restaurant": "error: URLError",
   "catria-nyc": "none",
+  "cebu-bar-and-bistro": "confirmed",
   "celeste": "error: HTTPError",
-  "chatti-by-regi-mathew": "none",
+  "central-park-boathouse": "confirmed",
+  "cha-cha-tang": "confirmed",
+  "champers-social-club": "confirmed",
+  "charlie-palmer-steak-iv": "confirmed",
+  "chatti-by-regi-mathew": "missing",
   "chazz-palminteri-italian-restaurant": "error: HTTPError",
+  "chela": "confirmed",
+  "chelsea-ristorante": "confirmed",
   "chez-nick": "none",
+  "chito-gvrito-nyc": "confirmed",
   "churrascaria-plataforma-brazilian-steakhouse": "error: HTTPError",
-  "ci-siamo": "ambiguous",
+  "ci-siamo": "confirmed",
+  "city-vineyard": "confirmed",
+  "city-winery": "confirmed",
+  "club-a-steakhouse": "confirmed",
+  "code-red-restaurant-and-lounge": "confirmed",
+  "copinette": "confirmed",
+  "coqodaq": "confirmed",
+  "cosme-flatiron-district": "confirmed",
   "crave-fishbar-turtle-bay": "error: URLError",
   "crave-fishbar-upper-east-side": "error: URLError",
   "crave-fishbar-upper-west-side": "error: URLError",
+  "crown-shy": "confirmed",
+  "cull-pistol-oyster-bar": "confirmed",
+  "cuna-nyc": "confirmed",
   "cut-by-wolfgang-puck": "none",
+  "da-andrea-chelsea": "confirmed",
+  "da-andrea-greenwich-village": "confirmed",
+  "dagg-thai": "confirmed",
+  "dagon": "confirmed",
+  "danji": "confirmed",
+  "david-burke-tavern": "confirmed",
+  "dear-strangers": "confirmed",
+  "del-friscos-double-eagle-steakhouse-new-york": "confirmed",
+  "del-friscos-grille": "confirmed",
+  "del-friscos-grille-brookfield-place": "confirmed",
+  "delmonicos-restaurant": "confirmed",
+  "dhamaka": "confirmed",
+  "dinner-party": "confirmed",
+  "dinosaur-bar-b-que": "confirmed",
+  "diwine": "confirmed",
   "dk-public": "none",
+  "docks-off-5th": "confirmed",
+  "docks-oyster-bar": "confirmed",
+  "domodomo": "confirmed",
+  "don-don-korean-bbq": "confirmed",
+  "dos-caminos-lexington": "confirmed",
+  "dos-caminos-times-square": "confirmed",
+  "double-knot-nyc": "confirmed",
+  "dowlings-at-the-carlyle": "confirmed",
   "draught-55": "none",
+  "dubuhaus": "confirmed",
+  "edoya": "confirmed",
   "el-coco-chelsea": "none",
   "el-coco-hells-kitchen": "none",
+  "elea": "confirmed",
+  "empellon": "confirmed",
   "empire-steak-house-east-50th-street": "error: HTTPError",
   "empire-steak-house-west-54th-street": "error: HTTPError",
-  "estiatorio-milos-hudson-yards": "ambiguous",
-  "felice-83": "error: timeout",
-  "fish-cheeks": "ambiguous",
-  "fish-cheeks-brooklyn": "ambiguous",
+  "essex": "confirmed",
+  "estiatorio-milos": "confirmed",
+  "estiatorio-milos-hudson-yards": "confirmed",
+  "fandi-mata": "confirmed",
+  "felice-15-gold-street": "confirmed",
+  "felice-56": "site unreadable",
+  "felice-64": "confirmed",
+  "felice-83": "new",
+  "felice-columbus": "site unreadable",
+  "felice-flatiron": "site unreadable",
+  "felice-montague": "confirmed",
+  "felice-on-hudson": "site unreadable",
+  "file-gumbo-bar": "confirmed",
+  "fish-cheeks": "confirmed",
+  "fish-cheeks-brooklyn": "confirmed",
+  "five-napkin-burger-hells-kitchen": "confirmed",
   "flava-of-the-bronx": "none",
-  "french-louie": "error: RemoteDisconnected",
+  "florentin-bistro": "confirmed",
+  "fogo-de-chao-brazilian-steakhouse-brooklyn": "confirmed",
+  "fogo-de-chao-brazilian-steakhouse-elmhurst": "confirmed",
+  "fogo-de-chao-brazilian-steakhouse-world-trade-center": "confirmed",
+  "fogo-de-chao-churrascaria-brazilian-steakhouse": "confirmed",
+  "folk": "confirmed",
+  "four-twenty-five": "confirmed",
+  "francie": "confirmed",
+  "frankie-johnnies-steakhouse-46th-street": "confirmed",
+  "french-louie": "site unreadable",
+  "french-roast": "confirmed",
+  "frenchette": "confirmed",
+  "fushimi-times-square": "confirmed",
+  "fushimi-williamsburg": "confirmed",
+  "gage-tollner": "confirmed",
+  "gaia-restaurant": "confirmed",
+  "gallaghers-steakhouse": "confirmed",
+  "gaonnuri": "confirmed",
+  "gargiulos-restaurant": "confirmed",
+  "ginger-ristoranti-new-york": "confirmed",
+  "giorgios-of-gramercy": "confirmed",
   "golden-unicorn": "none",
+  "gran-morsi": "confirmed",
+  "grand-brasserie": "confirmed",
+  "grandmas-home": "confirmed",
+  "greywind": "confirmed",
+  "grotta-azzurra-restaurant": "confirmed",
+  "gui-steakhouse": "confirmed",
   "gyu-kaku-japanese-bbq-amsterdam": "error: RemoteDisconnected",
   "gyu-kaku-japanese-bbq-east-village": "error: RemoteDisconnected",
   "gyu-kaku-japanese-bbq-flushing": "error: RemoteDisconnected",
@@ -2321,24 +3098,69 @@
   "gyu-kaku-midtown": "error: RemoteDisconnected",
   "gyu-kaku-times-square": "error: RemoteDisconnected",
   "haidilao-huoguo": "none",
-  "hangawi": "error: RemoteDisconnected",
+  "hanaya-omakase": "confirmed",
+  "hangawi": "site unreadable",
+  "hard-rock-cafe": "confirmed",
+  "harta": "confirmed",
+  "hasaki": "confirmed",
+  "hav-mar": "confirmed",
+  "havana-central-times-square": "confirmed",
+  "haven-rooftop": "confirmed",
+  "hawksmoor": "confirmed",
+  "hearth": "confirmed",
+  "henrys-end": "confirmed",
+  "heritage-grand-bakery": "confirmed",
   "hudson-vu": "none",
+  "hunt-fish-club-nyc": "confirmed",
   "hupo": "error: HTTPError",
+  "hutong": "confirmed",
   "il-carino": "none",
+  "il-falco": "confirmed",
+  "il-fiorista": "confirmed",
+  "il-mulino-new-york-madison": "confirmed",
+  "il-mulino-prime-soho": "confirmed",
   "il-nonno": "none",
-  "ilili-restaurant": "ambiguous",
-  "indochine": "none",
+  "ilili-midtown": "confirmed",
+  "ilili-restaurant": "confirmed",
+  "indian-table": "confirmed",
+  "indochine": "confirmed",
+  "industry-kitchen": "confirmed",
+  "ino": "confirmed",
+  "isabelles-osteria": "confirmed",
+  "ishq": "confirmed",
+  "izakaya-futago": "confirmed",
   "jack-and-charlies-no-118": "none",
+  "jacks-all-day": "confirmed",
+  "jacobs-pickles-upper-west-side": "confirmed",
+  "jacques-brasserie": "confirmed",
+  "jade-eatery-and-lounge": "confirmed",
+  "jade-rabbit": "confirmed",
+  "jasmines-caribbean-cuisine": "confirmed",
   "jazba": "none",
+  "jing-li": "confirmed",
   "jojo": "none",
   "jue-lan-club": "error: HTTPError",
-  "junoon": "none",
+  "junoon": "confirmed",
+  "kashkaval-garden": "confirmed",
+  "kellari-taverna": "confirmed",
+  "kings-of-kobe": "confirmed",
+  "koi-new-york": "confirmed",
   "kokomo-restaurant": "none",
-  "kyma": "ambiguous",
+  "kraam-thai": "confirmed",
+  "kru": "confirmed",
+  "kubeh": "confirmed",
+  "kyma": "confirmed",
+  "kyma-hudson-yards": "confirmed",
   "la-baraka": "none",
+  "la-boca": "confirmed",
+  "la-contenta-oeste": "confirmed",
   "la-fleur-rouge": "error: HTTPError",
   "la-gioconda": "none",
+  "la-grande-boucherie": "confirmed",
+  "la-marchande": "confirmed",
+  "la-masseria": "confirmed",
   "la-pecora-bianca-bryant-park": "none",
+  "la-pecora-bianca-midtown": "confirmed",
   "la-pecora-bianca-nomad": "none",
   "la-pecora-bianca-soho": "none",
   "la-pecora-bianca-upper-east-side": "none",
@@ -2346,93 +3168,327 @@
   "la-piazza": "none",
   "la-sirene": "none",
   "la-sirene-uws": "none",
+  "la-tete-dor": "confirmed",
+  "la-voglia": "confirmed",
   "lafayette": "none",
+  "lalyn": "confirmed",
+  "langans": "confirmed",
   "lattanzi-cucina-italiana": "none",
+  "laut": "confirmed",
+  "le-b": "confirmed",
+  "le-district-bar-and-bistro": "confirmed",
+  "le-gratin": "confirmed",
+  "le-jardinier": "confirmed",
+  "le-monde": "confirmed",
+  "le-pavillon": "confirmed",
+  "le-rivage-restaurant": "confirmed",
   "le-rock": "none",
+  "le-tout-va-bien": "confirmed",
+  "legasea": "confirmed",
   "leles-roman": "none",
-  "leonetta": "none",
+  "leonetta": "missing",
+  "leons": "confirmed",
+  "leuca": "confirmed",
   "levant-on-smith": "none",
+  "lexpress": "confirmed",
+  "lido": "confirmed",
+  "limani": "confirmed",
+  "limusina": "confirmed",
+  "lincoln-ristorante": "confirmed",
+  "little-alley": "confirmed",
   "little-chef-little-cafe": "none",
   "little-maven": "none",
+  "little-thai-kitchen": "confirmed",
+  "lore": "confirmed",
   "lorenzos-restaurant-bar-cabaret": "none",
-  "maison-passerelle": "none",
+  "luigis": "confirmed",
+  "lure-fishbar": "confirmed",
+  "ma-de": "confirmed",
+  "maggies-place": "confirmed",
+  "maiella": "confirmed",
+  "maison-madison": "confirmed",
+  "maison-passerelle": "missing",
+  "maison-pickle": "confirmed",
   "maizal": "none",
   "majorelle": "error: HTTPError",
+  "malii-gramercy": "confirmed",
+  "malvan": "confirmed",
   "mama-mezze": "none",
-  "mamo-restaurant": "ambiguous",
-  "manhatta": "ambiguous",
+  "mamo-restaurant": "confirmed",
+  "manhatta": "confirmed",
+  "manuela": "confirmed",
+  "margaux-by-la-sirene": "confirmed",
+  "mari-ne-handroll": "confirmed",
+  "markette": "confirmed",
+  "marks-off-madison": "confirmed",
+  "marlow-bistro": "confirmed",
+  "marlow-east": "confirmed",
+  "marsanne": "confirmed",
+  "marseille": "confirmed",
+  "masaaki": "confirmed",
   "masalawala-and-sons": "none",
+  "masseria-dei-vini": "confirmed",
+  "masseria-east": "confirmed",
+  "mastros-steakhouse-nyc": "confirmed",
   "maya": "none",
+  "meadowsweet-williamsburg": "confirmed",
+  "meet-the-meat": "confirmed",
+  "metropolis": "confirmed",
+  "mezze-on-the-river": "confirmed",
+  "michaels-restaurant": "confirmed",
+  "miriam-brooklyn": "confirmed",
+  "miriam-upper-east-side": "confirmed",
+  "miriam-upper-west-side": "confirmed",
+  "miriam-west-village": "confirmed",
+  "miru": "confirmed",
+  "mishik": "confirmed",
   "miss-nellies": "none",
-  "mission-ceviche-union-square": "ambiguous",
-  "mission-ceviche-upper-east-side": "ambiguous",
-  "momoya-upper-west": "ambiguous",
+  "mission-ceviche-union-square": "confirmed",
+  "mission-ceviche-upper-east-side": "confirmed",
+  "mito-bayside": "confirmed",
+  "mito-forest-hills": "confirmed",
+  "mito-fort-greene": "confirmed",
+  "mokyo": "confirmed",
+  "molyvos-restaurant": "confirmed",
+  "momoya-soho": "confirmed",
+  "momoya-upper-west": "confirmed",
+  "monterey": "confirmed",
+  "moono": "confirmed",
+  "morandi": "confirmed",
   "morgans-brooklyn-barbecue-prospect-heights": "error: HTTPError",
+  "mortons-the-steakhouse-manhattan": "confirmed",
+  "mortons-the-steakhouse-world-trade-center": "confirmed",
+  "mr-chow-new-york-57th-street": "confirmed",
+  "mr-chow-new-york-tribeca": "confirmed",
+  "murano-ristorante": "confirmed",
+  "musaek": "confirmed",
+  "naks": "confirmed",
+  "nar-restaurant": "confirmed",
+  "narkara": "confirmed",
+  "naro": "confirmed",
+  "nice-matin": "confirmed",
+  "nick-stefs-steakhouse": "confirmed",
+  "niku-x": "confirmed",
   "ninos-restaurant": "error: HTTPError",
+  "nizza": "confirmed",
   "no-work-allowed": "none",
   "nonna-doras": "error: HTTPError",
   "nonna-doras-tribeca": "error: HTTPError",
-  "noodle-bar-east-village": "ambiguous",
+  "noodle-bar-east-village": "confirmed",
   "noodle-bar-uptown": "ambiguous",
-  "nougatine-at-jean-georges": "ambiguous",
-  "ofcorsica": "none",
-  "olio-e-piu-bryant-park": "ambiguous",
+  "noreetuh": "confirmed",
+  "nougatine-at-jean-georges": "confirmed",
+  "nubiani-midtown-east": "confirmed",
+  "nudibranch": "confirmed",
+  "nusr-et-midtown": "confirmed",
+  "nuyores": "confirmed",
+  "ocean-prime": "confirmed",
+  "oceana": "confirmed",
+  "oceans": "confirmed",
+  "oda-house-manhattan": "confirmed",
+  "ofcorsica": "missing",
+  "olio-e-piu": "confirmed",
+  "olio-e-piu-bryant-park": "confirmed",
+  "olio-e-piu-east-village": "confirmed",
+  "oncheon": "confirmed",
+  "one-dine": "confirmed",
+  "ophelia-lounge-nyc": "confirmed",
+  "osteria-57": "confirmed",
+  "palermo-argentinian-bistro": "confirmed",
+  "palermo-argentinian-bistro-gramercy": "confirmed",
+  "palm-midtown": "confirmed",
+  "palo-santo": "confirmed",
+  "pappardella": "confirmed",
+  "paris-bar": "confirmed",
+  "park-ave-kitchen-by-david-burke": "confirmed",
+  "passerine": "confirmed",
   "pasta-lovers": "error: HTTPError",
+  "pastai": "confirmed",
+  "patricks-on-the-hill": "confirmed",
   "patsys-italian-restaurant": "none",
+  "pepolino": "confirmed",
+  "pera-mediterranean-brasserie": "confirmed",
+  "pera-soho": "confirmed",
   "perry-street": "none",
+  "petes-tavern": "confirmed",
   "petite-boucherie": "ambiguous",
+  "philippe-by-philippe-chow-downtown": "confirmed",
+  "philippe-chow-fifth-avenue": "confirmed",
   "pico-de-gallo-bar-and-kitchen": "error: HTTPError",
+  "pinky-swear": "confirmed",
+  "plado-tasting-bar": "confirmed",
+  "playa-bettys": "confirmed",
+  "point-seven": "confirmed",
+  "poppy": "confirmed",
+  "prohibition": "confirmed",
+  "psaraki": "confirmed",
+  "pulperia-latin-mediterranean-kitchen": "confirmed",
+  "pylos": "confirmed",
+  "qanoon": "confirmed",
+  "quality-bistro": "confirmed",
+  "quality-italian": "confirmed",
+  "quality-meats": "confirmed",
+  "ra-sushi-bar-restaurant-times-square": "confirmed",
   "radio-restaurant": "error: URLError",
-  "restaurant-nippon": "none",
+  "rafs": "confirmed",
+  "ramerino-italian-prime": "confirmed",
+  "recette": "confirmed",
+  "recreation": "confirmed",
+  "red-hook-lobster-pound": "confirmed",
+  "red-rooster-harlem": "confirmed",
+  "restaurant-nippon": "missing",
+  "ribalta": "confirmed",
   "rivercrest": "none",
+  "riverpark": "confirmed",
+  "robert": "confirmed",
+  "roeys": "confirmed",
   "rokunana": "error: HTTPError",
   "romeos-italian-restaurant": "error: HTTPError",
+  "rosemarys-east": "confirmed",
+  "rosemarys-midtown": "confirmed",
+  "rosemarys-west-village": "confirmed",
+  "rosevale-cocktail-room": "confirmed",
+  "rossinis-restaurant": "confirmed",
+  "royal-35-steakhouse": "confirmed",
+  "rynn-thai-restaurant-and-bar": "confirmed",
+  "saar": "confirmed",
+  "sabai-thai-restaurant": "confirmed",
   "sadies": "none",
-  "scarpetta": "ambiguous",
+  "sagaponack": "confirmed",
+  "sake-no-hana": "confirmed",
+  "salt-charcoal": "confirmed",
+  "san-carlo-osteria-piemonte": "confirmed",
+  "sant-ambroeus-brookfield": "confirmed",
+  "scarpetta": "confirmed",
   "sea-fire-grill": "none",
+  "seahorse": "confirmed",
+  "sei-less": "confirmed",
+  "sempre-oggi": "confirmed",
+  "sereneco": "confirmed",
   "shan": "error: HTTPError",
   "shogun-omakase": "none",
   "sicily-osteria": "none",
-  "sistina": "none",
-  "so-and-sos": "none",
+  "siren-oyster-bar-and-restaurant": "confirmed",
+  "sistina": "missing",
+  "skinos": "confirmed",
+  "smith-wollensky": "confirmed",
+  "smyth-tavern": "confirmed",
+  "so-and-sos": "missing",
   "socarrat-paella-bar-chelsea": "error: HTTPError",
   "socarrat-paella-bar-midtown-east": "error: HTTPError",
   "socarrat-paella-bar-nolita": "error: HTTPError",
   "society-cafe": "none",
+  "sofrito-on-the-hudson": "confirmed",
   "sotto-la-luna": "none",
   "sozo-sip-bar-omakase": "none",
+  "steak-frites-bistro": "confirmed",
+  "stella-34-trattoria": "confirmed",
+  "stk-midtown": "confirmed",
   "stout-nyc-bryant-park": "none",
   "stout-nyc-financial-district": "none",
   "stout-nyc-grand-central": "none",
   "stout-nyc-penn-station": "none",
+  "strip-house-downtown": "confirmed",
+  "strip-house-midtown": "confirmed",
+  "sungold": "confirmed",
+  "suprema-provisions": "confirmed",
+  "sushi-ann": "confirmed",
+  "sushi-lab-rooftop-nyc": "confirmed",
+  "sushi-of-gari-46": "confirmed",
   "sushi-sen-nin": "none",
+  "sweet-catch": "confirmed",
+  "t-bar": "confirmed",
+  "tachi": "confirmed",
   "takumen": "error: HTTPError",
+  "talavera": "confirmed",
+  "tamarind-tribeca": "confirmed",
+  "tan-by-chef-richard-sandoval": "confirmed",
+  "tanoreen": "confirmed",
+  "tao-uptown": "confirmed",
   "tara-kitchen-tribeca": "none",
+  "tarallucci-e-vino-manhattan-west": "confirmed",
   "tarallucci-e-vino-nomad": "none",
+  "tarallucci-e-vino-union-square": "confirmed",
+  "tarallucci-e-vino-upper-west-side": "confirmed",
   "tasca-nyc": "none",
   "taste-of-india-ii": "none",
+  "tavern-on-the-green": "confirmed",
+  "temple-court-by-tom-colicchio": "confirmed",
+  "tha-phraya": "confirmed",
   "the-bar-downstairs-and-kitchen": "none",
-  "the-bar-room-at-the-modern": "ambiguous",
+  "the-bar-room-at-the-modern": "confirmed",
   "the-chemistry-room": "error: URLError",
-  "the-dining-room-at-gramercy-tavern": "ambiguous",
+  "the-dining-room-at-gramercy-tavern": "missing",
+  "the-dolar-shop-hot-pot": "confirmed",
   "the-dram-shop-bar": "error: HTTPError",
   "the-dutch": "none",
+  "the-flatiron-room": "confirmed",
+  "the-flatiron-room-murray-hill": "confirmed",
   "the-fulton": "none",
+  "the-gallery": "confirmed",
   "the-greenhouse-cafe": "none",
   "the-independent": "none",
+  "the-ivory-peacock": "confirmed",
   "the-kunjip": "none",
   "the-long-room": "none",
-  "the-noortwyck": "none",
+  "the-mermaid-inn-upper-west-side": "confirmed",
+  "the-noortwyck": "confirmed",
+  "the-parliament": "confirmed",
+  "the-parlour-room": "confirmed",
   "the-quimby": "error: URLError",
-  "the-wolfe": "none",
+  "the-russian-tea-room": "confirmed",
+  "the-splendid": "confirmed",
+  "the-terrace-and-outdoor-gardens": "confirmed",
+  "the-tusk-bar": "confirmed",
+  "the-wolfe": "confirmed",
+  "thep": "confirmed",
+  "tinos": "confirmed",
   "tinto-tapas-bar": "none",
+  "togyushi": "confirmed",
+  "tonchin-brooklyn": "confirmed",
+  "trapizzino": "confirmed",
+  "trattoria-dellarte": "confirmed",
+  "traveler": "confirmed",
+  "travelers-poets-and-friends": "confirmed",
+  "tucci": "confirmed",
+  "tudor-city-steakhouse": "confirmed",
+  "tuome": "confirmed",
+  "twin-tails": "confirmed",
+  "union-square-cafe": "confirmed",
+  "urban-cove-society-and-kitchen": "confirmed",
+  "uva-next-door": "confirmed",
   "veeray-da-dhaba": "none",
-  "veselka-restaurant": "ambiguous",
-  "wabi-nori": "ambiguous",
+  "veerays": "confirmed",
+  "verde-on-smith": "confirmed",
+  "veselka-restaurant": "confirmed",
+  "via-13": "confirmed",
+  "victors-cafe": "confirmed",
+  "vin-sur-vingt-e-51st-st": "confirmed",
+  "viv": "confirmed",
+  "wabi-nori": "confirmed",
+  "wabi-nori-queens": "confirmed",
   "wagamama": "ambiguous",
+  "wagamama-midtown": "confirmed",
+  "wagamama-murray-hill": "confirmed",
+  "wallse": "confirmed",
   "wan-waan": "error: RemoteDisconnected",
-  "wayan": "none",
+  "warren-street-bar-and-restaurant": "confirmed",
+  "wayan": "confirmed",
+  "wayward-fare": "confirmed",
+  "when-in-bangkok": "confirmed",
+  "yakiniku-futago": "confirmed",
+  "yakiniku-gen-east-village": "confirmed",
+  "yakiniku-gen-midtown": "confirmed",
   "yakiniku-toraji-an": "ambiguous",
-  "zoi-mediterranean-cuisine": "error: HTTPError"
+  "yama-ramen": "confirmed",
+  "yasouvlaki-west": "confirmed",
+  "yingtao": "confirmed",
+  "yongchuan": "confirmed",
+  "yoon-haeundae-galbi": "confirmed",
+  "zaytinya": "confirmed",
+  "zero-otto-nove": "confirmed",
+  "zoi-mediterranean-cuisine": "error: HTTPError",
+  "zou-zous-restaurant": "confirmed",
+  "zuma": "confirmed"
  }
 }
