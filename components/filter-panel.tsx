@@ -22,6 +22,8 @@ import {
 import InfoTip from "./info-tip";
 import { EVIDENCE_LABELS, VERDICT_HELP, VERDICT_LABELS } from "@/lib/deals";
 import { CHANGE_LABELS } from "@/lib/history";
+import { MICHELIN_LABELS, MICHELIN_ORDER } from "@/lib/michelin";
+import { MichelinSource } from "./michelin-view";
 
 export type FacetOption = { value: string; count: number };
 
@@ -39,6 +41,7 @@ export type ExplorerFacets = {
   changes: FacetOption[];
   deals: FacetOption[];
   evidence: FacetOption[];
+  michelin: FacetOption[];
   healthScoreRange: { min: number; max: number } | null;
 };
 
@@ -58,7 +61,8 @@ type ArrayFilterKey =
   | "usualPrices"
   | "changes"
   | "deals"
-  | "evidence";
+  | "evidence"
+  | "michelin";
 
 type FilterPanelProps = {
   filters: FilterState;
@@ -319,7 +323,14 @@ export default function FilterPanel({
         />
         {facets.changes.length ? (
           <FacetSection
-            title={`Since ${comparedWith ?? "last season"}`}
+            title="Price change"
+            help={
+              <p>
+                Compared with the latest earlier season on file for that restaurant
+                {comparedWith ? `, ${comparedWith} where possible` : ""}. Restaurants with no earlier
+                price on file are left out.
+              </p>
+            }
             options={facets.changes}
             selected={filters.changes}
             onToggle={(value) => toggleArray("changes", value)}
@@ -364,6 +375,25 @@ export default function FilterPanel({
               What the restaurant normally costs, as rated by NYC Tourism: 1 is the cheapest and 5
               the most expensive. It is not the Restaurant Week price.
             </p>
+          }
+          keepOrder
+        />
+        <FacetSection
+          title="Michelin Guide"
+          options={MICHELIN_ORDER.flatMap(
+            (level) => facets.michelin.find((option) => option.value === level) ?? [],
+          )}
+          selected={filters.michelin}
+          onToggle={(value) => toggleArray("michelin", value)}
+          labelTransform={(value) => MICHELIN_LABELS[value] ?? value}
+          help={
+            <>
+              <MichelinSource />
+              <p>
+                The “no award” group is incomplete: only 55 of Michelin’s 197 such restaurants in and
+                around the city are on file, so a missing restaurant may still be in the guide.
+              </p>
+            </>
           }
           keepOrder
         />

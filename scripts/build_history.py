@@ -746,6 +746,15 @@ def landing_records() -> list[dict]:
 # --------------------------------------------------------------------------- menus
 
 
+def is_cut_short(path: Path) -> bool:
+    """Some captures stop at exactly 5 MiB, which leaves a file nobody can open."""
+    if path.stat().st_size != 5 * 1024 * 1024:
+        return False
+    with path.open("rb") as handle:
+        handle.seek(-2048, os.SEEK_END)
+        return b"%%EOF" not in handle.read()
+
+
 class Menus:
     """Finds the archived version of a menu PDF that belongs to one season."""
 
@@ -762,7 +771,7 @@ class Menus:
             plain = packed.with_suffix(".pdf")
             if not plain.exists():
                 plain.write_bytes(gzip.decompress(packed.read_bytes()))
-        return sorted([*(CACHE / "live").glob("*.pdf"), *(CACHE / "pdf").glob("*.pdf")])
+        return sorted(p for folder in ("live", "pdf") for p in (CACHE / folder).glob("*.pdf") if not is_cut_short(p))
 
     def text_of(self, path: Path) -> str | None:
         done = read_json(Path(str(path) + ".txt.json"))
@@ -776,7 +785,7 @@ class Menus:
         held = {r["digest"]: pdf_path(r).with_suffix(".pdf") for r in rows if pdf_path(r).with_suffix(".pdf").exists()}
         for row in rows:
             path = Path(f"{live_path(url)}.pdf") if live.get("sha1") == row["digest"] else held.get(row["digest"])
-            if path:
+            if path and not is_cut_short(path):
                 captured.add(row["digest"])
                 found.append({"day": row["timestamp"][:8], "path": path, "url": archive_url(row["timestamp"], row["url"]), "digest": row["digest"]})
         if live.get("sha1") and live["sha1"] not in captured:

@@ -16,6 +16,7 @@ import { MEAL_KEYS, MEAL_LABELS, type HistoryData, type SeasonChange } from "@/l
 import { menuPlainText, supplements, type MenuDoc } from "@/lib/menu";
 import { ChangeNote } from "./restaurant-card";
 import BookingView from "./booking-view";
+import MichelinView from "./michelin-view";
 import BillView from "./bill-view";
 import DealView from "./deal-view";
 import Dialog from "./dialog";
@@ -168,6 +169,7 @@ export default function DetailDrawer({
         {tab === "overview" ? (
           <>
             {restaurant.deal ? <DealView slug={restaurant.slug} deal={restaurant.deal} /> : null}
+            {restaurant.michelin ? <MichelinView michelin={restaurant.michelin} /> : null}
             <section>
               <h3>
                 Prices

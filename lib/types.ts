@@ -1,5 +1,6 @@
 import type { BookingLink } from "./booking";
 import type { DealSummary } from "./deals";
+import type { Michelin } from "./michelin";
 
 export type Coordinates = {
   lat: number;
@@ -36,6 +37,7 @@ export type Violation = { description: string; critical: boolean };
 
 export type Restaurant = {
   deal?: DealSummary;
+  michelin?: Michelin;
   booking?: BookingLink;
   name: string;
   slug: string;
@@ -124,7 +126,8 @@ export type SortMode =
   | "splurge"
   | "saving"
   | "health-grade"
-  | "health-score";
+  | "health-score"
+  | "michelin";
 
 export type FilterState = {
   boroughs: string[];
@@ -143,6 +146,7 @@ export type FilterState = {
   changes: string[];
   deals: string[];
   evidence: string[];
+  michelin: string[];
   healthScoreMin: number | null;
   healthScoreMax: number | null;
   hasMenu: boolean;
@@ -168,6 +172,7 @@ export const EMPTY_FILTERS: FilterState = {
   changes: [],
   deals: [],
   evidence: [],
+  michelin: [],
   healthScoreMin: null,
   healthScoreMax: null,
   hasMenu: false,

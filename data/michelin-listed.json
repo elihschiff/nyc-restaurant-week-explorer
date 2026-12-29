@@ -1,0 +1,282 @@
+{
+ "about": "Restaurants in the Michelin Guide without an award. Names, cuisines and boroughs from the sample on the michelin-research-data branch, collected Dec 28, 2026. It has 55 of the 197 such restaurants, so a missing name proves nothing.",
+ "guideYear": 2026,
+ "complete": false,
+ "restaurants": [
+  {
+   "name": "Adda",
+   "cuisine": "Indian",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Altro Paradiso",
+   "cuisine": "Italian",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Ariari",
+   "cuisine": "Korean",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Ballato",
+   "cuisine": "Italian-American",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Bistrot Ha",
+   "cuisine": "Contemporary",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Carbone",
+   "cuisine": "Italian",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Carne Mare",
+   "cuisine": "Steakhouse",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Chambers",
+   "cuisine": "Contemporary",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Comal",
+   "cuisine": "Mexican",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Cove",
+   "cuisine": "Contemporary",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Crevette",
+   "cuisine": "Fish and Seafood",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Dame",
+   "cuisine": "Fish and Seafood",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Ernesto's",
+   "cuisine": "Spanish",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Eulalie",
+   "cuisine": "French",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Farra",
+   "cuisine": "Contemporary",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Forsythia",
+   "cuisine": "Italian",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Humm",
+   "cuisine": "Contemporary",
+   "location": "Manhattan"
+  },
+  {
+   "name": "I Sodi",
+   "cuisine": "Italian",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Icca",
+   "cuisine": "Japanese, Sushi",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Inga's Bar",
+   "cuisine": "American",
+   "location": "Brooklyn"
+  },
+  {
+   "name": "Ito",
+   "cuisine": "Japanese",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Ivan Ramen",
+   "cuisine": "Japanese",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Kabawa",
+   "cuisine": "Caribbean",
+   "location": "Manhattan"
+  },
+  {
+   "name": "King",
+   "cuisine": "Mediterranean Cuisine",
+   "location": "Manhattan"
+  },
+  {
+   "name": "La Mercerie",
+   "cuisine": "French",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Le Chêne",
+   "cuisine": "French",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Le Coucou",
+   "cuisine": "French",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Le Gigot",
+   "cuisine": "French",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Lei",
+   "cuisine": "Chinese",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Lord's",
+   "cuisine": "English",
+   "location": "Manhattan"
+  },
+  {
+   "name": "L’abeille à Côté",
+   "cuisine": "French",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Maison Passerelle",
+   "cuisine": "French",
+   "location": "Manhattan"
+  },
+  {
+   "name": "MayRee",
+   "cuisine": "Thai",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Ma•dé",
+   "cuisine": "South East Asian",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Minetta Tavern",
+   "cuisine": "Steakhouse",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Noury",
+   "cuisine": "Japanese",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Odo East Village",
+   "cuisine": "Japanese",
+   "location": "Manhattan"
+  },
+  {
+   "name": "One White Street",
+   "cuisine": "Contemporary",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Oriana",
+   "cuisine": "American",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Raf's",
+   "cuisine": "European",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Raoul's",
+   "cuisine": "French",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Red Paper Clip",
+   "cuisine": "Contemporary",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Roscioli",
+   "cuisine": "Italian",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Sami & Susu",
+   "cuisine": "Mediterranean Cuisine",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Secchu Yokota",
+   "cuisine": "Japanese",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Shabushabu Mayumon",
+   "cuisine": "Japanese",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Shmoné",
+   "cuisine": "Israeli",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Sushi Ikumi",
+   "cuisine": "Japanese",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Tamarind",
+   "cuisine": "Indian",
+   "location": "Manhattan"
+  },
+  {
+   "name": "The Commerce Inn",
+   "cuisine": "American",
+   "location": "Manhattan"
+  },
+  {
+   "name": "The Musket Room",
+   "cuisine": "Contemporary",
+   "location": "Manhattan"
+  },
+  {
+   "name": "The River Café",
+   "cuisine": "Contemporary",
+   "location": "Brooklyn"
+  },
+  {
+   "name": "Via Carota",
+   "cuisine": "Italian",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Wayan",
+   "cuisine": "Indonesian",
+   "location": "Manhattan"
+  },
+  {
+   "name": "Wild Cherry",
+   "cuisine": "Contemporary",
+   "location": "Manhattan"
+  }
+ ]
+}

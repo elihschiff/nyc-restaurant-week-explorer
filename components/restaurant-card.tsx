@@ -5,6 +5,7 @@ import type { Restaurant } from "@/lib/types";
 import { displayHealthGrade, formatDistance, healthGradeClass, imageFor, mealPrices } from "@/lib/explorer";
 import { ReserveLink } from "./booking-view";
 import { DealNote } from "./deal-view";
+import { MichelinBadge } from "./michelin-view";
 import { MEAL_LABELS, type SeasonChange } from "@/lib/history";
 
 type RestaurantCardProps = {
@@ -27,7 +28,7 @@ export function ChangeNote({ change }: { change: SeasonChange }) {
     <>
       {change.moves.slice(0, 2).map(({ meal, from, to }) => (
         <span key={meal} className={`change ${to < from ? "change-down" : "change-up"}`}>
-          {MEAL_LABELS[meal]} was ${from}
+          {MEAL_LABELS[meal]} was ${from} in {change.comparedWith}
         </span>
       ))}
     </>
@@ -92,6 +93,7 @@ export default function RestaurantCard({
               {displayHealthGrade(health.grade)}
             </span>
           ) : null}
+          <MichelinBadge michelin={restaurant.michelin} />
           {restaurant.menu ? null : <span className="muted">No menu posted</span>}
           <ChangeNote change={change} />
           {restaurant.booking ? <ReserveLink booking={restaurant.booking} name={restaurant.name} /> : null}

@@ -40,6 +40,7 @@ import {
   searchScore,
   usualPrice,
 } from "@/lib/explorer";
+import { MICHELIN_LABELS, michelinRank, michelinStatus } from "@/lib/michelin";
 import { CHANGE_LABELS, changeSince, type HistoryData, type SeasonChange } from "@/lib/history";
 import { menuPlainText, type MenuDoc } from "@/lib/menu";
 import { NEXT_SEASON, formatDay, seasonId, seasonLabel, seasonNotice } from "@/lib/season";
@@ -67,6 +68,7 @@ const SORTS: Array<[SortMode, string]> = [
   ["neighborhood", "Neighborhood"],
   ["health-grade", "Health grade"],
   ["health-score", "Fewest violation points"],
+  ["michelin", "Michelin distinction"],
 ];
 const VIEWS: Array<[ViewMode, string, typeof List]> = [
   ["list", "List", LayoutGrid],
@@ -82,6 +84,7 @@ type ListKey = {
 const LIST_FILTERS: Array<[ListKey, string]> = [
   ["deals", "deal"],
   ["evidence", "checked"],
+  ["michelin", "michelin"],
   ["boroughs", "borough"],
   ["neighborhoods", "neighborhood"],
   ["cuisines", "cuisine"],
@@ -107,6 +110,8 @@ const QUICK_FILTERS: Array<[ListKey, string, string]> = [
   ["mealPeriods", "sunday-lunch", "Sunday brunch"],
   ["usualPrices", "$$$$$", "Priciest places (5 of 5)"],
   ["changes", "down", "Price went down"],
+  ["michelin", "1", "Michelin star"],
+  ["michelin", "bib", "Bib Gourmand"],
   ["healthGrades", "A", "Health grade A"],
 ];
 
@@ -222,6 +227,7 @@ function sortRestaurants(
     "health-grade": (a, b) => gradeRank(a) - gradeRank(b),
     "health-score": (a, b) =>
       (a.healthInspection?.score ?? 9999) - (b.healthInspection?.score ?? 9999),
+    michelin: (a, b) => michelinRank(a.michelin) - michelinRank(b.michelin),
   };
   return [...restaurants].sort((a, b) => compare[sort](a, b) || a.name.localeCompare(b.name));
 }
@@ -242,6 +248,7 @@ function filterLabel(key: keyof FilterState, value: string): string {
   if (key === "healthGrades") return displayHealthGrade(value);
   if (key === "deals") return VERDICT_LABELS[value] ?? value;
   if (key === "evidence") return EVIDENCE_LABELS[value] ?? value;
+  if (key === "michelin") return MICHELIN_LABELS[value] ?? value;
   if (key === "changes") return CHANGE_LABELS[value] ?? value;
   if (key === "usualPrices") return `Price level ${priceLevel(value)}`;
   return value;
@@ -371,6 +378,7 @@ export default function RestaurantExplorer() {
       ),
       deals: countFacet(restaurants, (item) => [verdictOf(item)]),
       evidence: countFacet(restaurants, (item) => (item.deal ? [item.deal.evidence] : [])),
+      michelin: countFacet(restaurants, (item) => [michelinStatus(item.michelin) ?? ""]),
       usualPrices: countFacet(restaurants, (item) => [usualPrice(item)]),
       changes: countFacet(restaurants, (item) => {
         const status = changes.get(item.slug)?.status ?? "unknown";
@@ -413,6 +421,7 @@ export default function RestaurantExplorer() {
         changes: [changes.get(item.slug)?.status ?? "unknown"],
         deals: [verdictOf(item)],
         evidence: item.deal ? [item.deal.evidence] : [],
+        michelin: [michelinStatus(item.michelin) ?? ""],
         usualPrices: [usualPrice(item)],
         weeks: item.weeksParticipating,
         collections: item.collections,

@@ -1259,3 +1259,12 @@ tbody th { font-weight: 600; white-space: nowrap; & a { text-decoration: underli
   }
   & i { flex: none; width: 10px; height: 10px; border-radius: 50%; }
 }
+
+.michelin {
+  border: 1px solid light-dark(#b3262e, #f0989d);
+  border-radius: 5px;
+  padding: 0 6px;
+  color: light-dark(#9c1f27, #f5abaf);
+  font-size: 12.5px;
+  font-weight: 600;
+}

@@ -256,5 +256,32 @@
   },
   "menuLinkRemoved": {
     "five-napkin-burger-hells-kitchen": "Since Aug 7, 2026 this PDF is a stranger's driving directions. The saved July text is the real menu. Check the link again when the new list loads"
+  },
+  "michelin": {
+    "the-dining-room-at-gramercy-tavern": {
+      "names": [
+        "Gramercy Tavern"
+      ],
+      "why": "Michelin lists the whole restaurant; the star is for this room"
+    },
+    "domodomo": {
+      "names": [
+        "DOMODOMO"
+      ],
+      "why": "NYC Tourism adds the neighborhood to the name"
+    },
+    "tamarind-tribeca": {
+      "names": [
+        "Tamarind",
+        "Tamarind Tribeca"
+      ],
+      "why": "Same restaurant under two names"
+    },
+    "amelie-west-village": {
+      "names": [
+        "Amelie"
+      ],
+      "why": "The Greenwich Village branch had the award, not the Upper West Side one"
+    }
   }
 }

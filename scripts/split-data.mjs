@@ -25,8 +25,22 @@ const reviewByName = new Map(
 );
 const bookingLinks = optional("public/data/booking-links.json", { restaurants: {} }).restaurants;
 const overrides = read("overrides.json");
+const guide = optional("data/michelin.json", { guideYear: 0, restaurants: [] });
+const guideByName = new Map();
+for (const place of guide.restaurants) {
+  const key = plainName(place.name);
+  // The guide has had a few places with the same name; those need an override.
+  guideByName.set(key, guideByName.has(key) ? null : place);
+}
+function michelinFor({ slug, name }) {
+  const names = overrides.michelin[slug]?.names ?? [name];
+  const awards = Object.assign({}, ...names.map((entry) => guideByName.get(plainName(entry))?.awards ?? {}));
+  if (!Object.keys(awards).length) return undefined;
+  return { current: awards[guide.guideYear] ?? null, guideYear: guide.guideYear, awards };
+}
 const listSeason = dataset.event.name.replace(/^NYC Restaurant Week\s*/i, "");
 for (const restaurant of dataset.restaurants) {
+  restaurant.michelin = michelinFor(restaurant);
   const fixedHealth = overrides.health[restaurant.slug];
   if (restaurant.healthInspection?.camis === fixedHealth?.camis && fixedHealth) {
     restaurant.healthInspection.matchNote = fixedHealth.why;

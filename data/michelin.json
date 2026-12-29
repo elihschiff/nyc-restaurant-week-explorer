@@ -1,0 +1,4643 @@
+{
+ "guideYear": 2026,
+ "checkedAt": "2026-12-28",
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_Michelin-starred_restaurants_in_New_York_City",
+  "https://en.wikipedia.org/wiki/List_of_Michelin_Bib_Gourmand_restaurants_in_the_United_States#New_York"
+ ],
+ "license": "CC BY-SA 4.0",
+ "restaurants": [
+  {
+   "name": "15 East",
+   "cuisine": "French-inspired Japanese",
+   "location": "Manhattan – Union Square",
+   "awards": {
+    "2015": "1",
+    "2014": "1",
+    "2013": "1"
+   }
+  },
+  {
+   "name": "21 Greenpoint",
+   "cuisine": "American",
+   "location": "Brooklyn – Greenpoint",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "63 Clinton",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "8282",
+   "cuisine": "Korean",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "A Voce Columbus",
+   "cuisine": "Italian",
+   "location": "Manhattan – Columbus Circle",
+   "awards": {
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2008": "1",
+    "2007": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "A Voce Madison",
+   "cuisine": "Italian",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Adda",
+   "cuisine": "Indian",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Adour",
+   "cuisine": "French",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "2"
+   },
+   "closed": true
+  },
+  {
+   "name": "Agern",
+   "cuisine": "Scandinavian",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2019": "1",
+    "2018": "1",
+    "2017": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Agi's Counter",
+   "cuisine": "Hungarian",
+   "location": "Brooklyn – Crown Heights",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Ai Fiori",
+   "cuisine": "Italian",
+   "location": "Manhattan – Midtown South",
+   "awards": {
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1"
+   }
+  },
+  {
+   "name": "Al Coro",
+   "cuisine": "Italian",
+   "location": "Manhattan – Chelsea",
+   "awards": {
+    "2023": "2",
+    "2022": "2"
+   },
+   "closed": true
+  },
+  {
+   "name": "Alain Ducasse at the Essex House",
+   "cuisine": "French",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2006": "3"
+   },
+   "closed": true
+  },
+  {
+   "name": "Aldea",
+   "cuisine": "Portuguese",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Allen & Delancey",
+   "cuisine": "Contemporary European",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2009": "1"
+   }
+  },
+  {
+   "name": "Alley 41",
+   "cuisine": "Chinese",
+   "location": "Queens – Flushing",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Alta Calidad",
+   "cuisine": "Mexican",
+   "location": "Brooklyn – Prospect Heights",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Alto",
+   "cuisine": "Italian",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2011": "2",
+    "2010": "2",
+    "2009": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Altro Paradiso",
+   "cuisine": "Italian",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Amelie",
+   "cuisine": "French",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Ammazzacaffè",
+   "cuisine": "Italian",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Andanada",
+   "cuisine": "Spanish",
+   "location": "Manhattan – Lincoln Square",
+   "awards": {
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Annisa",
+   "cuisine": "Asian cuisine French",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Anthos",
+   "cuisine": "Greek",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Aquavit",
+   "cuisine": "Scandinavian",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "2",
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2018": "2",
+    "2017": "2",
+    "2016": "2",
+    "2015": "2",
+    "2014": "1",
+    "2013": "1"
+   }
+  },
+  {
+   "name": "Ariari",
+   "cuisine": "Korean",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Arthur",
+   "cuisine": "French",
+   "location": "Brooklyn – Greenpoint",
+   "awards": {
+    "2026": "1"
+   }
+  },
+  {
+   "name": "Aska",
+   "cuisine": "Scandinavian",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "2",
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2018": "2",
+    "2017": "2",
+    "2014": "1"
+   }
+  },
+  {
+   "name": "Atera",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "2",
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2018": "2",
+    "2017": "2",
+    "2016": "2",
+    "2015": "2",
+    "2014": "2",
+    "2013": "2"
+   }
+  },
+  {
+   "name": "Atla",
+   "cuisine": "Mexican",
+   "location": "Manhattan – NoHo",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Atomix",
+   "cuisine": "Korean",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "2",
+    "2021": "2",
+    "2020": "2",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Aureole",
+   "cuisine": "American, New American",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Babbo",
+   "cuisine": "Italian",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Balera",
+   "cuisine": "Italian",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "bib"
+   }
+  },
+  {
+   "name": "Ballato",
+   "cuisine": "Italian-American",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Bar Miller",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Alphabet City",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1"
+   }
+  },
+  {
+   "name": "Bar Primi",
+   "cuisine": "Italian",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Bar Uchū",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1"
+   }
+  },
+  {
+   "name": "Bayon",
+   "cuisine": "Cambodian",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Benno",
+   "cuisine": "Mediterranean",
+   "location": "Manhattan – NoMad",
+   "awards": {
+    "2021": "1",
+    "2020": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Betony",
+   "cuisine": "New American",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Bistrot Ha",
+   "cuisine": "Contemporary",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Blanca",
+   "cuisine": "Contemporary",
+   "location": "Brooklyn – Bushwick",
+   "awards": {
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2018": "2",
+    "2017": "2",
+    "2016": "2",
+    "2015": "2",
+    "2014": "1",
+    "2013": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "BLT Fish",
+   "cuisine": "Seafood",
+   "location": "Manhattan – Chelsea",
+   "awards": {
+    "2011": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Blue Hill",
+   "cuisine": "American",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1"
+   }
+  },
+  {
+   "name": "Blue Hill at Stone Barns",
+   "cuisine": "American",
+   "location": "Westchester – Tarrytown",
+   "awards": {
+    "2026": "3",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "2",
+    "2021": "2",
+    "2020": "2"
+   }
+  },
+  {
+   "name": "Bohemian Spirit",
+   "cuisine": "Czech",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Bong",
+   "cuisine": "Cambodian",
+   "location": "Brooklyn – Crown Heights",
+   "awards": {
+    "2026": "bib"
+   }
+  },
+  {
+   "name": "Bonnie's",
+   "cuisine": "Chinese",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Border Town",
+   "cuisine": "Mexican",
+   "location": "Brooklyn – Greenpoint",
+   "awards": {
+    "2026": "bib"
+   }
+  },
+  {
+   "name": "Boro6 Wine Bar",
+   "cuisine": "Contemporary",
+   "location": "Hastings-on-Hudson",
+   "awards": {
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "Bouley",
+   "cuisine": "French",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2008": "2",
+    "2007": "2",
+    "2006": "2"
+   },
+   "closed": true
+  },
+  {
+   "name": "Bouley at Home",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2020": "1",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Bridges",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Chinatown",
+   "awards": {
+    "2026": "1",
+    "2025": "1"
+   }
+  },
+  {
+   "name": "Brushstroke",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Bungalow",
+   "cuisine": "Indian",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Burrata",
+   "cuisine": "Italian",
+   "location": "Eastchester",
+   "awards": {
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "Bánh Anh Em",
+   "cuisine": "Vietnamese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "Bâtard",
+   "cuisine": "French",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "bōm",
+   "cuisine": "Korean",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1"
+   }
+  },
+  {
+   "name": "C as in Charlie",
+   "cuisine": "Korean / Southern",
+   "location": "Manhattan – NoHo",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Cafe Mars",
+   "cuisine": "Contemporary",
+   "location": "Brooklyn – Park Slope",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Café Boulud",
+   "cuisine": "French",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Café China",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1"
+   }
+  },
+  {
+   "name": "Café Gray",
+   "cuisine": "European, French",
+   "location": "Manhattan – Columbus Circle",
+   "awards": {
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Cagen",
+   "cuisine": "Japanese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2017": "1",
+    "2016": "1"
+   }
+  },
+  {
+   "name": "Caleta 111 Cevicheria",
+   "cuisine": "Peruvian",
+   "location": "Queens – Richmond Hill",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Carbone",
+   "cuisine": "Italian",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2026": "listed",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1"
+   }
+  },
+  {
+   "name": "Cardamom",
+   "cuisine": "Indian",
+   "location": "Queens – Sunnyside",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Carne Mare",
+   "cuisine": "Steakhouse",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Casa Enrique",
+   "cuisine": "Mexican",
+   "location": "Queens – Long Island City",
+   "awards": {
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   }
+  },
+  {
+   "name": "Casa Mono",
+   "cuisine": "Spanish",
+   "location": "Manhattan – Gramercy Park",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1"
+   }
+  },
+  {
+   "name": "Caviar Russe",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1"
+   }
+  },
+  {
+   "name": "Cecily",
+   "cuisine": "American",
+   "location": "Brooklyn – Greenpoint",
+   "awards": {
+    "2024": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Cervo's",
+   "cuisine": "Spanish",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Chalong",
+   "cuisine": "Thai",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "Chambers",
+   "cuisine": "Contemporary",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Chavela's",
+   "cuisine": "Mexican",
+   "location": "Brooklyn – Crown Heights",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Chef's Table at Brooklyn Fare",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Hell's Kitchen",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2022": "3",
+    "2021": "3",
+    "2020": "3",
+    "2019": "3",
+    "2018": "3",
+    "2017": "3",
+    "2016": "3",
+    "2015": "3",
+    "2014": "3",
+    "2013": "3",
+    "2012": "3",
+    "2011": "2"
+   }
+  },
+  {
+   "name": "CheLi",
+   "cuisine": "Chinese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Chick Chick",
+   "cuisine": "Korean",
+   "location": "Manhattan – Upper West Side",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Cho Dang Gol",
+   "cuisine": "Korean",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Chuan Tian Xia",
+   "cuisine": "Chinese",
+   "location": "Brooklyn – Sunset Park",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Chutney Masala",
+   "cuisine": "Indian",
+   "location": "Irvington",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Claro",
+   "cuisine": "Mexican",
+   "location": "Brooklyn – Boerum Hill",
+   "awards": {
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Clover Hill",
+   "cuisine": "Contemporary",
+   "location": "Brooklyn – Brooklyn Heights",
+   "awards": {
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Comal",
+   "cuisine": "Mexican",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Contra",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Convivio",
+   "cuisine": "Italian",
+   "location": "Manhattan – Turtle Bay",
+   "awards": {
+    "2011": "1",
+    "2010": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Coqodaq",
+   "cuisine": "Korean",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Corima",
+   "cuisine": "Mexican",
+   "location": "Manhattan – Chinatown",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1"
+   }
+  },
+  {
+   "name": "Corton",
+   "cuisine": "French",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2013": "2",
+    "2012": "2",
+    "2011": "2",
+    "2010": "2"
+   },
+   "closed": true
+  },
+  {
+   "name": "Cote",
+   "cuisine": "Korean",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1"
+   }
+  },
+  {
+   "name": "Cotenna",
+   "cuisine": "Italian",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Country",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – NoMad",
+   "awards": {
+    "2008": "1",
+    "2007": "1"
+   }
+  },
+  {
+   "name": "Covacha",
+   "cuisine": "Mexican",
+   "location": "Manhattan – Upper West Side",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Cove",
+   "cuisine": "Contemporary",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Craft",
+   "cuisine": "American",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Crevette",
+   "cuisine": "Fish and Seafood",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Crown Shy",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Financial District",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1"
+   }
+  },
+  {
+   "name": "Cru",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Cynthia",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2026": "1"
+   }
+  },
+  {
+   "name": "César",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Hudson Square",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2"
+   }
+  },
+  {
+   "name": "Dame",
+   "cuisine": "Fish and Seafood",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Daniel",
+   "cuisine": "French",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "2",
+    "2022": "2",
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2018": "2",
+    "2017": "2",
+    "2016": "2",
+    "2015": "2",
+    "2014": "3",
+    "2013": "3",
+    "2012": "3",
+    "2011": "3",
+    "2010": "3",
+    "2009": "2",
+    "2008": "2",
+    "2007": "2",
+    "2006": "2"
+   }
+  },
+  {
+   "name": "Danji",
+   "cuisine": "Korean",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2026": "bib",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1"
+   }
+  },
+  {
+   "name": "Danny Brown Wine Bar & Kitchen",
+   "cuisine": "European",
+   "location": "Queens – Forest Hills",
+   "awards": {
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Danube",
+   "cuisine": "Austrian",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2008": "1",
+    "2007": "1",
+    "2006": "2"
+   },
+   "closed": true
+  },
+  {
+   "name": "Del Posto",
+   "cuisine": "Italian",
+   "location": "Manhattan – Chelsea",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2010": "1",
+    "2009": "2",
+    "2008": "2",
+    "2007": "2"
+   }
+  },
+  {
+   "name": "Delaware & Hudson",
+   "cuisine": "American",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Devi",
+   "cuisine": "Indian",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2008": "1",
+    "2007": "1"
+   }
+  },
+  {
+   "name": "Dhamaka",
+   "cuisine": "Indian",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Dim Sum Go Go",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Chinatown",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Dirt Candy",
+   "cuisine": "Vegetarian",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "DOMODOMO",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Don Angie",
+   "cuisine": "Italian",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2022": "1",
+    "2021": "1"
+   }
+  },
+  {
+   "name": "Dovetail",
+   "cuisine": "American",
+   "location": "Manhattan – Upper West Side",
+   "awards": {
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Dressler",
+   "cuisine": "American",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Dubrovnik",
+   "cuisine": "Croatian",
+   "location": "New Rochelle",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Eighty One",
+   "cuisine": "Modern American",
+   "location": "Manhattan – Upper West Side",
+   "awards": {
+    "2010": "1",
+    "2009": "1"
+   }
+  },
+  {
+   "name": "Eleven Madison Park",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Midtown South",
+   "awards": {
+    "2026": "3",
+    "2025": "3",
+    "2024": "3",
+    "2023": "3",
+    "2022": "3",
+    "2021": "3",
+    "2020": "3",
+    "2019": "3",
+    "2018": "3",
+    "2017": "3",
+    "2016": "3",
+    "2015": "3",
+    "2014": "3",
+    "2013": "3",
+    "2012": "3",
+    "2011": "1",
+    "2010": "1"
+   }
+  },
+  {
+   "name": "Enoteca Maria",
+   "cuisine": "Italian",
+   "location": "Staten Island – St. George",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Enzo's of Williamsbridge",
+   "cuisine": "Italian",
+   "location": "Bronx – Morris Park",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Ernesto's",
+   "cuisine": "Spanish",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Essential by Christophe",
+   "cuisine": "French",
+   "location": "Manhattan – Upper West Side",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1"
+   }
+  },
+  {
+   "name": "Estela",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Nolita",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1"
+   }
+  },
+  {
+   "name": "Etats-Unis",
+   "cuisine": "American",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Eulalie",
+   "cuisine": "French",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Falansai",
+   "cuisine": "Vietnamese",
+   "location": "Brooklyn – Greenpoint",
+   "awards": {
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Family Meal at Blue Hill",
+   "cuisine": "American",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1"
+   }
+  },
+  {
+   "name": "Faro",
+   "cuisine": "American,Italian",
+   "location": "Brooklyn – Bushwick",
+   "awards": {
+    "2019": "1",
+    "2018": "1",
+    "2017": "1"
+   }
+  },
+  {
+   "name": "Farra",
+   "cuisine": "Contemporary",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Fiamma Osteria",
+   "cuisine": "Italian",
+   "location": "Manhattan – SoHo",
+   "awards": {
+    "2009": "1",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Fleur de Sel",
+   "cuisine": "Contemporary American",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Florā",
+   "cuisine": "Italian",
+   "location": "Brooklyn – Park Slope",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Forsythia",
+   "cuisine": "Italian",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Francie",
+   "cuisine": "Contemporary",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1"
+   }
+  },
+  {
+   "name": "Frevo",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2026": "2",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Gabriel Kreuther",
+   "cuisine": "Alsatian",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "2",
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1"
+   }
+  },
+  {
+   "name": "Georgian Cuisine",
+   "cuisine": "Georgian",
+   "location": "Brooklyn – Bay Ridge",
+   "awards": {
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Gilt",
+   "cuisine": "New American",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2013": "2",
+    "2012": "2",
+    "2011": "2",
+    "2010": "2",
+    "2009": "2",
+    "2008": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Glasserie",
+   "cuisine": "Mediterranean",
+   "location": "Brooklyn – Greenpoint",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Gordo's Cantina",
+   "cuisine": "Mexican",
+   "location": "Brooklyn – Bushwick",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Gordon Ramsay at The London",
+   "cuisine": "French",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2013": "2",
+    "2012": "2",
+    "2011": "2",
+    "2010": "2",
+    "2009": "2",
+    "2008": "2"
+   },
+   "closed": true
+  },
+  {
+   "name": "Gotham Bar and Grill",
+   "cuisine": "New American",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Gramercy Tavern",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Günter Seeger",
+   "cuisine": "New American",
+   "location": "Manhattan – Meatpacking District",
+   "awards": {
+    "2019": "1",
+    "2018": "1",
+    "2017": "1"
+   }
+  },
+  {
+   "name": "Haenyeo",
+   "cuisine": "Korean",
+   "location": "Brooklyn – Park Slope",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Hakkasan",
+   "cuisine": "Cantonese",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2015": "1",
+    "2014": "1",
+    "2013": "1"
+   }
+  },
+  {
+   "name": "HanGawi",
+   "cuisine": "Korean / Vegetarian",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Hao Noodle and Tea",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Heartbreak",
+   "cuisine": "German",
+   "location": "Manhattan – Bowery",
+   "awards": {
+    "2012": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Hirohisa",
+   "cuisine": "Japanese",
+   "location": "Manhattan – SoHo",
+   "awards": {
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Hometown Bar B Que",
+   "cuisine": "Barbecue",
+   "location": "Brooklyn – Red Hook",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Humm",
+   "cuisine": "Contemporary",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Hupo",
+   "cuisine": "Chinese",
+   "location": "Queens – Long Island City",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Huso",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2026": "1",
+    "2025": "1"
+   }
+  },
+  {
+   "name": "I Cavallini",
+   "cuisine": "Italian",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "1"
+   }
+  },
+  {
+   "name": "I Sodi",
+   "cuisine": "Italian",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Icca",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2026": "listed",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Ichimura at Brushstroke",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2016": "2",
+    "2015": "2",
+    "2014": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Ichimura at Uchū",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2021": "2",
+    "2020": "2",
+    "2019": "2"
+   },
+   "closed": true
+  },
+  {
+   "name": "Inga's Bar",
+   "cuisine": "American",
+   "location": "Brooklyn",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Insieme",
+   "cuisine": "Italian",
+   "location": "Manhattan – Theater District",
+   "awards": {
+    "2010": "1",
+    "2009": "1"
+   }
+  },
+  {
+   "name": "Ishq",
+   "cuisine": "Indian",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Ito",
+   "cuisine": "Japanese",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Ivan Ramen",
+   "cuisine": "Japanese",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Jean-Georges",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Columbus Circle",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "2",
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2018": "2",
+    "2017": "3",
+    "2016": "3",
+    "2015": "3",
+    "2014": "3",
+    "2013": "3",
+    "2012": "3",
+    "2011": "3",
+    "2010": "3",
+    "2009": "3",
+    "2008": "3",
+    "2007": "3",
+    "2006": "3"
+   }
+  },
+  {
+   "name": "Jeju Noodle Bar",
+   "cuisine": "Korean",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Jewel Bako",
+   "cuisine": "Japanese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Jiang Nan",
+   "cuisine": "Chinese",
+   "location": "Queens – Flushing",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "JoJo",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2009": "1",
+    "2008": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Joo Ok",
+   "cuisine": "Korean",
+   "location": "Manhattan – Koreatown",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "1"
+   }
+  },
+  {
+   "name": "Joomak Banjum",
+   "cuisine": "Korean",
+   "location": "Manhattan – Midtown South",
+   "awards": {
+    "2023": "1",
+    "2022": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Jua",
+   "cuisine": "Korean",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1"
+   }
+  },
+  {
+   "name": "Jungsik",
+   "cuisine": "Korean",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2026": "3",
+    "2025": "3",
+    "2024": "3",
+    "2023": "2",
+    "2022": "2",
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2018": "2",
+    "2017": "2",
+    "2016": "2",
+    "2015": "2",
+    "2014": "2",
+    "2013": "1"
+   }
+  },
+  {
+   "name": "Juni",
+   "cuisine": "American",
+   "location": "Manhattan – Midtown South",
+   "awards": {
+    "2016": "1",
+    "2015": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Junoon",
+   "cuisine": "Indian",
+   "location": "Manhattan – NoMad",
+   "awards": {
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1"
+   }
+  },
+  {
+   "name": "Jōji",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1"
+   }
+  },
+  {
+   "name": "Kabawa",
+   "cuisine": "Caribbean",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Kajitsu",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Murray Hill",
+   "awards": {
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "2",
+    "2011": "2",
+    "2010": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Kanoyama",
+   "cuisine": "Japanese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1"
+   }
+  },
+  {
+   "name": "Katz's Delicatessen",
+   "cuisine": "Jewish",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "King",
+   "cuisine": "Mediterranean Cuisine",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Kochi",
+   "cuisine": "Korean",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1"
+   }
+  },
+  {
+   "name": "Kosaka",
+   "cuisine": "Japanese",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Kru",
+   "cuisine": "Thai",
+   "location": "Brooklyn – Greenpoint",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Kung Fu Little Steamed Buns",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Kurumazushi",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2008": "1",
+    "2007": "1"
+   }
+  },
+  {
+   "name": "Kyo Ya",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "L'Abeille",
+   "cuisine": "French",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "L'Appart",
+   "cuisine": "French",
+   "location": "Manhattan – Financial District",
+   "awards": {
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "L'Atelier de Joël Robuchon",
+   "cuisine": "French",
+   "location": "Manhattan – Chelsea",
+   "awards": {
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2012": "2",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "La Bastide by Andrea Calstier",
+   "cuisine": "French",
+   "location": "Westchester – North Salem",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1"
+   }
+  },
+  {
+   "name": "La Cueva Fonda",
+   "cuisine": "Mexican",
+   "location": "Bronx – South",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "La Dong",
+   "cuisine": "Vietnamese",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "La Goulue",
+   "cuisine": "French",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "La Mercerie",
+   "cuisine": "French",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "La Sirena",
+   "cuisine": "Italian",
+   "location": "Manhattan – Chelsea",
+   "awards": {
+    "2018": "1",
+    "2017": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "La Vara",
+   "cuisine": "Spanish",
+   "location": "Brooklyn – Cobble Hill",
+   "awards": {
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   }
+  },
+  {
+   "name": "Laliko",
+   "cuisine": "Georgian",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "Lan Sheng",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Midtown South",
+   "awards": {
+    "2014": "1",
+    "2013": "1"
+   }
+  },
+  {
+   "name": "Laut",
+   "cuisine": "Malaysian, Thai",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2012": "1",
+    "2011": "1"
+   }
+  },
+  {
+   "name": "Le Bernardin",
+   "cuisine": "Seafood",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2026": "3",
+    "2025": "3",
+    "2024": "3",
+    "2023": "3",
+    "2022": "3",
+    "2021": "3",
+    "2020": "3",
+    "2019": "3",
+    "2018": "3",
+    "2017": "3",
+    "2016": "3",
+    "2015": "3",
+    "2014": "3",
+    "2013": "3",
+    "2012": "3",
+    "2011": "3",
+    "2010": "3",
+    "2009": "3",
+    "2008": "3",
+    "2007": "3",
+    "2006": "3"
+   }
+  },
+  {
+   "name": "Le Chêne",
+   "cuisine": "French",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Le Coucou",
+   "cuisine": "French",
+   "location": "Manhattan – SoHo",
+   "awards": {
+    "2026": "listed",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Le Fanfare",
+   "cuisine": "Italian",
+   "location": "Brooklyn – Greenpoint",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Le Gigot",
+   "cuisine": "French",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Le Grill de Joël Robuchon",
+   "cuisine": "French",
+   "location": "Manhattan – Chelsea",
+   "awards": {
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Le Jardinier",
+   "cuisine": "French",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1"
+   }
+  },
+  {
+   "name": "Le Pavillon",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Le Restaurant",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2014": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Legend of Taste",
+   "cuisine": "Barbecue / Korean",
+   "location": "Queens – Clearview",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Lei",
+   "cuisine": "Chinese",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "LenLen",
+   "cuisine": "Thai",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2026": "bib"
+   }
+  },
+  {
+   "name": "Lever House",
+   "cuisine": "Milanese",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Lincoln Ristorante",
+   "cuisine": "Italian",
+   "location": "Manhattan – Lincoln Square",
+   "awards": {
+    "2015": "1",
+    "2014": "1"
+   }
+  },
+  {
+   "name": "Little Alley",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Little Myanmar",
+   "cuisine": "Burmese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Llama Inn",
+   "cuisine": "Peruvian",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Lo Scalco",
+   "cuisine": "Italian",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Lord's",
+   "cuisine": "English",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Lore",
+   "cuisine": "Indian",
+   "location": "Brooklyn – Park Slope",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Luksus at Torst",
+   "cuisine": "Nordic",
+   "location": "Brooklyn – Greenpoint",
+   "awards": {
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Lungi",
+   "cuisine": "Sri Lankan",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "L’abeille à Côté",
+   "cuisine": "French",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "M. Wells Steakhouse",
+   "cuisine": "Steakhouse",
+   "location": "Queens – Long Island City",
+   "awards": {
+    "2016": "1",
+    "2015": "1"
+   }
+  },
+  {
+   "name": "Maison Passerelle",
+   "cuisine": "French",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Manhatta",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Financial District",
+   "awards": {
+    "2026": "1"
+   }
+  },
+  {
+   "name": "Marc Forgione",
+   "cuisine": "American",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2012": "1",
+    "2011": "1",
+    "2010": "1"
+   }
+  },
+  {
+   "name": "March",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Marea",
+   "cuisine": "Seafood, Italian",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2021": "1",
+    "2020": "1",
+    "2019": "2",
+    "2018": "2",
+    "2017": "2",
+    "2016": "2",
+    "2015": "2",
+    "2014": "2",
+    "2013": "2",
+    "2012": "2",
+    "2011": "2",
+    "2010": "1"
+   }
+  },
+  {
+   "name": "Mari",
+   "cuisine": "Korean",
+   "location": "Manhattan – Hell's Kitchen",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Maria",
+   "cuisine": "Italian",
+   "location": "New Rochelle",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Masa",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Columbus Circle",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "3",
+    "2023": "3",
+    "2022": "3",
+    "2021": "3",
+    "2020": "3",
+    "2019": "3",
+    "2018": "3",
+    "2017": "3",
+    "2016": "3",
+    "2015": "3",
+    "2014": "3",
+    "2013": "3",
+    "2012": "3",
+    "2011": "3",
+    "2010": "3",
+    "2009": "3",
+    "2008": "2",
+    "2007": "2",
+    "2006": "2"
+   }
+  },
+  {
+   "name": "MayRee",
+   "cuisine": "Thai",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Ma•dé",
+   "cuisine": "South East Asian",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Meadowsweet",
+   "cuisine": "Mediterranean",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   }
+  },
+  {
+   "name": "Meju",
+   "cuisine": "Korean",
+   "location": "Queens – Hunters Point",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1"
+   }
+  },
+  {
+   "name": "Mexicocina",
+   "cuisine": "Mexican",
+   "location": "Bronx – South",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Mile End",
+   "cuisine": "Canadian / Jewish",
+   "location": "Brooklyn – Boerum Hill",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Minetta Tavern",
+   "cuisine": "Steakhouse, American",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2026": "listed",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1"
+   }
+  },
+  {
+   "name": "Miss Ada",
+   "cuisine": "Israeli",
+   "location": "Brooklyn – Fort Greene",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Miss Mamie's",
+   "cuisine": "Soul",
+   "location": "Manhattan – Upper West Side",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Momofuku Ko",
+   "cuisine": "Asian",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2022": "2",
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2018": "2",
+    "2017": "2",
+    "2016": "2",
+    "2015": "2",
+    "2014": "2",
+    "2013": "2",
+    "2012": "2",
+    "2011": "2",
+    "2010": "2",
+    "2009": "2"
+   },
+   "closed": true
+  },
+  {
+   "name": "Momofuku Noodle Bar",
+   "cuisine": "Asian Fusion",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Muku",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2026": "1",
+    "2025": "1"
+   }
+  },
+  {
+   "name": "MáLà Project",
+   "cuisine": "Chinese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Nami Nori",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Nix",
+   "cuisine": "American,Vegetarian",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1"
+   }
+  },
+  {
+   "name": "Nobu",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2011": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Noda",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Noksu",
+   "cuisine": "Korean",
+   "location": "Manhattan – Koreatown",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1"
+   }
+  },
+  {
+   "name": "Noreetuh",
+   "cuisine": "Hawaiian",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "Norma",
+   "cuisine": "Italian",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Noury",
+   "cuisine": "Japanese",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Noz 17",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Chelsea",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Nyonya",
+   "cuisine": "Malaysian",
+   "location": "Manhattan – Chinatown",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Oceana",
+   "cuisine": "Seafood",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Odo",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1"
+   }
+  },
+  {
+   "name": "Odo East Village",
+   "cuisine": "Japanese",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Odre",
+   "cuisine": "Korean",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Oiji Mi",
+   "cuisine": "Korean",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Okuda",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Chelsea",
+   "awards": {
+    "2020": "1",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Olmo",
+   "cuisine": "Mexican",
+   "location": "Brooklyn – Bedford-Stuyvesant",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "One White Street",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2026": "listed",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Or'esh",
+   "cuisine": "Israeli",
+   "location": "Manhattan – SoHo",
+   "awards": {
+    "2026": "1"
+   }
+  },
+  {
+   "name": "Oriana",
+   "cuisine": "American",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Oso",
+   "cuisine": "Mexican",
+   "location": "Manhattan – Harlem",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Oxalis",
+   "cuisine": "Contemporary",
+   "location": "Brooklyn – Prospect Heights",
+   "awards": {
+    "2022": "1",
+    "2021": "1",
+    "2020": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Oxomoco",
+   "cuisine": "Mexican",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Peppercorn Station",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Per Se",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Columbus Circle",
+   "awards": {
+    "2026": "3",
+    "2025": "3",
+    "2024": "3",
+    "2023": "3",
+    "2022": "3",
+    "2021": "3",
+    "2020": "3",
+    "2019": "3",
+    "2018": "3",
+    "2017": "3",
+    "2016": "3",
+    "2015": "3",
+    "2014": "3",
+    "2013": "3",
+    "2012": "3",
+    "2011": "3",
+    "2010": "3",
+    "2009": "3",
+    "2008": "3",
+    "2007": "3",
+    "2006": "3"
+   }
+  },
+  {
+   "name": "Perry Street",
+   "cuisine": "American",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1"
+   }
+  },
+  {
+   "name": "Peter Luger Steak House",
+   "cuisine": "Steakhouse",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Phayul",
+   "cuisine": "Tibetan",
+   "location": "Queens – Jackson Heights",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Picholine",
+   "cuisine": "French",
+   "location": "Manhattan – Lincoln Square",
+   "awards": {
+    "2015": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "2",
+    "2010": "2",
+    "2009": "2",
+    "2008": "2",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Pierozak",
+   "cuisine": "Polish",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Pinch Chinese",
+   "cuisine": "Chinese",
+   "location": "Manhattan – SoHo",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Piora",
+   "cuisine": "New American",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Pok Pok NY",
+   "cuisine": "Thai",
+   "location": "Brooklyn – Columbia Street Waterfront District",
+   "awards": {
+    "2016": "1",
+    "2015": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Potluck Club",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Chinatown",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Pranakhon",
+   "cuisine": "Thai",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Public",
+   "cuisine": "Gastropub",
+   "location": "Manhattan – Nolita",
+   "awards": {
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Purple Yam",
+   "cuisine": "Filipino",
+   "location": "Brooklyn – Flatbush",
+   "awards": {
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Raf's",
+   "cuisine": "European",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Raoul's",
+   "cuisine": "French",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Rebelle",
+   "cuisine": "French",
+   "location": "Manhattan – Nolita",
+   "awards": {
+    "2018": "1",
+    "2017": "1",
+    "2016": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Red Paper Clip",
+   "cuisine": "Chinese",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2026": "listed",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Restaurant Yuu",
+   "cuisine": "French",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1"
+   }
+  },
+  {
+   "name": "Rezdôra",
+   "cuisine": "Italian",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1"
+   }
+  },
+  {
+   "name": "Rhong-Tiam",
+   "cuisine": "Thai",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2010": "1"
+   }
+  },
+  {
+   "name": "Roberta's",
+   "cuisine": "Italian",
+   "location": "Brooklyn – Bushwick",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Rolo's",
+   "cuisine": "American",
+   "location": "Queens – Ridgewood",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Rosanjin",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Roscioli",
+   "cuisine": "Italian",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Rouge Tomate",
+   "cuisine": "New American",
+   "location": "Manhattan – Chelsea",
+   "awards": {
+    "2018": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Ruffian",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Runner Up",
+   "cuisine": "American",
+   "location": "Brooklyn – Park Slope",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Russ & Daughters Cafe",
+   "cuisine": "American",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Saga",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Financial District",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "2"
+   }
+  },
+  {
+   "name": "Sagara",
+   "cuisine": "Sri Lankan",
+   "location": "Staten Island – Tompkinsville",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Saint Julivert Fisherie",
+   "cuisine": "Seafood",
+   "location": "Brooklyn – Cobble Hill",
+   "awards": {
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Sal Tang's",
+   "cuisine": "Chinese",
+   "location": "Brooklyn – Cobble Hill",
+   "awards": {
+    "2025": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Sami & Susu",
+   "cuisine": "Mediterranean",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2026": "listed",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "SaRanRom Thai",
+   "cuisine": "Thai",
+   "location": "Queens – Elmhurst",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Satsuki",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1"
+   }
+  },
+  {
+   "name": "Saul",
+   "cuisine": "Contemporary",
+   "location": "Brooklyn – Prospect Heights",
+   "awards": {
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Sawa",
+   "cuisine": "Lebanese",
+   "location": "Brooklyn – Park Slope",
+   "awards": {
+    "2026": "bib"
+   }
+  },
+  {
+   "name": "Scalini Fedeli",
+   "cuisine": "French-influenced Italian",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2011": "1"
+   }
+  },
+  {
+   "name": "Secchu Yokota",
+   "cuisine": "Japanese",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Semilla",
+   "cuisine": "American",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2017": "1",
+    "2016": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Semma",
+   "cuisine": "South Indian",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Seäsonal",
+   "cuisine": "Austrian, German",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Shabushabu Mayumon",
+   "cuisine": "Japanese",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Shalezeh",
+   "cuisine": "Persian",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2011": "1",
+    "2010": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Shalom Japan",
+   "cuisine": "Japanese / Jewish",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Shion 69 Leonard Street",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Shmoné",
+   "cuisine": "Israeli",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2026": "listed",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1"
+   }
+  },
+  {
+   "name": "SHO Shaun Hergatt",
+   "cuisine": "Asian-inspired French",
+   "location": "Manhattan – Financial District",
+   "awards": {
+    "2012": "2",
+    "2011": "1",
+    "2010": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Shota Omakase",
+   "cuisine": "Japanese",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1"
+   }
+  },
+  {
+   "name": "Sobaya",
+   "cuisine": "Japanese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Sobre Masa",
+   "cuisine": "Mexican",
+   "location": "Brooklyn – Bushwick",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Soda Club",
+   "cuisine": "Italian-American",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Somtum Der",
+   "cuisine": "Thai",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2016": "1"
+   }
+  },
+  {
+   "name": "Soto",
+   "cuisine": "Japanese",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2017": "2",
+    "2016": "2",
+    "2015": "2",
+    "2014": "2",
+    "2013": "2",
+    "2012": "2",
+    "2011": "2",
+    "2010": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Speedy Romeo",
+   "cuisine": "Italian",
+   "location": "Brooklyn – Bedford-Stuyvesant",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Superiority Burger",
+   "cuisine": "Vegetarian",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Sushi Amane",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Turtle Bay",
+   "awards": {
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1"
+   }
+  },
+  {
+   "name": "Sushi Azabu",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1"
+   }
+  },
+  {
+   "name": "Sushi Ginza Onodera",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "2",
+    "2018": "2",
+    "2017": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Sushi Ichimura",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2024": "1",
+    "2023": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Sushi Ikumi",
+   "cuisine": "Japanese",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Sushi Inoue",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Harlem",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1"
+   }
+  },
+  {
+   "name": "Sushi Nakazawa",
+   "cuisine": "Japanese",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Sushi Noz",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Sushi of Gari",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1"
+   }
+  },
+  {
+   "name": "Sushi Sho",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2026": "3",
+    "2025": "3",
+    "2024": "2"
+   }
+  },
+  {
+   "name": "Sushi Yasuda",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1"
+   }
+  },
+  {
+   "name": "Sushi Zo",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2018": "1",
+    "2017": "1"
+   }
+  },
+  {
+   "name": "Szechuan Gourmet",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Take Root",
+   "cuisine": "New American",
+   "location": "Brooklyn – Carroll Gardens",
+   "awards": {
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Tamarind",
+   "cuisine": "Indian",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Tamarind Tribeca",
+   "cuisine": "Indian",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2014": "1",
+    "2013": "1",
+    "2012": "1"
+   }
+  },
+  {
+   "name": "Tanoreen",
+   "cuisine": "Middle Eastern",
+   "location": "Brooklyn – Bay Ridge",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Taqueria El Chato",
+   "cuisine": "Mexican",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "Telepan",
+   "cuisine": "American",
+   "location": "Manhattan – Upper West Side",
+   "awards": {
+    "2016": "1",
+    "2015": "1",
+    "2014": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Tempura Matsui",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1"
+   }
+  },
+  {
+   "name": "Tetsu Basement",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Tribeca",
+   "awards": {
+    "2019": "2"
+   },
+   "closed": true
+  },
+  {
+   "name": "Tha Phraya",
+   "cuisine": "Thai",
+   "location": "Manhattan – Upper East Side",
+   "awards": {
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Thai Diner",
+   "cuisine": "Thai",
+   "location": "Manhattan – Nolita",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "The Breslin",
+   "cuisine": "Gastropub",
+   "location": "Manhattan – NoMad",
+   "awards": {
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1"
+   }
+  },
+  {
+   "name": "The Clocktower",
+   "cuisine": "British",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1"
+   }
+  },
+  {
+   "name": "The Commerce Inn",
+   "cuisine": "American",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "The Cookery",
+   "cuisine": "Italian",
+   "location": "Dobbs Ferry",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "The Finch",
+   "cuisine": "New American",
+   "location": "Brooklyn – Clinton Hill",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1"
+   }
+  },
+  {
+   "name": "The Four Horsemen",
+   "cuisine": "American",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1"
+   }
+  },
+  {
+   "name": "The Modern",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Midtown West",
+   "awards": {
+    "2026": "2",
+    "2025": "2",
+    "2024": "2",
+    "2023": "2",
+    "2022": "2",
+    "2021": "2",
+    "2020": "2",
+    "2019": "2",
+    "2018": "2",
+    "2017": "2",
+    "2016": "2",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "The Musket Room",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – Nolita",
+   "awards": {
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1"
+   }
+  },
+  {
+   "name": "The Musket Room",
+   "cuisine": "Contemporary",
+   "location": "Manhattan | Manhattan – Nolita",
+   "awards": {
+    "2026": "listed",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1"
+   }
+  },
+  {
+   "name": "The NoMad",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – NoMad",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1"
+   }
+  },
+  {
+   "name": "The River Café",
+   "cuisine": "Contemporary",
+   "location": "Brooklyn – DUMBO",
+   "awards": {
+    "2026": "listed",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1"
+   }
+  },
+  {
+   "name": "The Spotted Pig",
+   "cuisine": "Gastropub",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Tolo",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Tonchin",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Midtown",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Tong Sam Gyup Goo Yi",
+   "cuisine": "Barbecue / Korean",
+   "location": "Queens – Flushing",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Torien",
+   "cuisine": "Japanese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Torishin",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Hell's Kitchen",
+   "awards": {
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1"
+   }
+  },
+  {
+   "name": "Torrisi",
+   "cuisine": "Italian",
+   "location": "Manhattan – Little Italy",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1"
+   }
+  },
+  {
+   "name": "Torrisi Italian Specialities",
+   "cuisine": "Italian",
+   "location": "Manhattan – Little Italy",
+   "awards": {
+    "2015": "1",
+    "2014": "1",
+    "2013": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Tredici Social",
+   "cuisine": "Italian",
+   "location": "Bronxville",
+   "awards": {
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Tsukimi",
+   "cuisine": "Japanese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1"
+   }
+  },
+  {
+   "name": "Tulsi",
+   "cuisine": "Indian",
+   "location": "Manhattan – Turtle Bay",
+   "awards": {
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Tuome",
+   "cuisine": "Fusion",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1",
+    "2021": "1",
+    "2020": "1",
+    "2019": "1"
+   }
+  },
+  {
+   "name": "Ugly Baby",
+   "cuisine": "Thai",
+   "location": "Brooklyn – Carroll Gardens",
+   "awards": {
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Ukiyo",
+   "cuisine": "Japanese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2020": "1"
+   }
+  },
+  {
+   "name": "Una Pizza Napoletana",
+   "cuisine": "Italian",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Uncle Boons",
+   "cuisine": "Thai",
+   "location": "Manhattan – Nolita",
+   "awards": {
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1"
+   }
+  },
+  {
+   "name": "Untable",
+   "cuisine": "Thai",
+   "location": "Brooklyn – Carroll Gardens",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib"
+   }
+  },
+  {
+   "name": "Ushiwakamaru",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Chelsea",
+   "awards": {
+    "2018": "1",
+    "2017": "1"
+   }
+  },
+  {
+   "name": "Van Đa",
+   "cuisine": "Vietnamese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2023": "bib"
+   },
+   "closed": true
+  },
+  {
+   "name": "Vato",
+   "cuisine": "Mexican",
+   "location": "Brooklyn – Park Slope",
+   "awards": {
+    "2026": "bib"
+   }
+  },
+  {
+   "name": "Veritas",
+   "cuisine": "New American",
+   "location": "Manhattan – Flatiron District",
+   "awards": {
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Vestry",
+   "cuisine": "Contemporary",
+   "location": "Manhattan – SoHo",
+   "awards": {
+    "2023": "1",
+    "2022": "1",
+    "2021": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Via Carota",
+   "cuisine": "Italian",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Vong",
+   "cuisine": "Southeast Asian",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Wallsé",
+   "cuisine": "Austrian",
+   "location": "Manhattan – West Village",
+   "awards": {
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1",
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   }
+  },
+  {
+   "name": "Wayan",
+   "cuisine": "Indonesian",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "wd~50",
+   "cuisine": "Molecular gastronomy New American",
+   "location": "Manhattan – Lower East Side",
+   "awards": {
+    "2014": "1",
+    "2013": "1",
+    "2012": "1",
+    "2011": "1",
+    "2010": "1",
+    "2009": "1",
+    "2008": "1",
+    "2007": "1",
+    "2006": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "Wild Cherry",
+   "cuisine": "Contemporary",
+   "location": "Manhattan",
+   "awards": {
+    "2026": "listed"
+   }
+  },
+  {
+   "name": "Win Son",
+   "cuisine": "Chinese",
+   "location": "Brooklyn – Williamsburg",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Yamada",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Chinatown",
+   "awards": {
+    "2026": "1",
+    "2025": "1"
+   }
+  },
+  {
+   "name": "Yellow Rose",
+   "cuisine": "Tex-Mex",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Yemenat",
+   "cuisine": "Yemeni",
+   "location": "Brooklyn – Bay Ridge",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib"
+   }
+  },
+  {
+   "name": "Yingtao",
+   "cuisine": "Chinese",
+   "location": "Manhattan – Hell's Kitchen",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1"
+   }
+  },
+  {
+   "name": "Yoshino",
+   "cuisine": "Japanese",
+   "location": "Manhattan – East Village",
+   "awards": {
+    "2026": "1",
+    "2025": "1",
+    "2024": "1",
+    "2023": "1",
+    "2022": "1"
+   }
+  },
+  {
+   "name": "Yūgin",
+   "cuisine": "Japanese",
+   "location": "Manhattan – Midtown East",
+   "awards": {
+    "2026": "1"
+   }
+  },
+  {
+   "name": "Zaab Zaab",
+   "cuisine": "Thai",
+   "location": "Queens – Elmhurst",
+   "awards": {
+    "2026": "bib",
+    "2025": "bib",
+    "2024": "bib",
+    "2023": "bib"
+   }
+  },
+  {
+   "name": "Zabb Elee",
+   "cuisine": "Thai",
+   "location": "Queens – Jackson Heights",
+   "awards": {
+    "2015": "1"
+   },
+   "closed": true
+  },
+  {
+   "name": "ZZ's Clam Bar",
+   "cuisine": "Seafood",
+   "location": "Manhattan – Greenwich Village",
+   "awards": {
+    "2021": "1",
+    "2020": "1",
+    "2019": "1",
+    "2018": "1",
+    "2017": "1",
+    "2016": "1",
+    "2015": "1"
+   },
+   "closed": true
+  }
+ ]
+}

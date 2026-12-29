@@ -43,7 +43,9 @@ next-env.d.ts
 /.wrangler/
 
 # local scraper snapshots and QA artifacts
-/data/
+/data/*
+!/data/michelin.json
+!/data/michelin-listed.json
 /screenshots/
 /__pycache__/
 *.pyc

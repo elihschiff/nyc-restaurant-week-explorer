@@ -1,3 +1,4 @@
+import { michelinHistory, michelinRank, michelinStatus } from "../lib/michelin.ts";
 import assert from "node:assert/strict";
 import { billFor } from "../lib/bill.ts";
 import { compareDeals, savingText, type DealSummary } from "../lib/deals.ts";
@@ -131,4 +132,14 @@ test("a posted grade that the latest score would not earn is pointed out", () =>
   assert.equal(scoreDisagrees("C", 5), "A");
   assert.equal(scoreDisagrees("Not Yet Graded", 30), null);
   assert.equal(scoreDisagrees("A", null), null);
+});
+
+test("Michelin awards separate the current guide from the past", () => {
+  const starred = { current: "1", guideYear: 2026, awards: { 2026: "1", 2025: "1", 2024: "bib" } } as const;
+  const past = { current: null, guideYear: 2026, awards: { 2021: "1", 2019: "1", 2018: "1" } } as const;
+  assert.equal(michelinStatus(starred), "1");
+  assert.equal(michelinStatus(past), "past");
+  assert.equal(michelinStatus(undefined), null);
+  assert.ok(michelinRank(starred) < michelinRank(past) && michelinRank(past) < michelinRank(undefined));
+  assert.deepEqual(michelinHistory(past), ["One Michelin star: 2018–2019, 2021"]);
 });

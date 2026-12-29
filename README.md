@@ -13,7 +13,7 @@ It currently holds the **Summer 2026** list: 620 restaurants, 440 menus, 234 dea
 - Deal reviews with sources, the regular price, and how each saving was worked out
 - A calculator for the real cost with extras, tax and tip
 - Reservation links that carry your date and party size
-- Menus and health inspection history
+- Menus, past seasons, and health inspection history
 - Saved places, side-by-side comparison, and links you can share
 
 Anything tied to one season carries a tag, such as "From Summer 2026", so old information is easy to spot.
@@ -76,6 +76,7 @@ Menu scanning needs macOS, because it uses Apple's text recognition.
 | --- | --- | --- |
 | `public/data/restaurants.json` | The list, with prices, places and latest health record | `build_ui_data.py`, then `fix_locations.py` and `enrich_health_inspections.py` |
 | `public/data/menus.json` | Menus as courses, dishes and extra charges | `build_menus.py` |
+| `data/michelin.json` | Michelin stars and Bib Gourmands citywide since 2006, from Wikipedia, plus some of the restaurants listed without an award (`data/michelin-listed.json`) | `build_michelin.py` |
 | `public/data/booking-links.json` | Reservation links found on restaurants' own sites. When none is found, the site links to the restaurant's website | `find_booking_links.py` |
 | `public/data/deals.json` | Deal reviews and their sources | Written by AI from the sources it links |
 | `public/data/health-history.json` | Every stored inspection for listed restaurants | `build_health_archive.py` |
