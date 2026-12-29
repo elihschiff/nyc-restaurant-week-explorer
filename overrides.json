@@ -283,5 +283,12 @@
       ],
       "why": "The Greenwich Village branch had the award, not the Upper West Side one"
     }
+  },
+  "closed": {
+    "masalawala-and-sons": {
+      "lastDay": "Nov 15, 2026",
+      "source": "https://www.whatnow.com/new-york/restaurants/10-restaurants-that-closed-in-new-york-in-november-2026/",
+      "why": "Closed for good after the Summer 2026 list. Remove once NYC Tourism drops it"
+    }
   }
 }

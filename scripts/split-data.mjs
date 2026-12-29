@@ -90,6 +90,11 @@ for (const restaurant of dataset.restaurants) {
     // NYC Tourism's OpenTable numbers can be out of date, so an unconfirmed one is not linked.
     restaurant.booking = { service: "its website", url: restaurant.website };
   }
+  const closed = overrides.closed[restaurant.slug];
+  if (closed) {
+    restaurant.closed = { lastDay: closed.lastDay, source: closed.source };
+    delete restaurant.booking;
+  }
   const badLink = overrides.menuLinkRemoved[restaurant.slug];
   if (badLink) {
     restaurant.menu.url = null;

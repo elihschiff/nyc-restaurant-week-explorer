@@ -88,6 +88,7 @@ export default function RestaurantCard({
         {restaurant.deal ? <p className="card-deal"><DealNote deal={restaurant.deal} /></p> : null}
         {dishMatch ? <p className="card-dish">On the menu: {dishMatch}</p> : null}
         <p className="card-notes">
+          {restaurant.closed ? <span className="closed">Closed for good</span> : null}
           {health ? (
             <span className={`grade ${healthGradeClass(health.grade)}`}>
               {displayHealthGrade(health.grade)}

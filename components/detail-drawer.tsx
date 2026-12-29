@@ -113,6 +113,12 @@ export default function DetailDrawer({
           {restaurant.cuisines.join(", ")} · {restaurant.neighborhood}, {restaurant.borough}
           {restaurant.distanceMiles !== undefined ? ` · ${formatDistance(restaurant.distanceMiles)}` : ""}
         </p>
+        {restaurant.closed ? (
+          <p>
+            <span className="closed">Closed for good</span> Last day: {restaurant.closed.lastDay}.{" "}
+            <a href={restaurant.closed.source} target="_blank" rel="noreferrer">Source</a>
+          </p>
+        ) : null}
         {restaurant.booking ? <BookingView booking={restaurant.booking} /> : null}
         <div className="drawer-actions">
           {restaurant.website ? (

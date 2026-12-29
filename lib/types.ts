@@ -39,6 +39,8 @@ export type Restaurant = {
   deal?: DealSummary;
   michelin?: Michelin;
   booking?: BookingLink;
+  /** Set by hand in overrides.json when a listed restaurant has shut. */
+  closed?: { lastDay: string; source: string };
   name: string;
   slug: string;
   officialDetailUrl: string;
