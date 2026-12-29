@@ -11,6 +11,7 @@ import subprocess
 import time
 import urllib.request
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, as_completed
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 GLYPH_VERSION = 5
@@ -21,6 +22,13 @@ MAX_BYTES = 60 * 1024 * 1024
 
 def key_for(url):
     return hashlib.sha256(url.encode()).hexdigest()[:20]
+
+
+def uploaded(url, cache):
+    """The day the restaurant's current file was put online, as YYYY-MM-DD, or None."""
+    path = cache / "pdf" / (key_for(url) + ".meta.json")
+    modified = json.loads(path.read_text()).get("modified") if path.exists() else None
+    return parsedate_to_datetime(modified).date().isoformat() if modified else None
 
 
 def write_atomic(path, data):
@@ -46,15 +54,19 @@ def download(url, cache, refresh=False):
             with urllib.request.urlopen(request, timeout=60) as response:
                 body = response.read(MAX_BYTES + 1)
                 etag = response.headers.get("ETag")
+                modified = response.headers.get("Last-Modified")
             if len(body) > MAX_BYTES:
                 raise ValueError("file is too large")
             if b"%PDF" not in body[:1024]:
                 raise ValueError("response is not a PDF")
             write_atomic(path, body)
-            write_atomic(meta_path, json.dumps({"url": url, "etag": etag}))
+            write_atomic(meta_path, json.dumps({"url": url, "etag": etag, "modified": modified}))
             return path
         except urllib.error.HTTPError as exc:
             if exc.code == 304:
+                if exc.headers.get("Last-Modified"):
+                    meta["modified"] = exc.headers["Last-Modified"]
+                    write_atomic(meta_path, json.dumps(meta))
                 return path
             error = exc
             if exc.code in (403, 404, 410):

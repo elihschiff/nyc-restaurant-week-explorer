@@ -94,6 +94,9 @@ export default function RestaurantCard({
               {displayHealthGrade(health.grade)}
             </span>
           ) : null}
+          {restaurant.nextMenu ? (
+            <span className="season-tag season-current">{restaurant.nextMenu.season} menu</span>
+          ) : null}
           <MichelinBadge michelin={restaurant.michelin} />
           {restaurant.menu ? null : <span className="muted">No menu posted</span>}
           <ChangeNote change={change} />

@@ -37,7 +37,11 @@ export default function SeasonView({
 }) {
   const records = history.restaurants[restaurant.slug]?.seasons ?? {};
   const past = history.seasons.filter((season) => season.id !== currentId).toReversed();
-  const withMenus = past.filter((season) => records[season.id]?.hasMenuText);
+  // A menu already out for the coming season can be compared with the listed season's too.
+  const menuLabel = restaurant.nextMenu?.onFile ? restaurant.nextMenu.season : currentLabel;
+  const withMenus = history.seasons
+    .toReversed()
+    .filter((season) => (season.id !== currentId || menuLabel !== currentLabel) && records[season.id]?.hasMenuText);
   const [menuSeason, setMenuSeason] = useState(withMenus[0]?.id ?? "");
   const { data: menus, failed } = useData<Record<string, Record<string, string>>>(
     "history-menus",
@@ -118,16 +122,16 @@ export default function SeasonView({
           {comparison ? (
             <>
               <p>
-                About {Math.round(comparison.carriedOver * 100)}% of the {currentLabel} menu lines
+                About {Math.round(comparison.carriedOver * 100)}% of the {menuLabel} menu lines
                 also appear in the older one. Highlighted lines have no close match.
               </p>
               <div className="menu-columns">
                 <Lines
-                  title={past.find((season) => season.id === menuSeason)?.label ?? ""}
+                  title={withMenus.find((season) => season.id === menuSeason)?.label ?? ""}
                   lines={comparison.before}
                   changed="no longer listed"
                 />
-                <Lines title={currentLabel} lines={comparison.after} changed="new" />
+                <Lines title={menuLabel} lines={comparison.after} changed="new" />
               </div>
             </>
           ) : (
@@ -135,7 +139,7 @@ export default function SeasonView({
               {failed
                 ? "Older menus could not be loaded."
                 : !currentMenu
-                  ? `There is no ${currentLabel} menu to compare with.`
+                  ? `There is no ${menuLabel} menu to compare with.`
                   : "Loading older menus…"}
             </p>
           )}

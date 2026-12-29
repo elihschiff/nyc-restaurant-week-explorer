@@ -24,6 +24,9 @@ const reviewByName = new Map(
   reviews.filter((review) => !slugs.has(review.slug)).map((review) => [plainName(review.name), review]),
 );
 const bookingLinks = optional("public/data/booking-links.json", { restaurants: {} }).restaurants;
+// Menus restaurants posted for the coming season before the official list came out.
+const early = optional("data/next-season-menus.json", { season: null, restaurants: {} });
+const replacedTexts = {};
 const overrides = read("overrides.json");
 const guide = optional("data/michelin.json", { guideYear: 0, restaurants: [] });
 const guideByName = new Map();
@@ -102,11 +105,24 @@ for (const restaurant of dataset.restaurants) {
   }
   if (restaurant.menu?.text) {
     const parsed = structured[restaurant.slug];
+    restaurant.menu.season = parsed?.season ?? null;
+    restaurant.menu.uploaded = parsed?.uploaded ?? null;
+    if (early.season !== listSeason) {
+      if (parsed?.season === early.season) {
+        restaurant.nextMenu = { season: early.season, url: restaurant.menu.url, onFile: true };
+        // The file was replaced, so the list's own text is the older menu.
+        replacedTexts[restaurant.slug] = restaurant.menu.text;
+      }
+    }
     menus[restaurant.slug] =
       parsed?.quality === "good"
         ? { menus: parsed.menus }
         : { text: parsed?.text ?? restaurant.menu.text };
     delete restaurant.menu.text;
+  }
+  const posted = early.restaurants[restaurant.slug];
+  if (posted && early.season !== listSeason && !restaurant.nextMenu) {
+    restaurant.nextMenu = { season: early.season, url: posted.url, offer: posted.offer };
   }
   if (restaurant.healthInspection?.violations?.length) {
     violations[restaurant.slug] = restaurant.healthInspection.violations;
@@ -126,6 +142,8 @@ const history = optional("public/data/history.json", {
   restaurants: {},
 });
 const pastMenus = optional("public/data/history-menus.json", {});
+const listSeasonId = listSeason.toLowerCase().replace(/\s+/g, "-");
+for (const [slug, text] of Object.entries(replacedTexts)) (pastMenus[slug] ??= {})[listSeasonId] = text;
 for (const [slug, entry] of Object.entries(history.restaurants)) {
   for (const [season, record] of Object.entries(entry.seasons)) {
     if (record.menuText) (pastMenus[slug] ??= {})[season] = record.menuText;

@@ -85,6 +85,7 @@ const LIST_FILTERS: Array<[ListKey, string]> = [
   ["deals", "deal"],
   ["evidence", "checked"],
   ["michelin", "michelin"],
+  ["nextMenus", "newmenu"],
   ["boroughs", "borough"],
   ["neighborhoods", "neighborhood"],
   ["cuisines", "cuisine"],
@@ -103,6 +104,7 @@ const LIST_FILTERS: Array<[ListKey, string]> = [
 const QUICK_FILTERS: Array<[ListKey, string, string]> = [
   ["deals", "book", "Worth booking"],
   ["deals", "catch", "Good with a catch"],
+  ["nextMenus", NEXT_SEASON.label, `${NEXT_SEASON.label} menu is out`],
   ["lunchPrices", "30", "$30 lunch"],
   ["lunchPrices", "45", "$45 lunch"],
   ["dinnerPrices", "45", "$45 dinner"],
@@ -248,6 +250,7 @@ function filterLabel(key: keyof FilterState, value: string): string {
   if (key === "healthGrades") return displayHealthGrade(value);
   if (key === "deals") return VERDICT_LABELS[value] ?? value;
   if (key === "evidence") return EVIDENCE_LABELS[value] ?? value;
+  if (key === "nextMenus") return `${value} menu is out`;
   if (key === "michelin") return MICHELIN_LABELS[value] ?? value;
   if (key === "changes") return CHANGE_LABELS[value] ?? value;
   if (key === "usualPrices") return `Price level ${priceLevel(value)}`;
@@ -378,6 +381,7 @@ export default function RestaurantExplorer() {
       ),
       deals: countFacet(restaurants, (item) => [verdictOf(item)]),
       evidence: countFacet(restaurants, (item) => (item.deal ? [item.deal.evidence] : [])),
+      nextMenus: countFacet(restaurants, (item) => [item.nextMenu?.season ?? ""]),
       michelin: countFacet(restaurants, (item) => [michelinStatus(item.michelin) ?? ""]),
       usualPrices: countFacet(restaurants, (item) => [usualPrice(item)]),
       changes: countFacet(restaurants, (item) => {
@@ -421,6 +425,7 @@ export default function RestaurantExplorer() {
         changes: [changes.get(item.slug)?.status ?? "unknown"],
         deals: [verdictOf(item)],
         evidence: item.deal ? [item.deal.evidence] : [],
+        nextMenus: [item.nextMenu?.season ?? ""],
         michelin: [michelinStatus(item.michelin) ?? ""],
         usualPrices: [usualPrice(item)],
         weeks: item.weeksParticipating,

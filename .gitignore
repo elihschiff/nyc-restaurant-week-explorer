@@ -46,6 +46,7 @@ next-env.d.ts
 /data/*
 !/data/michelin.json
 !/data/michelin-listed.json
+!/data/next-season-menus.json
 /screenshots/
 /__pycache__/
 *.pyc

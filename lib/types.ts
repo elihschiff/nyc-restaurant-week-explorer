@@ -71,7 +71,12 @@ export type Restaurant = {
     url: string | null;
     pages: number | null;
     extractionMethod: string | null;
+    /** The season the file itself names, and when it was put online. */
+    season?: string | null;
+    uploaded?: string | null;
   } | null;
+  /** A menu already out for the coming season; `onFile` means it is the one in the Menu tab. */
+  nextMenu?: { season: string; url: string | null; offer?: string | null; onFile?: boolean };
   reservation: {
     partner: string | null;
     partner_id: string | null;
@@ -149,6 +154,7 @@ export type FilterState = {
   deals: string[];
   evidence: string[];
   michelin: string[];
+  nextMenus: string[];
   healthScoreMin: number | null;
   healthScoreMax: number | null;
   hasMenu: boolean;
@@ -175,6 +181,7 @@ export const EMPTY_FILTERS: FilterState = {
   deals: [],
   evidence: [],
   michelin: [],
+  nextMenus: [],
   healthScoreMin: null,
   healthScoreMax: null,
   hasMenu: false,

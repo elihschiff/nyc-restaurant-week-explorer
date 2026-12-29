@@ -1,0 +1,123 @@
+{
+ "season": "Winter 2027",
+ "checkedAt": "2026-12-28",
+ "note": "Menus found on restaurants' own sites before NYC Tourism's list came out. Offers are short summaries.",
+ "restaurants": {
+  "53": {
+   "url": "https://53-nyc.com/menus/restaurant-week/",
+   "offer": "$45 two-course lunch, Mon-Fri 11:45-2:30, with a vegetable spring roll included. Starters: salmon carpaccio, seaweed or mizuna salad. Mains: mushroom clay pot or kung pao chicken; black cod claypot or prawn udon +$12 each."
+  },
+  "ai-fiori": {
+   "url": "https://aifiorinyc.com/menu/restaurant-week-feb-2027",
+   "offer": "$60 three-course dinner, Sun-Fri. Starters include beef tartare and steelhead trout; mains quadrotti, branzino, chicken or braised short rib; Paris-Brest or orange olive oil cake."
+  },
+  "blackbarn": {
+   "url": "https://www.blackbarnrestaurant.com/menus/restaurant-week",
+   "offer": "$45 brunch, $45 two-course lunch and $60 three-course dinner, no Saturdays. Lunch mains: duck and mushroom ravioli, black bass, steak frites. Dinner mains: same ravioli, sliced New York strip, black bass."
+  },
+  "boucherie-union-square": {
+   "url": "https://www.boucherieus.com/boucherie-union-square-menus/",
+   "offer": "$45 two-course lunch (Mon-Fri 11-4) and $60 three-course dinner (Mon-Fri 5-11). Lunch: onion soup, Caesar or pâté, then croque madame, ravioles au Comté or chicken paillard. Dinner mains: ravioles, chicken fricassée, salmon. Prime steak frites +$15, lunch bavette +$10. The everyday weekday lunch prix fixe is $33."
+  },
+  "boucherie-west-village": {
+   "url": "https://www.boucherieus.com/boucherie-west-village-menus/",
+   "offer": "$45 two-course lunch (Mon-Fri 11-4) and $60 three-course dinner (Mon-Fri 5-11). Lunch: onion soup, Caesar or pâté, then croque madame, ravioles au Comté or chicken paillard. Dinner mains: ravioles, chicken fricassée, salmon. Prime steak frites +$15, lunch bavette +$10. The everyday weekday lunch prix fixe is $33."
+  },
+  "casa-felix": {
+   "url": "https://www.casafelixny.com/menus/",
+   "offer": "$45 three-course dinner. Starters: corn ribs, guacamole, Oaxaca cheese croquettes. Mains include cheeseburger, chicken enfrijoladas, chicken adobado and short rib mole negro."
+  },
+  "casa-oaxaca": {
+   "url": "https://www.casaoaxacany.com/menus/",
+   "offer": "$60 three-course dinner. Starters include guacamole and carne asada tacos (lobster tacos +$4, octopus +$7, langostino +$6). Mains include short rib in mole negro, branzino and a dry-aged burger."
+  },
+  "industry-kitchen": {
+   "url": "https://www.industry-kitchen.com/menus/",
+   "offer": "$30 two-course lunch (Mon-Fri 12-4) and $45 three-course dinner (Mon-Fri 4:30-10). Starters include salmon tacos, short rib bao, lamb meatballs; mains include pumpkin ravioli and chicken piccata."
+  },
+  "la-grande-boucherie": {
+   "url": "https://www.boucherieus.com/la-grande-boucherie-menus/",
+   "offer": "$45 two-course lunch (Mon-Fri 11-4) and $60 three-course dinner (Mon-Fri 5-11). Lunch: onion soup, Caesar or pâté, then croque madame, ravioles au Comté or chicken paillard. Dinner mains: ravioles, chicken fricassée, salmon. Prime steak frites +$15, lunch bavette +$10. The everyday weekday lunch prix fixe is also $45."
+  },
+  "la-pecora-bianca-bryant-park": {
+   "url": "https://www.lapecorabianca.com/bryant-park-menu/",
+   "offer": "$30 two-course lunch Mon-Fri; $45 three-course dinner every day of the week. Dinner mains: garganelli, rigatoni vodka, bolognese, chicken under a brick, branzino; cannoli."
+  },
+  "la-pecora-bianca-midtown": {
+   "url": "https://www.lapecorabianca.com/midtown-menu/",
+   "offer": "$30 two-course lunch Mon-Fri; $45 three-course dinner every day of the week. Dinner mains: garganelli, rigatoni vodka, bolognese, chicken under a brick, branzino; cannoli."
+  },
+  "la-pecora-bianca-nomad": {
+   "url": "https://www.lapecorabianca.com/nomad-menu/",
+   "offer": "$30 two-course lunch Mon-Fri; $45 three-course dinner every day of the week. Dinner mains: garganelli, rigatoni vodka, bolognese, chicken under a brick, branzino; cannoli."
+  },
+  "la-pecora-bianca-soho": {
+   "url": "https://www.lapecorabianca.com/soho-menu/",
+   "offer": "$30 two-course lunch Mon-Fri; $45 three-course dinner every day of the week. Dinner mains: garganelli, rigatoni vodka, bolognese, chicken under a brick, branzino; cannoli."
+  },
+  "la-pecora-bianca-upper-east-side": {
+   "url": "https://www.lapecorabianca.com/upper-east-side-menus/",
+   "offer": "$30 two-course lunch Mon-Fri; $45 three-course dinner every day of the week. Dinner mains: garganelli, rigatoni vodka, bolognese, chicken under a brick, branzino; cannoli."
+  },
+  "la-pecora-bianca-upper-west-side": {
+   "url": "https://www.lapecorabianca.com/upper-west-side-menus/",
+   "offer": "$30 two-course lunch Mon-Fri; $45 three-course dinner every day of the week. Dinner mains: garganelli, rigatoni vodka, bolognese, chicken under a brick, branzino; cannoli."
+  },
+  "little-chef-little-cafe": {
+   "url": "https://www.littlecheflittlecafe.com/preparedmeals",
+   "offer": "Its own ticketed family-style Filipino dinner, $65.87 with fees, on set dates Jan 22 to Feb 13; 10 seats per seating. Price and Saturdays fall outside the official format."
+  },
+  "maison-madison": {
+   "url": "https://www.maisonmadisonny.com/menus/",
+   "offer": "$60 three-course dinner. Starters include tuna tartare spoons, escargots and truffle fries (lobster +$5, hamachi +$6, steak tartare +$7); mains include a Gruyère cheeseburger au jus and branzino."
+  },
+  "mastros-steakhouse-nyc": {
+   "url": "https://www.mastrosrestaurants.com/location/mastros-steakhouse-new-york",
+   "offer": "$60 three-course dinner, Mon-Fri. Mains: 6 oz petite filet, pork chop, lemon pepper chicken, blackened salmon. Bone-in filet or ribeye +$35, branzino +$25, shrimp cocktail +$20. Warm butter cake is an included dessert."
+  },
+  "mortons-the-steakhouse-manhattan": {
+   "url": "https://www.mortons.com/event/nyc-restaurant-weeks/",
+   "offer": "$60 three-course dinner plus a side: 6 oz filet mignon, 16 oz pork chop, salmon, chicken or lobster ravioli (8 oz filet +$15). $30 two-course lunch plus a side, not Fri-Sun: pork chop, salmon, chicken, ravioli or wagyu burger (filet +$15)."
+  },
+  "mortons-the-steakhouse-world-trade-center": {
+   "url": "https://www.mortons.com/event/nyc-restaurant-weeks/",
+   "offer": "$60 three-course dinner plus a side: 6 oz filet mignon, 16 oz pork chop, salmon, chicken or lobster ravioli (8 oz filet +$15). $30 two-course lunch plus a side, not Fri-Sun: pork chop, salmon, chicken, ravioli or wagyu burger (filet +$15)."
+  },
+  "oceana": {
+   "url": "https://www.oceanarestaurant.com/event/winter-restaurant-week/",
+   "offer": "$60 three-course dinner ($95 with wine pairings). The page says Monday to Saturday, from 5pm; no substitutions."
+  },
+  "olio-e-piu": {
+   "url": "https://www.olioepiu.com/nyc-menu/",
+   "offer": "$30 two-course lunch (Mon-Fri 11-4): starter plus pizza caprese, chicken piccata or gnocchi al pesto. $45 three-course dinner (Mon-Fri 5-11): adds branzino and dessert. The site shows one NYC menu; branches are not separated. The everyday weekday lunch prix fixe is $29."
+  },
+  "olio-e-piu-bryant-park": {
+   "url": "https://www.olioepiu.com/nyc-menu/",
+   "offer": "$30 two-course lunch (Mon-Fri 11-4): starter plus pizza caprese, chicken piccata or gnocchi al pesto. $45 three-course dinner (Mon-Fri 5-11): adds branzino and dessert. The site shows one NYC menu; branches are not separated. The everyday weekday lunch prix fixe is $29."
+  },
+  "olio-e-piu-east-village": {
+   "url": "https://www.olioepiu.com/nyc-menu/",
+   "offer": "$30 two-course lunch (Mon-Fri 11-4): starter plus pizza caprese, chicken piccata or gnocchi al pesto. $45 three-course dinner (Mon-Fri 5-11): adds branzino and dessert. The site shows one NYC menu; branches are not separated. The everyday weekday lunch prix fixe is $29."
+  },
+  "ophelia-lounge-nyc": {
+   "url": "https://www.opheliany.com/menus/",
+   "offer": "$60 three-course dinner. Mains: filet mignon au poivre, lamb chops, salmon, chicken or paccheri vodka, with no supplements shown."
+  },
+  "petite-boucherie": {
+   "url": "https://www.boucherieus.com/petite-boucherie-bistro-menus/",
+   "offer": "$45 two-course lunch (Mon-Fri 11-4) and $60 three-course dinner (Mon-Fri 5-11). Lunch: onion soup, Caesar or pâté, then croque madame, ravioles au Comté or chicken paillard. Dinner mains: ravioles, chicken fricassée, salmon. Prime steak frites +$15, lunch bavette +$10. The everyday weekday lunch prix fixe is $33."
+  },
+  "philippe-chow-fifth-avenue": {
+   "url": "https://www.philippechow.com/Fifth-Ave-Menu/",
+   "offer": "$45 two-course lunch and $60 three-course dinner, both listed Monday to Sunday. Dinner: chicken or shrimp satay, lettuce wraps, then Beijing chicken, filet mignon with green beans or prawns."
+  },
+  "pulperia-latin-mediterranean-kitchen": {
+   "url": "https://pulperianewyork.com/food-menu",
+   "offer": "$45 three-course menu, Jan 19 to Feb 11. Paella for two (chicken or pork belly; seafood +$10 each) or short rib pappardelle. Summer 2026 was $60."
+  },
+  "seahorse": {
+   "url": "https://www.seahorsenyc.com",
+   "offer": "$45 lunch, $45 weekend brunch and $60 dinner. Dinner starters include lobster bisque and hamachi; mains tuna au poivre frites, lobster cappelletti or branzino (filet +$48)."
+  }
+ }
+}

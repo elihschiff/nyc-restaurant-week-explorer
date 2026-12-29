@@ -21,7 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from menus import checks, fetch, layout, parse  # noqa: E402
+from menus import checks, fetch, layout, parse, season  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "data" / "menu-cache"
@@ -48,6 +48,10 @@ def build_one(job):
     text = parse.plain_text(pages)
     problems += checks.review(menus, pages, ocr_pages, from_ocr, listed, count, name)
     entry = {"sourceUrl": url, "quality": "rough" if problems else "good", "menus": menus}
+    # An OCR copy can hold a heading that the text layer lacks, so both are searched.
+    seen = " ".join(word for page in ocr_pages if page for line in page["lines"] for word, *_ in line["words"])
+    entry["season"] = season.find(f"{text} {seen}")
+    entry["uploaded"] = fetch.uploaded(url, CACHE)
     if problems:
         entry["menus"] = []
         entry["text"] = "" if checks.not_a_menu(text) else text

@@ -42,6 +42,7 @@ export type ExplorerFacets = {
   deals: FacetOption[];
   evidence: FacetOption[];
   michelin: FacetOption[];
+  nextMenus: FacetOption[];
   healthScoreRange: { min: number; max: number } | null;
 };
 
@@ -62,7 +63,8 @@ type ArrayFilterKey =
   | "changes"
   | "deals"
   | "evidence"
-  | "michelin";
+  | "michelin"
+  | "nextMenus";
 
 type FilterPanelProps = {
   filters: FilterState;
@@ -378,6 +380,20 @@ export default function FilterPanel({
           }
           keepOrder
         />
+        {facets.nextMenus.length ? (
+          <FacetSection
+            title="New menus"
+            options={facets.nextMenus}
+            selected={filters.nextMenus}
+            onToggle={(value) => toggleArray("nextMenus", value)}
+            labelTransform={(value) => `${value} menu is out`}
+            help={
+              <p>
+                The restaurant has already posted its menu for the coming season. Other restaurants may still post theirs.
+              </p>
+            }
+          />
+        ) : null}
         <FacetSection
           title="Michelin Guide"
           options={MICHELIN_ORDER.flatMap(

@@ -20,7 +20,7 @@ import MichelinView from "./michelin-view";
 import BillView from "./bill-view";
 import DealView from "./deal-view";
 import Dialog from "./dialog";
-import SeasonTag from "./season-tag";
+import SeasonTag, { MenuSeasonTag } from "./season-tag";
 import InfoTip from "./info-tip";
 import HealthView from "./health-view";
 import MenuView from "./menu-view";
@@ -151,7 +151,7 @@ export default function DetailDrawer({
       <div id="drawer-panel" className="drawer-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
         {tab === "menu" ? (
           <>
-          <SeasonTag season={seasonLabel} />
+          <MenuSeasonTag menu={restaurant.menu} listSeason={seasonLabel} listEnd={eventEnd} />
           <MenuView
             doc={menu}
             pdfUrl={restaurant.menu?.url ?? null}
@@ -176,6 +176,30 @@ export default function DetailDrawer({
           <>
             {restaurant.deal ? <DealView slug={restaurant.slug} deal={restaurant.deal} /> : null}
             {restaurant.michelin ? <MichelinView michelin={restaurant.michelin} /> : null}
+            {restaurant.nextMenu ? (
+              <section>
+                <h3>
+                  {restaurant.nextMenu.season} menu
+                  <InfoTip label="Where this comes from">
+                    <p>
+                      {restaurant.nextMenu.onFile
+                        ? "The restaurant’s own menu file on NYC Tourism’s site names this season. The prices further down still come from the older list."
+                        : "Posted on the restaurant’s own website before the official list came out. AI wrote this short summary, so check the page before booking."}
+                    </p>
+                  </InfoTip>
+                </h3>
+                {restaurant.nextMenu.offer ? <p>{restaurant.nextMenu.offer}</p> : null}
+                {restaurant.nextMenu.onFile ? (
+                  <button type="button" className="text-link" onClick={() => setTab("menu")}>
+                    Read it in the Menu tab
+                  </button>
+                ) : (
+                  <a className="text-link" href={restaurant.nextMenu.url ?? ""} target="_blank" rel="noreferrer">
+                    See the restaurant’s page
+                  </a>
+                )}
+              </section>
+            ) : null}
             <section>
               <h3>
                 Prices
