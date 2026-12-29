@@ -65,7 +65,7 @@ function opinions(slug, given, liked) {
     // A good deal in any week is a reason not to wait for this one.
     .filter((row) => row.kind !== "year_round_deal" || row.sentiment === "bad")
     .filter((row) => (row.sentiment === "good") === liked && !links.has(row.url))
-    .sort((a, b) => (b.seen === "page") - (a.seen === "page") || (b.date ?? "").localeCompare(a.date ?? ""));
+    .sort((a, b) => (a.seen === "snippet") - (b.seen === "snippet") || (b.date ?? "").localeCompare(a.date ?? ""));
   const added = [];
   const perSource = {};
   for (const { who, note, url } of rows) {

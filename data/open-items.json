@@ -394,10 +394,6 @@
    "detail": "new menu since the Summer 2026 review (catch)",
    "since": "2026-12-28"
   },
-  "french-louie": {
-   "detail": "new menu since the Summer 2026 review (catch)",
-   "since": "2026-12-28"
-  },
   "gui-steakhouse": {
    "detail": "new menu since the Summer 2026 review (catch)",
    "since": "2026-12-28"
@@ -419,10 +415,6 @@
    "since": "2026-12-28"
   },
   "momoya-soho": {
-   "detail": "new menu since the Summer 2026 review (catch)",
-   "since": "2026-12-28"
-  },
-  "moono": {
    "detail": "new menu since the Summer 2026 review (catch)",
    "since": "2026-12-28"
   },
@@ -460,6 +452,14 @@
   }
  },
  "review-new": {
+  "alice": {
+   "detail": "Enough food for leftovers.",
+   "since": "2026-12-28"
+  },
+  "alta-calidad": {
+   "detail": "Three courses for less than usual.",
+   "since": "2026-12-28"
+  },
   "baci-and-abbracci": {
    "detail": "Three generous courses for $30.",
    "since": "2026-12-28"
@@ -496,6 +496,14 @@
    "detail": "Filet is on the menu at a clear discount, diners say.",
    "since": "2026-12-28"
   },
+  "estiatorio-milos": {
+   "detail": "A lot of food at Sunday lunch.",
+   "since": "2026-12-28"
+  },
+  "giorgios-of-gramercy": {
+   "detail": "A dependable $30 lunch.",
+   "since": "2026-12-28"
+  },
   "greywind": {
    "detail": "The $30 price felt far below a normal meal there.",
    "since": "2026-12-28"
@@ -520,12 +528,20 @@
    "detail": "About $11 less than its own early special, possibly with fewer courses.",
    "since": "2026-12-28"
   },
+  "la-contenta-oeste": {
+   "detail": "Best of three Restaurant Week meals.",
+   "since": "2026-12-28"
+  },
   "le-rivage-restaurant": {
    "detail": "Any Restaurant Week dinner at $60 or less beats the everyday set price.",
    "since": "2026-12-28"
   },
   "legasea": {
    "detail": "The Restaurant Week meal beat paying regular prices.",
+   "since": "2026-12-28"
+  },
+  "levant-on-smith": {
+   "detail": "Generous steak frites.",
    "since": "2026-12-28"
   },
   "lincoln-ristorante": {
@@ -536,24 +552,24 @@
    "detail": "Two filling courses for $30, with leftovers.",
    "since": "2026-12-28"
   },
-  "maison-pickle": {
-   "detail": "Three courses for little more than one sandwich usually costs.",
-   "since": "2026-12-28"
-  },
   "mari-ne-handroll": {
    "detail": "Generous multi-course set rather than a few rolls.",
+   "since": "2026-12-28"
+  },
+  "meadowsweet-williamsburg": {
+   "detail": "A good dinner without the pairing.",
    "since": "2026-12-28"
   },
   "mission-ceviche-upper-east-side": {
    "detail": "Restaurant Week lunch was about $15 less than the everyday set; check the number of courses.",
    "since": "2026-12-28"
   },
-  "mokyo": {
-   "detail": "Four dishes for $45, with regular small plates listed around $11 to $19.",
-   "since": "2026-12-28"
-  },
   "morgans-brooklyn-barbecue-prospect-heights": {
    "detail": "Three courses of barbecue for $30.",
+   "since": "2026-12-28"
+  },
+  "nougatine-at-jean-georges": {
+   "detail": "Great portions.",
    "since": "2026-12-28"
   },
   "ophelia-lounge-nyc": {

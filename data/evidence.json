@@ -1,5 +1,5 @@
 {
-"about": "Research notes behind the reviews, in short paraphrases. \"seen\" is page when AI opened the page, snippet when it only saw a search result. Add rows; do not edit reviews here.",
+"about": "Research notes behind the reviews, in short paraphrases without usernames. \"seen\": page = AI opened the page; snippet = AI saw only a search result; research = from the owner's own research, not opened by AI. Add rows; do not edit reviews here.",
 "rows": [
 {
 "slug": "1803-nyc",
@@ -21,6 +21,17 @@
 "who": "53's own Restaurant Week page, Winter 2027",
 "url": "https://53-nyc.com/menus/restaurant-week/",
 "seen": "page"
+},
+{
+"slug": "a-la-turka",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-02",
+"note": "Praised the lamb shank on a winter visit.",
+"why_that_week": "A good lamb shank.",
+"who": "Reddit diner, Winter 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y4gz2/",
+"seen": "research"
 },
 {
 "slug": "a-la-turka",
@@ -124,6 +135,17 @@
 "seen": "page"
 },
 {
+"slug": "alice",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Three delicious courses, with leftovers.",
+"why_that_week": "Enough food for leftovers.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p26o3up/",
+"seen": "research"
+},
+{
 "slug": "allora-fifth-ave",
 "kind": "rw_value",
 "sentiment": "good",
@@ -144,6 +166,17 @@
 "who": "Allora's own lunch page",
 "url": "https://www.alloraristorantenyc.com/lunch-three-course-prix-fixe",
 "seen": "page"
+},
+{
+"slug": "alta-calidad",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "$45 would not normally buy three courses here. Loved the carne asada.",
+"why_that_week": "Three courses for less than usual.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6mqsfq/",
+"seen": "research"
 },
 {
 "slug": "alta-calidad",
@@ -419,6 +452,16 @@
 "who": "Let's Get Lunch listing, December 2026",
 "url": "https://www.letsgetlunch.nyc/",
 "seen": "page"
+},
+{
+"slug": "atoboy",
+"kind": "rw_meal",
+"sentiment": "bad",
+"date": "2026-08",
+"note": "The well-known fried chicken cost $29 more, and they needed a snack afterwards.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1yhiiy/",
+"seen": "research"
 },
 {
 "slug": "atoboy",
@@ -949,6 +992,16 @@
 },
 {
 "slug": "bobo",
+"kind": "rw_meal",
+"sentiment": "mixed",
+"date": "2025-08",
+"note": "Loved the branzino and mousse, but portions were smaller than usual.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6jngeq/",
+"seen": "research"
+},
+{
+"slug": "bobo",
 "kind": "rw_pick",
 "sentiment": "good",
 "date": "2026-01",
@@ -1248,6 +1301,17 @@
 "slug": "cafe-boulud",
 "kind": "rw_meal",
 "sentiment": "good",
+"date": "2026-07",
+"note": "Third best of six meals: filling, with very good bread. The small extras of past years were missing.",
+"why_that_week": "A filling dinner at a one-star restaurant.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vc167i/",
+"seen": "research"
+},
+{
+"slug": "cafe-boulud",
+"kind": "rw_meal",
+"sentiment": "good",
 "note": "Called a three-course Restaurant Week lunch a terrific price.",
 "who": "A diner on Tripadvisor, season unknown",
 "url": "https://www.tripadvisor.com/Restaurant_Review-g60763-d423818-Reviews-Cafe_Boulud_at_Maison_BARNES-New_York_City_New_York.html",
@@ -1376,6 +1440,16 @@
 },
 {
 "slug": "carne-mare",
+"kind": "rw_meal",
+"sentiment": "bad",
+"date": "2025-08",
+"note": "Felt the Restaurant Week menu did not really save anything.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6vdstm/",
+"seen": "research"
+},
+{
+"slug": "carne-mare",
 "kind": "rw_pick",
 "sentiment": "good",
 "date": "2024-01",
@@ -1402,6 +1476,17 @@
 "who": "Business Traveller",
 "url": "https://www.businesstraveller.com/tried-tested/restaurant-review-carversteak-new-york/",
 "seen": "snippet"
+},
+{
+"slug": "carversteak",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Named it among the best values of the season, without giving a bill.",
+"why_that_week": "Excellent value.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p4cg61v/",
+"seen": "research"
 },
 {
 "slug": "casa-felix",
@@ -1469,6 +1554,27 @@
 "who": "The Infatuation",
 "url": "https://www.theinfatuation.com/new-york/reviews/cathedrale",
 "seen": "snippet"
+},
+{
+"slug": "cathedrale-restaurant",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-07",
+"note": "Three courses with bread and olives, but some service problems.",
+"why_that_week": "Bread and olives included.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vc167i/",
+"seen": "research"
+},
+{
+"slug": "cathedrale-restaurant",
+"kind": "rw_meal",
+"sentiment": "mixed",
+"date": "2026-08",
+"note": "Liked the duck confit, but found few starters to choose from.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vc167i/comment/p0za68o/",
+"seen": "research"
 },
 {
 "slug": "cathedrale-restaurant",
@@ -1620,6 +1726,17 @@
 "seen": "snippet"
 },
 {
+"slug": "chatti-by-regi-mathew",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Five dishes and a drink for $45, called close to a must.",
+"why_that_week": "Five dishes and a drink for $45.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/NYCbitcheswithtaste/comments/1vcslyh/",
+"seen": "research"
+},
+{
 "slug": "chazz-palminteri-italian-restaurant",
 "kind": "year_round_deal",
 "sentiment": "mixed",
@@ -1729,6 +1846,38 @@
 "seen": "snippet"
 },
 {
+"slug": "club-a-steakhouse",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Had bacon, the 10-ounce filet, mac and cheese and tiramisu for $60, against about $102 before dessert on the regular menu.",
+"why_that_week": "Saved more than $40 on a full steak dinner.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vdrz7g/",
+"seen": "research"
+},
+{
+"slug": "club-a-steakhouse",
+"kind": "rw_meal",
+"sentiment": "bad",
+"date": "2026-08",
+"note": "Said the steak and tiramisu were poor on a visit the year before.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vdrz7g/comment/p1bkem9/",
+"seen": "research"
+},
+{
+"slug": "club-a-steakhouse",
+"kind": "rw_value",
+"sentiment": "good",
+"date": "2026-12",
+"note": "Bacon $17, 10-ounce filet $68 and mac and cheese $16 come to $101 before dessert.",
+"why_that_week": "Bacon $17, 10-ounce filet $68 and mac and cheese $16 come to $101 before dessert.",
+"who": "Club A menu, AI price check",
+"url": "https://clubasteakhouse.com/menus/",
+"seen": "page"
+},
+{
 "slug": "copinette",
 "kind": "rw_meal",
 "sentiment": "good",
@@ -1789,6 +1938,28 @@
 },
 {
 "slug": "coqodaq",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Order the caviar nugget and the chicken bucket, which cost $84 on their own.",
+"why_that_week": "$84 of food for $60.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/NYCbitcheswithtaste/comments/1vcslyh/",
+"seen": "research"
+},
+{
+"slug": "coqodaq",
+"kind": "rw_value",
+"sentiment": "good",
+"date": "2026-12",
+"note": "The caviar nugget is $32 and the chicken bucket $52, so $84 before the side and dessert.",
+"why_that_week": "The caviar nugget is $32 and the chicken bucket $52, so $84 before the side and dessert.",
+"who": "Coqodaq menu, AI price check",
+"url": "https://www.coqodaq.com/menus",
+"seen": "page"
+},
+{
+"slug": "coqodaq",
 "kind": "year_round_deal",
 "sentiment": "mixed",
 "date": "2026-12",
@@ -1797,6 +1968,28 @@
 "who": "Coqodaq's own menu page",
 "url": "https://coqodaq.com/menus",
 "seen": "page"
+},
+{
+"slug": "cosme-flatiron-district",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "Three courses for $60 is solid because the regular prices are so high. Mains were not from the regular menu.",
+"why_that_week": "A cheaper way into an expensive restaurant.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6mlyym/",
+"seen": "research"
+},
+{
+"slug": "cosme-flatiron-district",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Named it among the best values of the season.",
+"why_that_week": "Excellent value.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p4cg61v/",
+"seen": "research"
 },
 {
 "slug": "cosme-flatiron-district",
@@ -1867,6 +2060,27 @@
 "who": "Going Solo After 50 (Substack), Winter 2026",
 "url": "https://goingsoloafter50.substack.com/p/how-new-york-city-restaurant-week",
 "seen": "page"
+},
+{
+"slug": "crown-shy",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "Their favorite of several dinners, with free pistachio bread and one of the best chickens they have had.",
+"why_that_week": "Bread included and a standout chicken.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6vdstm/",
+"seen": "research"
+},
+{
+"slug": "crown-shy",
+"kind": "rw_meal",
+"sentiment": "mixed",
+"date": "2026-08",
+"note": "Loves the chicken at lunch but was not impressed by the rest in recent seasons.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1zmp7p/",
+"seen": "research"
 },
 {
 "slug": "crown-shy",
@@ -2126,6 +2340,27 @@
 {
 "slug": "delmonicos-restaurant",
 "kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "Goes every season. The best cuts add enough to reach about $100, but those steaks alone cost $86 to $95.",
+"why_that_week": "A full meal for about the price of the steak.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6kbvie/",
+"seen": "research"
+},
+{
+"slug": "delmonicos-restaurant",
+"kind": "rw_meal",
+"sentiment": "mixed",
+"date": "2025-08",
+"note": "Did not think the baked Alaska was worth its extra charge.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6vdstm/",
+"seen": "research"
+},
+{
+"slug": "delmonicos-restaurant",
+"kind": "rw_meal",
 "sentiment": "bad",
 "note": "Birthday dinner in Restaurant Week: found the Delmonico steak extremely salty and badly cooked.",
 "who": "A diner on a review site, season unknown",
@@ -2367,6 +2602,27 @@
 },
 {
 "slug": "dowlings-at-the-carlyle",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Service was very accommodating, and the old New York room is the draw.",
+"why_that_week": "An evening in a grand hotel room.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/NYCbitcheswithtaste/comments/1vcslyh/",
+"seen": "research"
+},
+{
+"slug": "dowlings-at-the-carlyle",
+"kind": "rw_meal",
+"sentiment": "bad",
+"date": "2026-08",
+"note": "Staff were unkind and did not want a Restaurant Week table.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/NYCbitcheswithtaste/comments/1vcslyh/comment/p13t9jl/",
+"seen": "research"
+},
+{
+"slug": "dowlings-at-the-carlyle",
 "kind": "rw_pick",
 "sentiment": "good",
 "date": "2024-01",
@@ -2393,6 +2649,16 @@
 "who": "A diner on Yelp, via Postcard",
 "url": "https://www.postcard.inc/places/draught-55-new-york-_ljDPwPVS06",
 "seen": "snippet"
+},
+{
+"slug": "dubuhaus",
+"kind": "rw_meal",
+"sentiment": "bad",
+"date": "2026-08",
+"note": "Ran out of a main by 8 PM, seated them 20 minutes late, and service was chaotic.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1zvfne/",
+"seen": "research"
 },
 {
 "slug": "dubuhaus",
@@ -2478,6 +2744,16 @@
 },
 {
 "slug": "empire-steak-house-east-50th-street",
+"kind": "rw_meal",
+"sentiment": "bad",
+"date": "2026-08",
+"note": "The $30 lunch steak was small and the sides were plain.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y4gz2/",
+"seen": "research"
+},
+{
+"slug": "empire-steak-house-east-50th-street",
 "kind": "rw_value",
 "sentiment": "good",
 "date": "2026-11",
@@ -2516,6 +2792,17 @@
 "who": "Diners on Tripadvisor, 2026",
 "url": "https://www.tripadvisor.com/Restaurant_Review-g60763-d424507-Reviews-Estiatorio_Milos_Midtown_New_York-New_York_City_New_York.html",
 "seen": "snippet"
+},
+{
+"slug": "estiatorio-milos",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "A fantastic Sunday lunch with a lot of food. The diner did not say which branch.",
+"why_that_week": "A lot of food at Sunday lunch.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y6494/",
+"seen": "research"
 },
 {
 "slug": "estiatorio-milos",
@@ -2830,6 +3117,28 @@
 "slug": "french-louie",
 "kind": "rw_meal",
 "sentiment": "good",
+"date": "2026-07",
+"note": "Three courses for $45 with a lot of choice.",
+"why_that_week": "Three courses for $45.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1v075uu/comment/oyd47su/",
+"seen": "research"
+},
+{
+"slug": "french-louie",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Has enjoyed Restaurant Week meals here before.",
+"why_that_week": "A reliable repeat visit.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y4gz2/",
+"seen": "research"
+},
+{
+"slug": "french-louie",
+"kind": "rw_meal",
+"sentiment": "good",
 "note": "Praised very tasty Restaurant Week food and attentive service.",
 "who": "A second diner on Yelp, season unknown",
 "url": "https://www.yelp.com/biz/french-louie-brooklyn?start=35",
@@ -2852,6 +3161,17 @@
 "note": "On its list of best $30 deals; describes easy elegance and a quiet backyard.",
 "who": "Time Out cheap deals, Summer 2025",
 "url": "https://www.timeout.com/newyork/restaurants/cheap-nyc-restaurant-week-deals",
+"seen": "page"
+},
+{
+"slug": "french-louie",
+"kind": "rw_value",
+"sentiment": "good",
+"date": "2026-12",
+"note": "Tartare $18, cast iron chicken $36 and a $12 dessert come to $66, against $45.",
+"why_that_week": "Tartare $18, cast iron chicken $36 and a $12 dessert come to $66, against $45.",
+"who": "French Louie menu, AI price check",
+"url": "https://frenchlouienyc.com/menus/",
 "seen": "page"
 },
 {
@@ -3068,6 +3388,17 @@
 "who": "Ginger's own prix fixe page",
 "url": "https://gingerristoranti.com/prix-fixe-menus/",
 "seen": "snippet"
+},
+{
+"slug": "giorgios-of-gramercy",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Has enjoyed several $30 lunches here.",
+"why_that_week": "A dependable $30 lunch.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y4gz2/",
+"seen": "research"
 },
 {
 "slug": "grand-brasserie",
@@ -3391,6 +3722,17 @@
 },
 {
 "slug": "hearth",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Loved the wagyu steak, which is not on the winter menu.",
+"why_that_week": "A standout steak, but only in summer.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1zmp7p/",
+"seen": "research"
+},
+{
+"slug": "hearth",
 "kind": "rw_pick",
 "sentiment": "good",
 "date": "2024-01",
@@ -3513,6 +3855,17 @@
 "who": "A diner on Yelp, 2024-02",
 "url": "https://www.yelp.com/biz/hupo-long-island-city?q=restaurant%20week",
 "seen": "page"
+},
+{
+"slug": "hutong",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Only goes during Restaurant Week, because the regular prices feel too high.",
+"why_that_week": "The usual prices are hard to justify.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/NYCbitcheswithtaste/comments/1vcslyh/comment/p13pmog/",
+"seen": "research"
 },
 {
 "slug": "hutong",
@@ -4259,6 +4612,17 @@
 },
 {
 "slug": "kubeh",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "Found it through Restaurant Week, came back three times, and praised the large portions.",
+"why_that_week": "Large portions.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6mjwox/",
+"seen": "research"
+},
+{
+"slug": "kubeh",
 "kind": "rw_pick",
 "sentiment": "good",
 "date": "2024-07",
@@ -4307,6 +4671,17 @@
 "who": "La Baraka specials, AI price check",
 "url": "https://labarakarest.com/specials",
 "seen": "page"
+},
+{
+"slug": "la-contenta-oeste",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "The best of three meals, for cooking and service.",
+"why_that_week": "Best of three Restaurant Week meals.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/",
+"seen": "research"
 },
 {
 "slug": "la-fleur-rouge",
@@ -4867,6 +5242,16 @@
 {
 "slug": "legasea",
 "kind": "rw_meal",
+"sentiment": "bad",
+"date": "2025-08",
+"note": "Expected lobster rolls and got one very small one.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6vdstm/",
+"seen": "research"
+},
+{
+"slug": "legasea",
+"kind": "rw_meal",
 "sentiment": "good",
 "note": "Enjoyed the Restaurant Week meal, but a later regular visit brought a tiny $28 chicken main judged poor value.",
 "why_that_week": "The Restaurant Week meal beat paying regular prices.",
@@ -4915,6 +5300,17 @@
 "who": "Jack Maguire deal list",
 "url": "https://jackmaguire.org/blog/best-nyc-restaurant-deals-by-day/",
 "seen": "page"
+},
+{
+"slug": "levant-on-smith",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "Generous steak frites and good cheesecake. The goat cheese starter was weaker.",
+"why_that_week": "Generous steak frites.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n78os12/",
+"seen": "research"
 },
 {
 "slug": "levant-on-smith",
@@ -4988,6 +5384,17 @@
 "who": "A diner on OpenTable, Summer Restaurant Week, year not shown",
 "url": "https://www.opentable.com/r/lincoln-ristorante-new-york?lang=fr",
 "seen": "snippet"
+},
+{
+"slug": "lincoln-ristorante",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Their best meal of the summer, with great portions.",
+"why_that_week": "Great portions.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y6494/",
+"seen": "research"
 },
 {
 "slug": "lincoln-ristorante",
@@ -5234,11 +5641,33 @@
 "slug": "maison-pickle",
 "kind": "rw_meal",
 "sentiment": "good",
+"date": "2026-08",
+"note": "Has enjoyed the $30 lunch repeatedly.",
+"why_that_week": "A filling $30 lunch.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y4gz2/",
+"seen": "research"
+},
+{
+"slug": "maison-pickle",
+"kind": "rw_meal",
+"sentiment": "good",
 "note": "Rated the $30 three-course lunch the best such deal in the city; the French dip alone was about $23 without sides.",
 "why_that_week": "Three courses for little more than one sandwich usually costs.",
 "who": "A diner on Tripadvisor",
 "url": "https://www.tripadvisor.com/Restaurant_Review-g60763-d12115331-Reviews-Maison_Pickle-New_York_City_New_York.html",
 "seen": "snippet"
+},
+{
+"slug": "maison-pickle",
+"kind": "rw_value",
+"sentiment": "good",
+"date": "2026-12",
+"note": "Onion soup $18 and the classic French dip $27 come to $45, against the $30 lunch.",
+"why_that_week": "Onion soup $18 and the classic French dip $27 come to $45, against the $30 lunch.",
+"who": "Maison Pickle menu, AI price check",
+"url": "https://www.maisonpickle.com/menus",
+"seen": "page"
 },
 {
 "slug": "majorelle",
@@ -5319,6 +5748,28 @@
 "who": "Tablespoons and Teaspoons blog, meals in 2023 to 2025",
 "url": "https://tablespoonsandteaspoons.com/tag/nyc-restaurant-week/",
 "seen": "page"
+},
+{
+"slug": "manhatta",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "Well worth the money, with solid portions.",
+"why_that_week": "Worth the price at lunch.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6x9rtn/",
+"seen": "research"
+},
+{
+"slug": "manhatta",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Excellent tartare, burger, pork and desserts, with a view that is hard to beat.",
+"why_that_week": "Recommends the lunch.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1ywroq/",
+"seen": "research"
 },
 {
 "slug": "manhatta",
@@ -5498,6 +5949,17 @@
 },
 {
 "slug": "marseille",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "Liked the coq au vin and the espresso crème brûlée at dinner.",
+"why_that_week": "A good French dinner.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6jwqdq/",
+"seen": "research"
+},
+{
+"slug": "marseille",
 "kind": "year_round_deal",
 "sentiment": "mixed",
 "note": "A three-course pre-theater menu is offered all year at about $42 to $45, the same as its $45 Restaurant Week dinner.",
@@ -5629,6 +6091,17 @@
 "seen": "snippet"
 },
 {
+"slug": "meadowsweet-williamsburg",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "Enjoyed dinner, mostly the salmon. The cocktail pairing was small.",
+"why_that_week": "A good dinner without the pairing.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6vdstm/",
+"seen": "research"
+},
+{
 "slug": "meet-the-meat",
 "kind": "year_round_deal",
 "sentiment": "bad",
@@ -5688,6 +6161,16 @@
 "who": "Let's Get Lunch listing, December 2026",
 "url": "https://www.letsgetlunch.nyc/",
 "seen": "page"
+},
+{
+"slug": "mission-ceviche-union-square",
+"kind": "rw_meal",
+"sentiment": "bad",
+"date": "2026-08",
+"note": "Left hungry because of small portions. The diner did not say which branch.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1yyuzq/",
+"seen": "research"
 },
 {
 "slug": "mission-ceviche-union-square",
@@ -5766,12 +6249,34 @@
 },
 {
 "slug": "mokyo",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Four dishes for $45, with great corn dumplings and crudo. The fried rice was only fine.",
+"why_that_week": "Four dishes for $45.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/",
+"seen": "research"
+},
+{
+"slug": "mokyo",
 "kind": "rw_pick",
 "sentiment": "good",
 "date": "2026-01",
 "note": "$45 three-course dinner with crudo and Berkshire rib",
 "who": "Eater NY, Winter 2026",
 "url": "https://ny.eater.com/maps/best-new-york-restaurant-week-deals-nyc",
+"seen": "page"
+},
+{
+"slug": "mokyo",
+"kind": "rw_value",
+"sentiment": "good",
+"date": "2026-12",
+"note": "Scallop $19, oxtail spring roll $21 and Berkshire rib $18 come to $58, against $45 with a shared dessert.",
+"why_that_week": "Scallop $19, oxtail spring roll $21 and Berkshire rib $18 come to $58, against $45 with a shared dessert.",
+"who": "Mokyo menu from March 2026, AI price check",
+"url": "https://www.mokyony.com/menu",
 "seen": "page"
 },
 {
@@ -5826,6 +6331,27 @@
 "who": "Monterey's OpenTable listing",
 "url": "https://www.opentable.com/r/monterey-new-york-1",
 "seen": "snippet"
+},
+{
+"slug": "moono",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-07",
+"note": "Tried six places and liked this most. Called it a steal next to the normal menu, and the paid extras worth it.",
+"why_that_week": "Best of six Restaurant Week meals.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vc167i/",
+"seen": "research"
+},
+{
+"slug": "moono",
+"kind": "rw_meal",
+"sentiment": "mixed",
+"date": "2026-08",
+"note": "Loved the first course but found the main less impressive.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vc167i/comment/p0y3ozn/",
+"seen": "research"
 },
 {
 "slug": "moono",
@@ -5987,6 +6513,17 @@
 "seen": "snippet"
 },
 {
+"slug": "naks",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "Worth it at $45, especially the pork belly, fried chicken and flan. It has since risen to $60.",
+"why_that_week": "Worth it at the old price.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6vf6hr/",
+"seen": "research"
+},
+{
 "slug": "nar-restaurant",
 "kind": "rw_value",
 "sentiment": "good",
@@ -6006,6 +6543,27 @@
 "who": "Dishcovery Passport (blog), Summer 2026",
 "url": "https://dishcoverypassport.com/nar-manhattan-turkish-restaurant-review/",
 "seen": "page"
+},
+{
+"slug": "naro",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "A repeat visitor who liked the lunch, flavors and service, at prices that have since gone up.",
+"why_that_week": "Good lunch, at older prices.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6mlyym/",
+"seen": "research"
+},
+{
+"slug": "naro",
+"kind": "rw_meal",
+"sentiment": "mixed",
+"date": "2025-07",
+"note": "Good quality, but smaller portions.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/NYCbitcheswithtaste/comments/1m7aeqp/comment/n4stkhn/",
+"seen": "research"
 },
 {
 "slug": "naro",
@@ -6109,6 +6667,28 @@
 "seen": "snippet"
 },
 {
+"slug": "nonna-doras",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Any starter, pasta and dessert from the whole menu for $60, with portions big enough to share.",
+"why_that_week": "The whole menu, with full portions.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p21j0qx/",
+"seen": "research"
+},
+{
+"slug": "nonna-doras-tribeca",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "The same offer from the whole menu, also sold as a $45 lunch here.",
+"why_that_week": "The whole menu, with full portions.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p21j0qx/",
+"seen": "research"
+},
+{
 "slug": "nonna-doras-tribeca",
 "kind": "year_round_deal",
 "sentiment": "mixed",
@@ -6177,6 +6757,17 @@
 "who": "Over Here New York (blog), Winter 2026",
 "url": "https://www.overherenewyork.com/nyc-restaurant-week-winter-best-recommendations/",
 "seen": "page"
+},
+{
+"slug": "nougatine-at-jean-georges",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Fantastic, with great portions.",
+"why_that_week": "Great portions.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y6494/",
+"seen": "research"
 },
 {
 "slug": "nougatine-at-jean-georges",
@@ -6459,6 +7050,17 @@
 "slug": "palm-midtown",
 "kind": "rw_meal",
 "sentiment": "good",
+"date": "2026-08",
+"note": "Loved the $30 lunch of calamari and chicken parmigiana, and would return.",
+"why_that_week": "A satisfying $30 lunch.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y4gz2/",
+"seen": "research"
+},
+{
+"slug": "palm-midtown",
+"kind": "rw_meal",
+"sentiment": "good",
 "note": "Restaurant Week portions were plentiful.",
 "who": "A diner on Tripadvisor",
 "url": "https://www.tripadvisor.com/Restaurant_Review-g60763-d478260-Reviews-or30-The_Palm_New_York-New_York_City_New_York.html",
@@ -6583,6 +7185,16 @@
 "who": "A diner on pos.do, year not shown",
 "url": "https://pos.do/en/west-broadway/restaurant/pepolino",
 "seen": "page"
+},
+{
+"slug": "pepolino",
+"kind": "rw_meal",
+"sentiment": "bad",
+"date": "2026-08",
+"note": "Tasted good, but portions were very small.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y4gz2/",
+"seen": "research"
 },
 {
 "slug": "pepolino",
@@ -6897,6 +7509,28 @@
 "who": "RA Sushi Times Square site, AI price check",
 "url": "https://rasushi.com/locations/times-square-ny",
 "seen": "page"
+},
+{
+"slug": "rafs",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-08",
+"note": "Shared tartare, a burger and pasta, and found it a lot of food for the price.",
+"why_that_week": "A lot of food for the price.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6kiwst/",
+"seen": "research"
+},
+{
+"slug": "rafs",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Liked the fennel salad and the burger.",
+"why_that_week": "A good burger lunch.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p22k1k6/",
+"seen": "research"
 },
 {
 "slug": "ramerino-italian-prime",
@@ -7527,6 +8161,16 @@
 },
 {
 "slug": "smyth-tavern",
+"kind": "rw_meal",
+"sentiment": "mixed",
+"date": "2025-08",
+"note": "An ordinary lunch. The tuna, which cost extra, was the best part.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6jwqdq/",
+"seen": "research"
+},
+{
+"slug": "smyth-tavern",
 "kind": "year_round_deal",
 "sentiment": "bad",
 "date": "2026-12",
@@ -7661,6 +8305,17 @@
 "who": "I Just Want To Eat blog, Winter 2023",
 "url": "https://www.ijustwanttoeat.com/post/restaurant-review/steak-frites-bistro-french-hells-kitchen-nyc",
 "seen": "page"
+},
+{
+"slug": "steak-frites-bistro",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Called the $45 meal really good.",
+"why_that_week": "A good $45 meal.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y4gz2/",
+"seen": "research"
 },
 {
 "slug": "steak-frites-bistro",
@@ -7887,6 +8542,17 @@
 },
 {
 "slug": "tamarind-tribeca",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Could barely finish it: a starter, two mains with lobster as a choice, naan and rice.",
+"why_that_week": "A very large lunch with lobster.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1zmrba/",
+"seen": "research"
+},
+{
+"slug": "tamarind-tribeca",
 "kind": "rw_pick",
 "sentiment": "good",
 "date": "2024-01",
@@ -8073,6 +8739,38 @@
 },
 {
 "slug": "the-bar-room-at-the-modern",
+"kind": "rw_meal",
+"sentiment": "mixed",
+"date": "2025-08",
+"note": "Found the salmon small and an octopus and pork dish odd.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/comment/n6p0rb2/",
+"seen": "research"
+},
+{
+"slug": "the-bar-room-at-the-modern",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Went twice in one Restaurant Week and thought three courses for $60 was remarkable.",
+"why_that_week": "Three courses for $60.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1z1igt/",
+"seen": "research"
+},
+{
+"slug": "the-bar-room-at-the-modern",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-07",
+"note": "Paid $60 for food that normally comes to about $100.",
+"why_that_week": "Close to half price for regular dishes.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/NYCbitcheswithtaste/comments/1m7aeqp/comment/n4q1kx1/",
+"seen": "research"
+},
+{
+"slug": "the-bar-room-at-the-modern",
 "kind": "rw_pick",
 "sentiment": "good",
 "date": "2024-07",
@@ -8238,6 +8936,28 @@
 "who": "Gourmand Syndrome blog, Winter 2026",
 "url": "https://www.gourmandsyndrome.com/nyc/new-american/gramercy-tavern/",
 "seen": "page"
+},
+{
+"slug": "the-dining-room-at-gramercy-tavern",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2025-02",
+"note": "The same meal would have cost $99 instead of $60, with free sweet potato bread and chocolates.",
+"why_that_week": "Saved $39 on the same dishes.",
+"who": "Reddit diner, Winter 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1ilmlcx/comment/mbwayx4/",
+"seen": "research"
+},
+{
+"slug": "the-dining-room-at-gramercy-tavern",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "The $60 lunch was the normal dining room menu with no extra charges, plus a few extra bites.",
+"why_that_week": "The normal lunch menu at a lower price.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vuyxno/",
+"seen": "research"
 },
 {
 "slug": "the-dining-room-at-gramercy-tavern",
@@ -8505,6 +9225,16 @@
 "seen": "snippet"
 },
 {
+"slug": "the-gallery",
+"kind": "rw_meal",
+"sentiment": "mixed",
+"date": "2025-08",
+"note": "Very fresh food and tea refills, but the menu differed from the official listing.",
+"who": "Reddit diner, Summer 2025",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1mftsyc/",
+"seen": "research"
+},
+{
 "slug": "the-independent",
 "kind": "year_round_deal",
 "sentiment": "mixed",
@@ -8733,6 +9463,17 @@
 "slug": "tuome",
 "kind": "rw_meal",
 "sentiment": "good",
+"date": "2026-08",
+"note": "Was still thinking about the beef course hours later.",
+"why_that_week": "A memorable main.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1zg5uc/",
+"seen": "research"
+},
+{
+"slug": "tuome",
+"kind": "rw_meal",
+"sentiment": "good",
 "date": "2026",
 "note": "Two diners called the Restaurant Week deal really worth it.",
 "why_that_week": "Normal meals here run about $70 to $120 a head.",
@@ -8822,6 +9563,39 @@
 "why_that_week": "A good set menu exists all year if you eat early.",
 "who": "Twin Tails menu, AI price check",
 "url": "https://www.twintailsnyc.com/menus/",
+"seen": "page"
+},
+{
+"slug": "union-square-cafe",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Goes back for the $45 lunch and brunch and always likes it.",
+"why_that_week": "A dependable $45 lunch.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y4gz2/",
+"seen": "research"
+},
+{
+"slug": "union-square-cafe",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-08",
+"note": "Good value because you can choose from the regular menu.",
+"why_that_week": "The regular menu at a fixed price.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/NYCbitcheswithtaste/comments/1vcslyh/comment/p13sopu/",
+"seen": "research"
+},
+{
+"slug": "union-square-cafe",
+"kind": "rw_value",
+"sentiment": "good",
+"date": "2026-12",
+"note": "A $23 Caesar and $36 cod come to $59, against $45. Cheaper pairs save almost nothing.",
+"why_that_week": "A $23 Caesar and $36 cod come to $59, against $45. Cheaper pairs save almost nothing.",
+"who": "Union Square Cafe menu, AI price check",
+"url": "https://www.unionsquarecafe.com/menus/",
 "seen": "page"
 },
 {
@@ -8947,6 +9721,16 @@
 "seen": "snippet"
 },
 {
+"slug": "wabi-nori",
+"kind": "rw_meal",
+"sentiment": "mixed",
+"date": "2026-07",
+"note": "Lovely starters, then rushed through disappointing handrolls. Says to go at lunch.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vc167i/",
+"seen": "research"
+},
+{
 "slug": "wagamama",
 "kind": "rw_meal",
 "sentiment": "good",
@@ -9028,6 +9812,16 @@
 "who": "A diner on Tripadvisor, 2025",
 "url": "https://www.tripadvisor.com/Restaurant_Review-g60763-d16697721-Reviews-Wayan-New_York_City_New_York.html",
 "seen": "snippet"
+},
+{
+"slug": "wayan",
+"kind": "rw_meal",
+"sentiment": "bad",
+"date": "2026-08",
+"note": "Lovely room, tiny portions.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1vgl0tk/comment/p1y4gz2/",
+"seen": "research"
 },
 {
 "slug": "wayan",
@@ -9209,6 +10003,28 @@
 "who": "Wanderlog diner",
 "url": "https://wanderlog.com/place/details/12552853/yongchuan",
 "seen": "snippet"
+},
+{
+"slug": "yoon-haeundae-galbi",
+"kind": "rw_meal",
+"sentiment": "good",
+"date": "2026-07",
+"note": "The right amount of food, no skimping on meat, and much cheaper than ordering each dish.",
+"why_that_week": "Much cheaper than the same dishes separately.",
+"who": "Reddit diner, Summer 2026",
+"url": "https://www.reddit.com/r/FoodNYC/comments/1v075uu/comment/ozlkqi6/",
+"seen": "research"
+},
+{
+"slug": "yoon-haeundae-galbi",
+"kind": "rw_value",
+"sentiment": "good",
+"date": "2026-12",
+"note": "Fried chicken $22 and marinated short rib $57 come to $79. The $60 dinner adds a second meat, sides and dessert, in smaller meat portions.",
+"why_that_week": "Fried chicken $22 and marinated short rib $57 come to $79. The $60 dinner adds a second meat, sides and dessert, in smaller meat portions.",
+"who": "Yoon menu, AI price check",
+"url": "https://www.yoon-nyc.com/_files/ugd/990a38_7c6e037b0c57444e950aa73662a9e2bc.pdf",
+"seen": "page"
 },
 {
 "slug": "zaytinya",

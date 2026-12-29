@@ -171,6 +171,39 @@
     "menu": "522bde1641e8"
    }
   },
+  "club-a-steakhouse": {
+   "name": "Club A Steakhouse",
+   "verdict": "book",
+   "season": "Winter 2027",
+   "meal": "$60 dinner",
+   "saving": 41,
+   "savingBasis": "own",
+   "trackerSaving": null,
+   "regular": "$101 for bacon ($17), the 10-ounce filet ($68) and mac and cheese ($16), before dessert",
+   "why": "A starter, filet, side and dessert for less than the filet alone normally costs.",
+   "catch": "Stay with the filet or hanger: strip adds $35 and rib eye $45. The menu does not give the filet’s size, so ask. One diner had a poor steak here.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [],
+   "against": [],
+   "links": [
+    {
+     "label": "Restaurant's own prices",
+     "url": "https://clubasteakhouse.com/menus/"
+    }
+   ],
+   "basis": {
+    "prices": {
+     "dinner": [
+      60
+     ],
+     "sunday_dinner": [
+      60
+     ]
+    },
+    "menu": "36376af9cba6"
+   }
+  },
   "the-bar-room-at-the-modern": {
    "name": "The Bar Room at The Modern",
    "verdict": "book",
@@ -256,6 +289,53 @@
      ]
     },
     "menu": null
+   }
+  },
+  "french-louie": {
+   "name": "French Louie",
+   "verdict": "book",
+   "season": "Winter 2027",
+   "meal": "$45 dinner",
+   "saving": 21,
+   "savingBasis": "own",
+   "trackerSaving": 17,
+   "regular": "$66 for steak tartare ($18), cast iron chicken ($36) and dessert ($12)",
+   "why": "Three courses from the regular menu for about a third less, and the winter menu is out.",
+   "catch": "The best saving is at dinner. Steak frites costs $15 extra.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [
+    {
+     "who": "happy-hour.nyc",
+     "note": "On its ranked list of best deals",
+     "url": "https://happy-hour.nyc/deals/restaurant-week-nyc"
+    },
+    {
+     "who": "Reddit mentions, tallied by starved.io",
+     "note": "Overwhelmingly Positive across 33 mentions of the restaurant in general, not of Restaurant Week",
+     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
+    }
+   ],
+   "against": [],
+   "links": [
+    {
+     "label": "Restaurant's own prices",
+     "url": "https://frenchlouienyc.com/menus/"
+    }
+   ],
+   "basis": {
+    "prices": {
+     "lunch": [
+      30
+     ],
+     "dinner": [
+      45
+     ],
+     "sunday_dinner": [
+      45
+     ]
+    },
+    "menu": "54dbe0e26fdc"
    }
   },
   "quality-meats": {
@@ -368,38 +448,33 @@
     "menu": null
    }
   },
-  "yingtao": {
-   "name": "Yingtao",
+  "moono": {
+   "name": "Moono",
    "verdict": "book",
-   "season": "Summer 2026",
+   "season": "Winter 2027",
    "meal": "$60 dinner",
-   "saving": null,
-   "savingBasis": "own",
+   "saving": 15,
+   "savingBasis": "third",
    "trackerSaving": null,
-   "regular": "$150 tasting menu, the usual way to eat here",
-   "why": "A Michelin-starred tasting-menu restaurant that costs $150 on a normal night, for $60. Two of three recent diners loved the Restaurant Week meal.",
-   "catch": "A shorter, different menu, so it is not a $90 saving. Expect slow pacing, and extra charges for short rib and sea urchin.",
+   "regular": "$75 for its own three-course dinner, according to a reviewer",
+   "why": "Five savory dishes and dessert, against a reported $75 for its everyday three-course dinner. A diner who tried six places liked this one most.",
+   "catch": "Two people minimum, and the whole table must order it. Short rib and mushroom rice add $10. The $75 price is secondhand.",
    "evidence": "menu",
    "byRule": false,
    "for": [
     {
-     "who": "DiningOut, Summer 2026",
-     "note": "Listed among its best-value picks",
-     "url": "https://diningout.com/new-york/restaurant-week-new-york-deals-2026/"
+     "who": "The Infatuation, Winter 2026",
+     "note": "Picked for its Restaurant Week guide",
+     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-winter-2026"
     },
     {
      "who": "Reddit mentions, tallied by starved.io",
-     "note": "Very Positive across 25 mentions of the restaurant in general, not of Restaurant Week",
+     "note": "Overwhelmingly Positive across 20 mentions of the restaurant in general, not of Restaurant Week",
      "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
     }
    ],
    "against": [],
-   "links": [
-    {
-     "label": "Restaurant's own prices",
-     "url": "https://www.yingtaonyc.com/menu"
-    }
-   ],
+   "links": [],
    "basis": {
     "prices": {
      "dinner": [
@@ -409,7 +484,7 @@
       60
      ]
     },
-    "menu": "8508cd6ce7d1"
+    "menu": "92e78e73de6f"
    }
   },
   "seahorse": {
@@ -564,6 +639,50 @@
      ]
     },
     "menu": null
+   }
+  },
+  "yoon-haeundae-galbi": {
+   "name": "Yoon Haeundae Galbi",
+   "verdict": "book",
+   "season": "Summer 2026",
+   "meal": "$60 dinner",
+   "saving": 19,
+   "savingBasis": "own",
+   "trackerSaving": null,
+   "regular": "$79 for fried chicken ($22) and one short rib order ($57), before dessert",
+   "why": "Two meats, a starter, six sides, rice and dessert for less than one meat and a starter normally cost. A diner found it filling and much cheaper than ordering separately.",
+   "catch": "Restaurant Week meat portions are 4 to 7 ounces and may be smaller than usual. In summer it ran only the first three weeks, so book early.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [
+    {
+     "who": "The Infatuation, Summer 2026",
+     "note": "Picked for its Restaurant Week guide",
+     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-summer-2026"
+    },
+    {
+     "who": "Reddit mentions, tallied by starved.io",
+     "note": "Very Positive across 39 mentions of the restaurant in general, not of Restaurant Week",
+     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
+    }
+   ],
+   "against": [],
+   "links": [
+    {
+     "label": "Restaurant's own prices",
+     "url": "https://www.yoon-nyc.com/_files/ugd/990a38_7c6e037b0c57444e950aa73662a9e2bc.pdf"
+    }
+   ],
+   "basis": {
+    "prices": {
+     "lunch": [
+      45
+     ],
+     "dinner": [
+      60
+     ]
+    },
+    "menu": "fe6eebf2bf0c"
    }
   },
   "naro": {
@@ -784,7 +903,7 @@
    "trackerSaving": null,
    "regular": "About $79 for a starter and pasta before dessert",
    "why": "One of the first winter menus posted, and two courses alone pass $60.",
-   "catch": "The price comparison is happy-hour.nyc’s, not ours.",
+   "catch": "The price comparison comes from happy-hour.nyc.",
    "evidence": "claims",
    "byRule": false,
    "for": [
@@ -949,6 +1068,50 @@
      ]
     },
     "menu": null
+   }
+  },
+  "yingtao": {
+   "name": "Yingtao",
+   "verdict": "catch",
+   "season": "Summer 2026",
+   "meal": "$60 dinner",
+   "saving": null,
+   "savingBasis": "own",
+   "trackerSaving": null,
+   "regular": "$150 tasting menu, the usual way to eat here",
+   "why": "A Michelin-starred restaurant that costs $150 on a normal night, for $60.",
+   "catch": "A shorter, different menu, so it is not a $90 saving. Reports are mixed: two diners loved it, others were less convinced. Short rib and sea urchin cost extra.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [
+    {
+     "who": "DiningOut, Summer 2026",
+     "note": "Listed among its best-value picks",
+     "url": "https://diningout.com/new-york/restaurant-week-new-york-deals-2026/"
+    },
+    {
+     "who": "Reddit mentions, tallied by starved.io",
+     "note": "Very Positive across 25 mentions of the restaurant in general, not of Restaurant Week",
+     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
+    }
+   ],
+   "against": [],
+   "links": [
+    {
+     "label": "Restaurant's own prices",
+     "url": "https://www.yingtaonyc.com/menu"
+    }
+   ],
+   "basis": {
+    "prices": {
+     "dinner": [
+      60
+     ],
+     "sunday_dinner": [
+      60
+     ]
+    },
+    "menu": "8508cd6ce7d1"
    }
   },
   "mamo-restaurant": {
@@ -1612,12 +1775,12 @@
    "verdict": "catch",
    "season": "Summer 2026",
    "meal": "$60 lunch",
-   "saving": null,
-   "savingBasis": "none",
+   "saving": 24,
+   "savingBasis": "own",
    "trackerSaving": null,
-   "regular": "Not found",
+   "regular": "$84 for the caviar nugget ($32) and chicken bucket ($52), before the side and dessert",
    "why": "The full fried chicken feast plus a caviar-topped nugget, sides and frozen yogurt.",
-   "catch": "Its menu calls this a lunch special, so ask whether it runs all year. Opinions are split, and AI could not confirm the everyday price.",
+   "catch": "Order those two or the saving shrinks. Winter dates are not confirmed, and its menu calls this a lunch special, so ask whether it runs all year.",
    "evidence": "menu",
    "byRule": false,
    "for": [
@@ -1639,7 +1802,12 @@
      "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
     }
    ],
-   "links": [],
+   "links": [
+    {
+     "label": "Restaurant's own prices",
+     "url": "https://www.coqodaq.com/menus"
+    }
+   ],
    "basis": {
     "prices": {
      "lunch": [
@@ -1742,53 +1910,6 @@
      ]
     },
     "menu": "17bf29880f6b"
-   }
-  },
-  "french-louie": {
-   "name": "French Louie",
-   "verdict": "catch",
-   "season": "Summer 2026",
-   "meal": "$30 lunch or $45 dinner",
-   "saving": 17,
-   "savingBasis": "best",
-   "trackerSaving": 17,
-   "regular": "About $62 à la carte at dinner",
-   "why": "A favorite outside Manhattan at the two lower price levels.",
-   "catch": "Steak frites and bass each add $15.",
-   "evidence": "menu",
-   "byRule": false,
-   "for": [
-    {
-     "who": "happy-hour.nyc",
-     "note": "On its ranked list of best deals",
-     "url": "https://happy-hour.nyc/deals/restaurant-week-nyc"
-    },
-    {
-     "who": "Reddit mentions, tallied by starved.io",
-     "note": "Overwhelmingly Positive across 33 mentions of the restaurant in general, not of Restaurant Week",
-     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
-    }
-   ],
-   "against": [],
-   "links": [
-    {
-     "label": "Price comparison (prix.nyc)",
-     "url": "https://www.prix.nyc/r/french-louie"
-    }
-   ],
-   "basis": {
-    "prices": {
-     "lunch": [
-      30
-     ],
-     "dinner": [
-      45
-     ],
-     "sunday_dinner": [
-      45
-     ]
-    },
-    "menu": null
    }
   },
   "francie": {
@@ -3333,46 +3454,6 @@
     "menu": null
    }
   },
-  "wayan": {
-   "name": "Wayan",
-   "verdict": "catch",
-   "season": "Summer 2026",
-   "meal": "$30 lunch or $60 dinner",
-   "saving": null,
-   "savingBasis": "none",
-   "trackerSaving": null,
-   "regular": "Not found",
-   "why": "Well-liked Indonesian and French cooking.",
-   "catch": "Bass adds $18.",
-   "evidence": "menu",
-   "byRule": false,
-   "for": [
-    {
-     "who": "Reddit mentions, tallied by starved.io",
-     "note": "Overwhelmingly Positive across 28 mentions of the restaurant in general, not of Restaurant Week",
-     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
-    }
-   ],
-   "against": [],
-   "links": [],
-   "basis": {
-    "prices": {
-     "lunch": [
-      30
-     ],
-     "dinner": [
-      60
-     ],
-     "sunday_lunch_brunch": [
-      30
-     ],
-     "sunday_dinner": [
-      60
-     ]
-    },
-    "menu": "7015b1e98741"
-   }
-  },
   "noreetuh": {
    "name": "Noreetuh",
    "verdict": "catch",
@@ -3504,45 +3585,6 @@
     "menu": "54d992eb3c9e"
    }
   },
-  "moono": {
-   "name": "Moono",
-   "verdict": "catch",
-   "season": "Summer 2026",
-   "meal": "$60 dinner",
-   "saving": 15,
-   "savingBasis": "third",
-   "trackerSaving": null,
-   "regular": "$75 for its own three-course dinner, according to a reviewer",
-   "why": "About $15 less than its everyday set dinner.",
-   "catch": "The $75 price is secondhand, and AI has not compared the dishes.",
-   "evidence": "menu",
-   "byRule": false,
-   "for": [
-    {
-     "who": "The Infatuation, Winter 2026",
-     "note": "Picked for its Restaurant Week guide",
-     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-winter-2026"
-    },
-    {
-     "who": "Reddit mentions, tallied by starved.io",
-     "note": "Overwhelmingly Positive across 20 mentions of the restaurant in general, not of Restaurant Week",
-     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
-    }
-   ],
-   "against": [],
-   "links": [],
-   "basis": {
-    "prices": {
-     "dinner": [
-      60
-     ],
-     "sunday_dinner": [
-      60
-     ]
-    },
-    "menu": null
-   }
-  },
   "shogun-omakase": {
    "name": "Shogun Omakase",
    "verdict": "catch",
@@ -3594,11 +3636,11 @@
    "season": "Summer 2026",
    "meal": "$60 dinner",
    "saving": null,
-   "savingBasis": "third",
+   "savingBasis": "none",
    "trackerSaving": null,
-   "regular": "About $64 for the 8-ounce filet alone, at another Manhattan Palm",
-   "why": "The 2025 dinner included an 8-ounce filet that costs more by itself.",
-   "catch": "AI has not seen the winter menu, so check the filet is still included.",
+   "regular": "Not found",
+   "why": "The summer dinner included a 6-ounce filet at no extra charge, and a diner loved the $30 chicken parmigiana lunch.",
+   "catch": "The 8-ounce filet adds $20. AI has not seen the winter menu.",
    "evidence": "claims",
    "byRule": false,
    "for": [],
@@ -3851,6 +3893,329 @@
     "menu": "90846db4fb8c"
    }
   },
+  "cosme-flatiron-district": {
+   "name": "Cosme",
+   "verdict": "catch",
+   "season": "Summer 2026",
+   "meal": "$60 dinner",
+   "saving": null,
+   "savingBasis": "none",
+   "trackerSaving": null,
+   "regular": "Not found",
+   "why": "Three courses at a restaurant known for high prices. Two diners called it good value.",
+   "catch": "A third found it poor value. Diners report bar seating only, small dishes, and mains that are not on the regular menu.",
+   "evidence": "claims",
+   "byRule": false,
+   "for": [
+    {
+     "who": "The Infatuation, Summer 2026",
+     "note": "Picked for its Restaurant Week guide",
+     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-summer-2026"
+    },
+    {
+     "who": "The Infatuation, Winter 2026",
+     "note": "Picked for its Restaurant Week guide",
+     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-winter-2026"
+    },
+    {
+     "who": "The Infatuation, Summer 2025",
+     "note": "Picked for its Restaurant Week guide",
+     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-summer-2025"
+    },
+    {
+     "who": "Reddit mentions, tallied by starved.io",
+     "note": "Very Positive across 106 mentions of the restaurant in general, not of Restaurant Week",
+     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
+    }
+   ],
+   "against": [
+    {
+     "who": "Diary of a New Yorker, March 2026",
+     "note": "Reported bar seating only, tiny dishes and poor value",
+     "url": "https://diaryofanewyorker.com/cosme-review/"
+    }
+   ],
+   "links": [],
+   "basis": {
+    "prices": {
+     "dinner": [
+      60
+     ],
+     "sunday_dinner": [
+      60
+     ]
+    },
+    "menu": null
+   }
+  },
+  "cafe-boulud": {
+   "name": "Café Boulud",
+   "verdict": "catch",
+   "season": "Summer 2026",
+   "meal": "$60 dinner",
+   "saving": 26,
+   "savingBasis": "best",
+   "trackerSaving": 26,
+   "regular": "About $86 à la carte",
+   "why": "A filling dinner at a one-star restaurant, ranked third of six by a diner who compared them.",
+   "catch": "The summer mains were sausage and sea bream; seafood added $18.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [
+    {
+     "who": "Reddit mentions, tallied by starved.io",
+     "note": "Overwhelmingly Positive across 20 mentions of the restaurant in general, not of Restaurant Week",
+     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
+    }
+   ],
+   "against": [],
+   "links": [
+    {
+     "label": "Price comparison (prix.nyc)",
+     "url": "https://www.prix.nyc/r/cafe-boulud"
+    }
+   ],
+   "basis": {
+    "prices": {
+     "dinner": [
+      60
+     ]
+    },
+    "menu": "9acdf1bed877"
+   }
+  },
+  "union-square-cafe": {
+   "name": "Union Square Cafe",
+   "verdict": "catch",
+   "season": "Winter 2027",
+   "meal": "2 courses $45 or 3 for $60, lunch",
+   "saving": 14,
+   "savingBasis": "own",
+   "trackerSaving": null,
+   "regular": "$59 for a Caesar ($23) and cod ($36)",
+   "why": "You choose from the regular lunch menu, so the saving is easy to check.",
+   "catch": "Order the pricier dishes. Soup and a Reuben normally cost $47, so they save only $2.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [],
+   "against": [],
+   "links": [
+    {
+     "label": "Restaurant's own prices",
+     "url": "https://www.unionsquarecafe.com/menus/"
+    }
+   ],
+   "basis": {
+    "prices": {
+     "lunch": [
+      45
+     ],
+     "sunday_lunch_brunch": [
+      45
+     ]
+    },
+    "menu": "075c2780260e"
+   }
+  },
+  "nonna-doras": {
+   "name": "Nonna Dora's - 2nd Avenue",
+   "verdict": "catch",
+   "season": "Summer 2026",
+   "meal": "$60 dinner",
+   "saving": null,
+   "savingBasis": "none",
+   "trackerSaving": null,
+   "regular": "Not found",
+   "why": "A diner could pick any starter, pasta and dessert from the whole menu, with portions big enough to share.",
+   "catch": "One diner’s account, and no regular price found.",
+   "evidence": "claims",
+   "byRule": false,
+   "for": [
+    {
+     "who": "The Infatuation, Winter 2025",
+     "note": "Picked for its Restaurant Week guide",
+     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-winter-2025"
+    }
+   ],
+   "against": [],
+   "links": [],
+   "basis": {
+    "prices": {
+     "dinner": [
+      60
+     ],
+     "sunday_dinner": [
+      60
+     ]
+    },
+    "menu": null
+   }
+  },
+  "mokyo": {
+   "name": "Mokyo",
+   "verdict": "catch",
+   "season": "Winter 2027",
+   "meal": "$45 dinner",
+   "saving": 13,
+   "savingBasis": "own",
+   "trackerSaving": null,
+   "regular": "$58 for scallop ($19), oxtail spring roll ($21) and Berkshire rib ($18)",
+   "why": "Three savory dishes plus a shared dessert for $45, and Saturdays are included.",
+   "catch": "One dessert per table. The regular prices are from a March 2026 menu. It cannot adapt dishes for most diets or allergies.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [],
+   "against": [],
+   "links": [
+    {
+     "label": "Restaurant's own prices",
+     "url": "https://www.mokyony.com/menu"
+    }
+   ],
+   "basis": {
+    "prices": {
+     "dinner": [
+      45
+     ],
+     "sunday_dinner": [
+      45
+     ]
+    },
+    "menu": "dda4ddab1cca"
+   }
+  },
+  "maison-pickle": {
+   "name": "Maison Pickle",
+   "verdict": "catch",
+   "season": "Winter 2027",
+   "meal": "$30 lunch",
+   "saving": 15,
+   "savingBasis": "own",
+   "trackerSaving": null,
+   "regular": "$45 for onion soup ($18) and the classic French dip ($27)",
+   "why": "Two full-size comfort dishes for a third less.",
+   "catch": "If you want less food, its everyday weekday lunch combo is $24.95. The layer cake adds $15 at dinner.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [],
+   "against": [],
+   "links": [
+    {
+     "label": "Restaurant's own prices",
+     "url": "https://www.maisonpickle.com/menus"
+    }
+   ],
+   "basis": {
+    "prices": {
+     "lunch": [
+      30
+     ],
+     "dinner": [
+      45
+     ],
+     "sunday_dinner": [
+      45
+     ]
+    },
+    "menu": "aa4bf00bd53c"
+   }
+  },
+  "chatti-by-regi-mathew": {
+   "name": "Chatti by Regi Mathew",
+   "verdict": "catch",
+   "season": "Summer 2026",
+   "meal": "$45 lunch",
+   "saving": null,
+   "savingBasis": "none",
+   "trackerSaving": null,
+   "regular": "Not found",
+   "why": "Two small plates, a main, bread or rice, dessert and a drink, which can be a cocktail.",
+   "catch": "AI could not find the regular prices, and the winter menu is not out.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [],
+   "against": [],
+   "links": [],
+   "basis": {
+    "prices": {
+     "lunch": [
+      45
+     ]
+    },
+    "menu": "d16ef06cda31"
+   }
+  },
+  "nonna-doras-tribeca": {
+   "name": "Nonna Dora's - Tribeca",
+   "verdict": "catch",
+   "season": "Summer 2026",
+   "meal": "$45 lunch or $60 dinner",
+   "saving": null,
+   "savingBasis": "none",
+   "trackerSaving": null,
+   "regular": "Not found",
+   "why": "A diner could pick any starter, pasta and dessert from the whole menu, and lunch costs $15 less than dinner.",
+   "catch": "One diner’s account, and no regular price found.",
+   "evidence": "claims",
+   "byRule": false,
+   "for": [],
+   "against": [],
+   "links": [],
+   "basis": {
+    "prices": {
+     "lunch": [
+      45
+     ],
+     "dinner": [
+      60
+     ],
+     "sunday_dinner": [
+      60
+     ]
+    },
+    "menu": null
+   }
+  },
+  "wayan": {
+   "name": "Wayan",
+   "verdict": "mixed",
+   "season": "Summer 2026",
+   "meal": "$30 lunch or $60 dinner",
+   "saving": null,
+   "savingBasis": "none",
+   "trackerSaving": null,
+   "regular": "Not found",
+   "why": "Well-liked Indonesian and French cooking.",
+   "catch": "A diner found the portions tiny, and AI found no regular price. Bass adds $18.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [
+    {
+     "who": "Reddit mentions, tallied by starved.io",
+     "note": "Overwhelmingly Positive across 28 mentions of the restaurant in general, not of Restaurant Week",
+     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
+    }
+   ],
+   "against": [],
+   "links": [],
+   "basis": {
+    "prices": {
+     "lunch": [
+      30
+     ],
+     "dinner": [
+      60
+     ],
+     "sunday_lunch_brunch": [
+      30
+     ],
+     "sunday_dinner": [
+      60
+     ]
+    },
+    "menu": "7015b1e98741"
+   }
+  },
   "morandi": {
    "name": "Morandi",
    "verdict": "mixed",
@@ -3885,45 +4250,6 @@
      ]
     },
     "menu": null
-   }
-  },
-  "yoon-haeundae-galbi": {
-   "name": "Yoon Haeundae Galbi",
-   "verdict": "mixed",
-   "season": "Summer 2026",
-   "meal": "$60 dinner",
-   "saving": null,
-   "savingBasis": "none",
-   "trackerSaving": null,
-   "regular": "Not found",
-   "why": "Two meat courses, six sides and dessert: one of the most generous set meals AI read.",
-   "catch": "Good restaurant, no proven deal: AI found no regular price for these dishes and no diner account.",
-   "evidence": "menu",
-   "byRule": false,
-   "for": [
-    {
-     "who": "The Infatuation, Summer 2026",
-     "note": "Picked for its Restaurant Week guide",
-     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-summer-2026"
-    },
-    {
-     "who": "Reddit mentions, tallied by starved.io",
-     "note": "Very Positive across 39 mentions of the restaurant in general, not of Restaurant Week",
-     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
-    }
-   ],
-   "against": [],
-   "links": [],
-   "basis": {
-    "prices": {
-     "lunch": [
-      45
-     ],
-     "dinner": [
-      60
-     ]
-    },
-    "menu": "fe6eebf2bf0c"
    }
   },
   "dubuhaus": {
@@ -4077,61 +4403,6 @@
      ]
     },
     "menu": "74603b7b9a9c"
-   }
-  },
-  "cosme-flatiron-district": {
-   "name": "Cosme",
-   "verdict": "mixed",
-   "season": "Summer 2026",
-   "meal": "$60 dinner",
-   "saving": null,
-   "savingBasis": "none",
-   "trackerSaving": null,
-   "regular": "Not found",
-   "why": "The Infatuation has picked it three times. A diner in March 2026 found it poor value.",
-   "catch": "The diner reported the offer at the bar only and dishes of a few bites each.",
-   "evidence": "claims",
-   "byRule": false,
-   "for": [
-    {
-     "who": "The Infatuation, Summer 2026",
-     "note": "Picked for its Restaurant Week guide",
-     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-summer-2026"
-    },
-    {
-     "who": "The Infatuation, Winter 2026",
-     "note": "Picked for its Restaurant Week guide",
-     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-winter-2026"
-    },
-    {
-     "who": "The Infatuation, Summer 2025",
-     "note": "Picked for its Restaurant Week guide",
-     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-summer-2025"
-    },
-    {
-     "who": "Reddit mentions, tallied by starved.io",
-     "note": "Very Positive across 106 mentions of the restaurant in general, not of Restaurant Week",
-     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
-    }
-   ],
-   "against": [
-    {
-     "who": "Diary of a New Yorker, March 2026",
-     "note": "Reported bar seating only, tiny dishes and poor value",
-     "url": "https://diaryofanewyorker.com/cosme-review/"
-    }
-   ],
-   "links": [],
-   "basis": {
-    "prices": {
-     "dinner": [
-      60
-     ],
-     "sunday_dinner": [
-      60
-     ]
-    },
-    "menu": null
    }
   },
   "the-russian-tea-room": {
@@ -5039,70 +5310,6 @@
     "menu": null
    }
   },
-  "cafe-boulud": {
-   "name": "Café Boulud",
-   "verdict": "mixed",
-   "season": "Summer 2026",
-   "meal": "$60 dinner",
-   "saving": 26,
-   "savingBasis": "best",
-   "trackerSaving": 26,
-   "regular": "About $86 à la carte",
-   "why": "A famous name with a fair gap.",
-   "catch": "The summer mains were sausage and sea bream; seafood added $18.",
-   "evidence": "menu",
-   "byRule": false,
-   "for": [
-    {
-     "who": "Reddit mentions, tallied by starved.io",
-     "note": "Overwhelmingly Positive across 20 mentions of the restaurant in general, not of Restaurant Week",
-     "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
-    }
-   ],
-   "against": [],
-   "links": [
-    {
-     "label": "Price comparison (prix.nyc)",
-     "url": "https://www.prix.nyc/r/cafe-boulud"
-    }
-   ],
-   "basis": {
-    "prices": {
-     "dinner": [
-      60
-     ]
-    },
-    "menu": "9acdf1bed877"
-   }
-  },
-  "union-square-cafe": {
-   "name": "Union Square Cafe",
-   "verdict": "mixed",
-   "season": "Summer 2026",
-   "meal": "$45 lunch",
-   "saving": null,
-   "savingBasis": "none",
-   "trackerSaving": null,
-   "regular": "Not found",
-   "why": "A classic, but none of the guides AI read picked it for the week.",
-   "catch": "",
-   "evidence": "menu",
-   "byRule": false,
-   "for": [],
-   "against": [],
-   "links": [],
-   "basis": {
-    "prices": {
-     "lunch": [
-      45
-     ],
-     "sunday_lunch_brunch": [
-      45
-     ]
-    },
-    "menu": null
-   }
-  },
   "passerine": {
    "name": "Passerine",
    "verdict": "mixed",
@@ -5222,40 +5429,6 @@
      "who": "Reddit mentions, tallied by starved.io",
      "note": "Overwhelmingly Positive across 41 mentions of the restaurant in general, not of Restaurant Week",
      "url": "https://starved.io/nyc/list/events/nyc_restaurant_week_summer_2026"
-    }
-   ],
-   "against": [],
-   "links": [],
-   "basis": {
-    "prices": {
-     "dinner": [
-      60
-     ],
-     "sunday_dinner": [
-      60
-     ]
-    },
-    "menu": null
-   }
-  },
-  "nonna-doras": {
-   "name": "Nonna Dora's - 2nd Avenue",
-   "verdict": "mixed",
-   "season": "Summer 2026",
-   "meal": "$60 dinner",
-   "saving": null,
-   "savingBasis": "none",
-   "trackerSaving": null,
-   "regular": "Not found",
-   "why": "Picked in Winter 2025. No menu was posted since.",
-   "catch": "",
-   "evidence": "claims",
-   "byRule": false,
-   "for": [
-    {
-     "who": "The Infatuation, Winter 2025",
-     "note": "Picked for its Restaurant Week guide",
-     "url": "https://www.theinfatuation.com/new-york/guides/nyc-restaurant-week-winter-2025"
     }
    ],
    "against": [],
@@ -8474,6 +8647,37 @@
     "menu": null
    }
   },
+  "hearth": {
+   "name": "Hearth",
+   "verdict": "mixed",
+   "season": "Winter 2027",
+   "meal": "$30 lunch or $60 dinner",
+   "saving": null,
+   "savingBasis": "none",
+   "trackerSaving": null,
+   "regular": "Not found",
+   "why": "A cheap two-course lunch at a well-liked restaurant.",
+   "catch": "No regular price found. The steak a diner loved in summer is not on the winter menu. Lunch is Wednesday to Friday.",
+   "evidence": "menu",
+   "byRule": false,
+   "for": [],
+   "against": [],
+   "links": [],
+   "basis": {
+    "prices": {
+     "lunch": [
+      30
+     ],
+     "dinner": [
+      60
+     ],
+     "sunday_dinner": [
+      60
+     ]
+    },
+    "menu": "a8284267985e"
+   }
+  },
   "benihana": {
    "name": "Benihana",
    "verdict": "skip",
@@ -8679,11 +8883,11 @@
    "season": "Summer 2026",
    "meal": "$30 or $34 lunch",
    "saving": 0,
-   "savingBasis": "third",
+   "savingBasis": "own",
    "trackerSaving": null,
    "regular": "$34 for the same three-course lunch, year-round",
    "why": "The same lunch is sold all year, so there is nothing to book for.",
-   "catch": "Two of the five mains add $22. The official data said $30; happy-hour.nyc found $34.",
+   "catch": "Lamb chops and filet add $22, the same as on the everyday lunch.",
    "evidence": "claims",
    "byRule": false,
    "for": [

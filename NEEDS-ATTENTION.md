@@ -1,12 +1,12 @@
 # Needs attention
 
-Made by `scripts/update.py` on 2026-12-28. The list on file is Summer 2026: 620 restaurants, 251 of them reviewed.
+Made by `scripts/update.py` on 2026-12-28. The list on file is Summer 2026: 620 restaurants, 257 of them reviewed.
 
 Fix an item in `overrides.json` or `reviews.json` and run `python3 scripts/update.py --report`. To drop an item that needs no fix, add `"<slug>": {"<kind>": "why"}` under `ignore` in `overrides.json`.
 
 ## Good deals to check again (`review-changed`)
 
-22 open, 22 new today.
+20 open, 20 new today.
 
 - **New** Animo! (`animo`): new menu since the Summer 2026 review (catch)
 - **New** BKK New York (`bkk-new-york`): new menu since the Summer 2026 review (catch)
@@ -14,14 +14,12 @@ Fix an item in `overrides.json` or `reviews.json` and run `python3 scripts/updat
 - **New** Delmonico's (`delmonicos-restaurant`): new menu since the Summer 2026 review (catch)
 - **New** Dinner Party (`dinner-party`): new menu since the Summer 2026 review (catch)
 - **New** Empire Steak House - Midtown East (`empire-steak-house-east-50th-street`): new menu since the Summer 2026 review (catch)
-- **New** French Louie (`french-louie`): new menu since the Summer 2026 review (catch)
 - **New** Gui Steakhouse (`gui-steakhouse`): new menu since the Summer 2026 review (catch)
 - **New** HanGawi (`hangawi`): new menu since the Summer 2026 review (catch)
 - **New** Indochine (`indochine`): new menu since the Summer 2026 review (catch)
 - **New** La Grande Boucherie (`la-grande-boucherie`): new menu since the Summer 2026 review (catch)
 - **New** Le Jardinier (`le-jardinier`): new menu since the Summer 2026 review (book)
 - **New** Momoya Soho (`momoya-soho`): new menu since the Summer 2026 review (catch)
-- **New** Moono (`moono`): new menu since the Summer 2026 review (catch)
 - **New** Musaek (`musaek`): new menu since the Summer 2026 review (catch)
 - **New** Nudibranch (`nudibranch`): new menu since the Summer 2026 review (catch)
 - **New** Olio e Più (`olio-e-piu`): new menu since the Winter 2027 review (book)
@@ -33,8 +31,10 @@ Fix an item in `overrides.json` or `reviews.json` and run `python3 scripts/updat
 
 ## Not reviewed, but looks promising (`review-new`)
 
-45 open, 45 new today.
+51 open, 51 new today.
 
+- **New** Alice (`alice`): Enough food for leftovers.
+- **New** Alta Calidad (`alta-calidad`): Three courses for less than usual.
 - **New** Baci & Abbracci (`baci-and-abbracci`): Three generous courses for $30.
 - **New** Bananas (`bananas`): Five dishes for the price of three courses.
 - **New** Ben & Jack's 44th Street (`ben-jacks-steakhouse-44th-street`): $60 all-in for an aged steak, starter, dessert and coffee.
@@ -44,21 +44,25 @@ Fix an item in `overrides.json` or `reviews.json` and run `python3 scripts/updat
 - **New** Chito Gvrito NYC (`chito-gvrito-nyc`): The signature khachapuri can be part of the $45 meal.
 - **New** Da Andrea - Greenwich Village (`da-andrea-greenwich-village`): Saves about $17 with those choices; pasta choices save less.
 - **New** Del Frisco's Grille - Brookfield Place (`del-friscos-grille-brookfield-place`): Filet is on the menu at a clear discount, diners say.
+- **New** Estiatorio Milos (`estiatorio-milos`): A lot of food at Sunday lunch.
+- **New** Giorgio's of Gramercy (`giorgios-of-gramercy`): A dependable $30 lunch.
 - **New** Greywind (`greywind`): The $30 price felt far below a normal meal there.
 - **New** Gyu-Kaku Japanese BBQ - East Village (`gyu-kaku-japanese-bbq-east-village`): More food than the fixed price suggests.
 - **New** Henry's End (`henrys-end`): A starter and main alone normally cost $55 to $65.
 - **New** ilili - Midtown (`ilili-midtown`): Includes more plates than the usual three courses.
 - **New** Kokomo (`kokomo-restaurant`): Restaurant Week portions were generous.
 - **New** La Baraka (`la-baraka`): About $11 less than its own early special, possibly with fewer courses.
+- **New** La Contenta Oeste (`la-contenta-oeste`): Best of three Restaurant Week meals.
 - **New** Le Rivage (`le-rivage-restaurant`): Any Restaurant Week dinner at $60 or less beats the everyday set price.
 - **New** Legasea (`legasea`): The Restaurant Week meal beat paying regular prices.
+- **New** Levant on Smith (`levant-on-smith`): Generous steak frites.
 - **New** Lincoln Ristorante (`lincoln-ristorante`): The dinner comes with an optional low-priced bottle of wine.
 - **New** Luigi's (`luigis`): Two filling courses for $30, with leftovers.
-- **New** Maison Pickle (`maison-pickle`): Three courses for little more than one sandwich usually costs.
 - **New** Mari.ne Handroll (`mari-ne-handroll`): Generous multi-course set rather than a few rolls.
+- **New** Meadowsweet (`meadowsweet-williamsburg`): A good dinner without the pairing.
 - **New** Mission Ceviche - Upper East Side (`mission-ceviche-upper-east-side`): Restaurant Week lunch was about $15 less than the everyday set; check the number of courses.
-- **New** Mokyo (`mokyo`): Four dishes for $45, with regular small plates listed around $11 to $19.
 - **New** Morgan's Brooklyn Barbecue (`morgans-brooklyn-barbecue-prospect-heights`): Three courses of barbecue for $30.
+- **New** Nougatine at Jean-Georges (`nougatine-at-jean-georges`): Great portions.
 - **New** Ophelia Lounge NYC (`ophelia-lounge-nyc`): Large portions at a rooftop where small plates list at $18 to $38.
 - **New** Plado Tasting Bar (`plado-tasting-bar`): Seven courses for $45 is far more than the usual three.
 - **New** Pylos (`pylos`): Three courses for $45 with full-size portions.

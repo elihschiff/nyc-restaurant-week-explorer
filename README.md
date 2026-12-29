@@ -4,7 +4,7 @@ A personal site for choosing where to eat during NYC Restaurant Week.
 
 **Live site:** https://elihschiff.github.io/nyc-restaurant-week-explorer/
 
-It currently holds the **Summer 2026** list: 620 restaurants, 440 menus, 251 deal reviews, 487 reservation links and 604 matched health records. Winter 2027 runs January 19 to February 11, and its list comes out January 6 at 10 AM ET.
+It currently holds the **Summer 2026** list: 620 restaurants, 440 menus, 257 deal reviews, 487 reservation links and 604 matched health records. Winter 2027 runs January 19 to February 11, and its list comes out January 6 at 10 AM ET.
 
 ## What it does
 
